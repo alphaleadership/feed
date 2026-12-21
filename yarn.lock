@@ -1891,10 +1891,10 @@ readdirp@~3.6.0:
   dependencies:
     picomatch "^2.2.1"
 
-resend@^6.45.0:
-  version "6.45.0"
-  resolved "https://registry.npmjs.org/resend/-/resend-6.45.0.tgz"
-  integrity sha512-OI7clrKrD868/X3AySH/VTN03H01u+5WzXpKsZ0doTsSMxGfvturMqUMS/JQvaUleIten5yupwLdnw2U7HMbGw==
+resend@^6.49.0:
+  version "6.49.0"
+  resolved "https://registry.yarnpkg.com/resend/-/resend-6.49.0.tgz#2b411180cc936073b15efaf9ba70d3a2385f3da1"
+  integrity sha512-z5h4ZhSzU/4g5wAW1JJ9PdKvIHCkeTGuwWfHx3fHH6dLvUiMFIwA1kl4TjfdBZwxV9ltQdcuWp+BaZCIwYCDdg==
   dependencies:
     postal-mime "2.7.6"
     standardwebhooks "1.1.1"
