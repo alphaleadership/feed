@@ -98,7 +98,7 @@ const SOURCES = [
         name: "DataBreaches.net",
         url: 'https://databreaches.net/feed/',
         type: 'rss',
-        enabled: true,
+        enabled: false, // désactivé : ne produit que des articles de presse, pas des fiches de fuite
         selector: (feed) => feed.items || [],
         mapper: rssMapper("databreaches.net")
     },
@@ -107,7 +107,7 @@ const SOURCES = [
         name: "Zataz",
         url: 'https://www.zataz.com/feed/',
         type: 'rss',
-        enabled: true,
+        enabled: false, // désactivé : mélange fiches proper et titres d'articles
         selector: (feed) => feed.items || [],
         mapper: rssMapper("zataz.com")
     },
@@ -116,7 +116,7 @@ const SOURCES = [
         name: "Bing News FR - fuites de donnees",
         url: 'https://www.bing.com/news/search?q=fuite+de+donn%C3%A9es+piratage&format=rss&cc=fr&setlang=fr',
         type: 'rss',
-        enabled: true,
+        enabled: false, // désactivé : ne produit que des articles de presse
         selector: (feed) => feed.items || [],
         mapper: rssMapper("bing.com/news (fuite de données)")
     },
@@ -125,7 +125,7 @@ const SOURCES = [
         name: "Bing News FR - ransomware",
         url: 'https://www.bing.com/news/search?q=ransomware+victime+France+cyberattaque&format=rss&cc=fr&setlang=fr',
         type: 'rss',
-        enabled: true,
+        enabled: false, // désactivé : ne produit que des articles de presse
         selector: (feed) => feed.items || [],
         mapper: rssMapper("bing.com/news (ransomware)")
     }
