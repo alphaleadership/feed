@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T22:59:12.100Z",
-  "totalBreaches": 3041,
+  "lastUpdated": "2026-12-27T02:30:40.021Z",
+  "totalBreaches": 3038,
   "breaches": [
     {
       "Name": "KLM (Air France-KLM)",
@@ -36,7 +36,7 @@
       "lien": "https://haveibeenpwned.com/Breach/KLM (Air France-KLM)",
       "index": 3163,
       "title": "KLM (Air France-KLM)",
-      "oldindex": 3164
+      "oldindex": 3163
     },
     {
       "Name": "banque centrale du luxembourg",
@@ -76,7 +76,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3165,
+      "oldindex": 3164,
       "title": "banque centrale du luxembourg fuite du 2026-12-26"
     },
     {
@@ -115,7 +115,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3166,
+      "oldindex": 3165,
       "title": "hôtel le quartier bercy square fuite du 2026-12-26"
     },
     {
@@ -151,7 +151,7 @@
       "lien": "https://haveibeenpwned.com/Breach/DAYUSE",
       "index": 3166,
       "title": "DAYUSE",
-      "oldindex": 3167
+      "oldindex": 3166
     },
     {
       "Name": "Millet (via Yotpo)",
@@ -186,7 +186,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Millet (via Yotpo)",
       "index": 3167,
       "title": "Millet (via Yotpo)",
-      "oldindex": 3168
+      "oldindex": 3167
     },
     {
       "Name": "Campanile (Louvre Hotels Group)",
@@ -221,7 +221,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Campanile (Louvre Hotels Group)",
       "index": 3168,
       "title": "Campanile (Louvre Hotels Group)",
-      "oldindex": 3169
+      "oldindex": 3168
     },
     {
       "Name": "Essor de la Gendarmerie (via OPPER)",
@@ -258,7 +258,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Essor de la Gendarmerie (via OPPER)",
       "index": 3169,
       "title": "Essor de la Gendarmerie (via OPPER)",
-      "oldindex": 3170
+      "oldindex": 3169
     },
     {
       "Name": "Zurich Assurances",
@@ -295,7 +295,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Zurich Assurances",
       "index": 3170,
       "title": "Zurich Assurances",
-      "oldindex": 3171
+      "oldindex": 3170
     },
     {
       "Name": "Mouvement Réformateur (MR)",
@@ -330,7 +330,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Mouvement Réformateur (MR)",
       "index": 3171,
       "title": "Mouvement Réformateur (MR)",
-      "oldindex": 3172
+      "oldindex": 3171
     },
     {
       "Name": "BENU.ch et McDrogerie.ch (via Health & Life)",
@@ -365,7 +365,7 @@
       "lien": "https://haveibeenpwned.com/Breach/BENU.ch et McDrogerie.ch (via Health & Life)",
       "index": 3172,
       "title": "BENU.ch et McDrogerie.ch (via Health & Life)",
-      "oldindex": 3173
+      "oldindex": 3172
     },
     {
       "Name": "Roland Berger",
@@ -400,7 +400,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Roland Berger",
       "index": 3173,
       "title": "Roland Berger",
-      "oldindex": 3174
+      "oldindex": 3173
     },
     {
       "Name": "La ville de Gravelines",
@@ -437,7 +437,7 @@
       "lien": "https://haveibeenpwned.com/Breach/La ville de Gravelines",
       "index": 3174,
       "title": "La ville de Gravelines",
-      "oldindex": 3175
+      "oldindex": 3174
     },
     {
       "Name": "The 2026 Public Breach Census",
@@ -472,7 +472,7 @@
       "lien": "https://haveibeenpwned.com/Breach/The 2026 Public Breach Census",
       "index": 3175,
       "title": "The 2026 Public Breach Census",
-      "oldindex": 3176
+      "oldindex": 3175
     },
     {
       "Name": "SEMEA (via Maileva)",
@@ -506,7 +506,8 @@
       "nsfwConfidence": 0,
       "lien": "https://haveibeenpwned.com/Breach/SEMEA (via Maileva)",
       "index": 3176,
-      "title": "SEMEA (via Maileva)"
+      "title": "SEMEA (via Maileva)",
+      "oldindex": 3176
     },
     {
       "Name": "Monsieur Bricolage",
@@ -540,7 +541,8 @@
       "nsfwConfidence": 0,
       "lien": "https://haveibeenpwned.com/Breach/Monsieur Bricolage",
       "index": 3177,
-      "title": "Monsieur Bricolage"
+      "title": "Monsieur Bricolage",
+      "oldindex": 3177
     },
     {
       "Name": "un-vol-de-donnes-chez-un-vendeur-dor-attire-de-faux-gendarmes",
@@ -572,7 +574,8 @@
       "nsfwConfidence": 0,
       "lien": "https://haveibeenpwned.com/Breach/un-vol-de-donnes-chez-un-vendeur-dor-attire-de-faux-gendarmes",
       "index": 3178,
-      "title": "Un vol de données chez un vendeur d’or attire de faux gendarmes"
+      "title": "Un vol de données chez un vendeur d’or attire de faux gendarmes",
+      "oldindex": 3178
     },
     {
       "Name": "Manière De Voir piraté (via Yotpo)",
@@ -597,7 +600,16 @@
       "slug": "manire-de-voir-pirat-via-yotpo",
       "tags": [],
       "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
+      "SeverityLevel": "FAIBLE",
+      "isBlocked": false,
+      "blockedNote": null,
+      "categories": [],
+      "content": "La marque de mode Manière De Voir confirme un vol de données clients La liste des enseignes victimes du piratage de Yotpo continue de s'allonger. La marque britannique de prêt-à-porter Manière De Voir confirme que des données personnelles et des informations relatives aux command…",
+      "isNSFW": false,
+      "nsfwConfidence": 0,
+      "lien": "https://haveibeenpwned.com/Breach/Manière De Voir piraté (via Yotpo)",
+      "index": 3179,
+      "title": "Manière De Voir piraté (via Yotpo)"
     },
     {
       "Name": "Mr.Bricolage",
@@ -622,7 +634,16 @@
       "slug": "mrbricolage",
       "tags": [],
       "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
+      "SeverityLevel": "FAIBLE",
+      "isBlocked": false,
+      "blockedNote": null,
+      "categories": [],
+      "content": "Cyberattaque chez un prestataire de Mr.Bricolage : quelles données de vos achats ont été exposées ? Votre adresse, votre date de naissance et même le détail de vos achats figurent parmi les informations concernées. Dans un courriel que FrenchBreaches a pu consulter, Mr.Bricolage…",
+      "isNSFW": false,
+      "nsfwConfidence": 0,
+      "lien": "https://haveibeenpwned.com/Breach/Mr.Bricolage",
+      "index": 3180,
+      "title": "Mr.Bricolage"
     },
     {
       "Name": "Novencia (via Maileva)",
@@ -647,7 +668,16 @@
       "slug": "novencia-via-maileva",
       "tags": [],
       "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
+      "SeverityLevel": "FAIBLE",
+      "isBlocked": false,
+      "blockedNote": null,
+      "categories": [],
+      "content": "Cyberattaque : Novencia confirme une compromission de données personnelles Novencia, société française spécialisée dans le conseil informatique, la data et la transformation numérique, confirme être concernée par la cyberattaque visant Maileva, filiale de Docaposte et du groupe L…",
+      "isNSFW": false,
+      "nsfwConfidence": 0,
+      "lien": "https://haveibeenpwned.com/Breach/Novencia (via Maileva)",
+      "index": 3181,
+      "title": "Novencia (via Maileva)"
     },
     {
       "Name": "Technology & Strategy (via Maileva)",
@@ -672,10 +702,19 @@
       "slug": "technology-strategy-via-maileva",
       "tags": [],
       "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
+      "SeverityLevel": "FAIBLE",
+      "isBlocked": false,
+      "blockedNote": null,
+      "categories": [],
+      "content": "Cyberattaque : des données personnelles et des courriers du groupe Technology &amp; Strategy exposés Le groupe français Technology &amp; Strategy (T&amp;S), spécialisé dans le conseil en ingénierie et les technologies numériques, confirme une violation de données personnelles après la cybera…",
+      "isNSFW": false,
+      "nsfwConfidence": 0,
+      "lien": "https://haveibeenpwned.com/Breach/Technology & Strategy (via Maileva)",
+      "index": 3182,
+      "title": "Technology & Strategy (via Maileva)"
     },
     {
-      "Name": "",
+      "Name": "un-grand-cabinet-davocats-parisien-avec-plusieurs-clients-de-renom-victime-dune-cyberattaque",
       "Title": "Un grand cabinet d’avocats parisien, avec plusieurs clients de renom, victime d’une cyberattaque",
       "Domain": "bing.com",
       "BreachDate": "2026-12-26",
@@ -695,32 +734,16 @@
       "slug": "un-grand-cabinet-davocats-parisien-avec-plusieurs-clients-de-renom-victime-dune-cyberattaque",
       "tags": [],
       "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
-    },
-    {
-      "Name": "",
-      "Title": "Le cabinet d'avocats de Pavel Durov et de Nicolas Sarkozy a porté plainte après une cyberattaque revendiquée par le groupe Anubis",
-      "Domain": "bing.com",
-      "BreachDate": "2026-12-26",
-      "PwnCount": 0,
-      "Description": "Le cabinet Darrois Villey Maillot Brochier a confirmé samedi être victime d'un « incident de cybersécurité » et dit informer directement ses clients. Des pirates affirment détenir des documents judici ...",
-      "DataClasses": [
-        "NIR"
-      ],
-      "IsSensitive": false,
-      "IsVerified": true,
-      "IsFabricated": false,
-      "IsSpam": false,
-      "IsRetired": false,
-      "IsNative": true,
-      "LogoPath": "",
-      "source": "bing.com/news (ransomware)",
-      "AddedDate": "2026-12-26T22:58:35.603Z",
-      "ModifiedDate": "2026-12-26T22:58:35.603Z",
-      "slug": "le-cabinet-davocats-de-pavel-durov-et-de-nicolas-sarkozy-a-port-plainte-aprs-une-cyberattaque-revendique-par-le-groupe-anubis",
-      "tags": [],
-      "IsCritical": true,
-      "SeverityLevel": "CRITIQUE"
+      "SeverityLevel": "FAIBLE",
+      "isBlocked": false,
+      "blockedNote": null,
+      "categories": [],
+      "content": "Les cybercriminels affirment avoir dérobé près d’un téraoctet de données, dont des documents judiciaires, financiers et commerciaux confidentiels, selon le site spécialisé FrenchBreaches.",
+      "isNSFW": false,
+      "nsfwConfidence": 0,
+      "lien": "https://haveibeenpwned.com/Breach/un-grand-cabinet-davocats-parisien-avec-plusieurs-clients-de-renom-victime-dune-cyberattaque",
+      "index": 3183,
+      "title": "Un grand cabinet d’avocats parisien, avec plusieurs clients de renom, victime d’une cyberattaque"
     },
     {
       "Name": "Regard Caméra (FIFFH / CitéCiné)",
@@ -756,7 +779,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Regard Caméra (FIFFH / CitéCiné)",
       "index": 3143,
       "title": "Regard Caméra (FIFFH / CitéCiné)",
-      "oldindex": 3144
+      "oldindex": 3143
     },
     {
       "Name": "Ville de Lyon (via Flowbird)",
@@ -791,7 +814,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Ville de Lyon (via Flowbird)",
       "index": 3144,
       "title": "Ville de Lyon (via Flowbird)",
-      "oldindex": 3145
+      "oldindex": 3144
     },
     {
       "Name": "Les Contamines-Montjoie (via e-Liberty)",
@@ -826,7 +849,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Les Contamines-Montjoie (via e-Liberty)",
       "index": 3145,
       "title": "Les Contamines-Montjoie (via e-Liberty)",
-      "oldindex": 3146
+      "oldindex": 3145
     },
     {
       "Name": "Bemove (via Basware)",
@@ -861,7 +884,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Bemove (via Basware)",
       "index": 3146,
       "title": "Bemove (via Basware)",
-      "oldindex": 3147
+      "oldindex": 3146
     },
     {
       "Name": "My Little Box",
@@ -897,7 +920,7 @@
       "lien": "https://haveibeenpwned.com/Breach/My Little Box",
       "index": 3147,
       "title": "My Little Box",
-      "oldindex": 3148
+      "oldindex": 3147
     },
     {
       "Name": "FlexiSpot",
@@ -934,7 +957,7 @@
       "lien": "https://haveibeenpwned.com/Breach/FlexiSpot",
       "index": 3148,
       "title": "FlexiSpot",
-      "oldindex": 3149
+      "oldindex": 3148
     },
     {
       "Name": "Aéroport de Nice (via Isoskèle)",
@@ -969,7 +992,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Aéroport de Nice (via Isoskèle)",
       "index": 3149,
       "title": "Aéroport de Nice (via Isoskèle)",
-      "oldindex": 3150
+      "oldindex": 3149
     },
     {
       "Name": "Des pirates revendiquent 6 Go de données près de Toulouse",
@@ -1002,7 +1025,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Des pirates revendiquent 6 Go de données près de Toulouse",
       "index": 3150,
       "title": "Des pirates revendiquent 6 Go de données près de Toulouse",
-      "oldindex": 3151
+      "oldindex": 3150
     },
     {
       "Name": "aroport-de-nice-des-donnes-de-clients-voles-chez-un-prestataire",
@@ -1035,7 +1058,7 @@
       "lien": "https://haveibeenpwned.com/Breach/aroport-de-nice-des-donnes-de-clients-voles-chez-un-prestataire",
       "index": 3151,
       "title": "Aéroport de Nice : des données de clients volées chez un prestataire",
-      "oldindex": 3152
+      "oldindex": 3151
     },
     {
       "Name": "Le ministère de l’Intérieur victime de deux piratages",
@@ -1070,7 +1093,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Le ministère de l’Intérieur victime de deux piratages",
       "index": 3152,
       "title": "Le ministère de l’Intérieur victime de deux piratages",
-      "oldindex": 3153
+      "oldindex": 3152
     },
     {
       "Name": "RailAway",
@@ -1105,7 +1128,7 @@
       "lien": "https://haveibeenpwned.com/Breach/RailAway",
       "index": 3153,
       "title": "RailAway",
-      "oldindex": 3154
+      "oldindex": 3153
     },
     {
       "Name": "Publicis Groupe (Starcom)",
@@ -1140,7 +1163,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Publicis Groupe (Starcom)",
       "index": 3154,
       "title": "Publicis Groupe (Starcom)",
-      "oldindex": 3155
+      "oldindex": 3154
     },
     {
       "Name": "Nexity (via Kaliti)",
@@ -1175,7 +1198,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Nexity (via Kaliti)",
       "index": 3155,
       "title": "Nexity (via Kaliti)",
-      "oldindex": 3156
+      "oldindex": 3155
     },
     {
       "Name": "fuite-de-donnes-personnelles-les-bons-rflexes-adopter-aprs-une-cyberattaque",
@@ -1210,7 +1233,7 @@
       "lien": "https://haveibeenpwned.com/Breach/fuite-de-donnes-personnelles-les-bons-rflexes-adopter-aprs-une-cyberattaque",
       "index": 3156,
       "title": "Fuite de données personnelles : les bons réflexes à adopter après une cyberattaque",
-      "oldindex": 3157
+      "oldindex": 3156
     },
     {
       "Name": "La Ciotat",
@@ -1245,7 +1268,7 @@
       "lien": "https://haveibeenpwned.com/Breach/La Ciotat",
       "index": 3157,
       "title": "La Ciotat",
-      "oldindex": 3158
+      "oldindex": 3157
     },
     {
       "Name": "GR Pneus",
@@ -1281,7 +1304,7 @@
       "lien": "https://haveibeenpwned.com/Breach/GR Pneus",
       "index": 3158,
       "title": "GR Pneus",
-      "oldindex": 3159
+      "oldindex": 3158
     },
     {
       "Name": "le-constructeur-du-premier-tlphrique-dle-de-france-victime-dun-vol-de-donnes",
@@ -1314,7 +1337,7 @@
       "lien": "https://haveibeenpwned.com/Breach/le-constructeur-du-premier-tlphrique-dle-de-france-victime-dun-vol-de-donnes",
       "index": 3159,
       "title": "Le constructeur du premier téléphérique d’Île-de-France victime d’un vol de données",
-      "oldindex": 3160
+      "oldindex": 3159
     },
     {
       "Name": "hôtel grand tétras",
@@ -1352,7 +1375,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3161,
+      "oldindex": 3160,
       "title": "hôtel grand tétras fuite du 2026-12-25"
     },
     {
@@ -1393,7 +1416,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3162,
+      "oldindex": 3161,
       "title": "l’essor de la gendarmerie fuite du 2026-12-25"
     },
     {
@@ -1432,7 +1455,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3163,
+      "oldindex": 3162,
       "title": "sostrene grene fuite du 2026-12-25"
     },
     {
@@ -1468,7 +1491,7 @@
       "lien": "https://haveibeenpwned.com/Breach/H.I.S. International Tours France",
       "index": 3115,
       "title": "H.I.S. International Tours France",
-      "oldindex": 3116
+      "oldindex": 3115
     },
     {
       "Name": "Eudonet",
@@ -1505,7 +1528,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Eudonet",
       "index": 3116,
       "title": "Eudonet",
-      "oldindex": 3117
+      "oldindex": 3116
     },
     {
       "Name": "SKEMA Alumni (via Eudonet)",
@@ -1542,7 +1565,7 @@
       "lien": "https://haveibeenpwned.com/Breach/SKEMA Alumni (via Eudonet)",
       "index": 3117,
       "title": "SKEMA Alumni (via Eudonet)",
-      "oldindex": 3118
+      "oldindex": 3117
     },
     {
       "Name": "ankama shop",
@@ -1580,7 +1603,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3119,
+      "oldindex": 3118,
       "title": "ankama shop fuite du 2026-12-24"
     },
     {
@@ -1619,7 +1642,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3120,
+      "oldindex": 3119,
       "title": "heymondo fuite du 2026-12-24"
     },
     {
@@ -1655,7 +1678,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Clickeat",
       "index": 3120,
       "title": "Clickeat",
-      "oldindex": 3121
+      "oldindex": 3120
     },
     {
       "Name": "Audiophonics",
@@ -1690,7 +1713,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Audiophonics",
       "index": 3121,
       "title": "Audiophonics",
-      "oldindex": 3122
+      "oldindex": 3121
     },
     {
       "Name": "Amendes.gouv.fr (DGFiP / ANTAI)",
@@ -1727,7 +1750,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Amendes.gouv.fr (DGFiP / ANTAI)",
       "index": 3122,
       "title": "Amendes.gouv.fr (DGFiP / ANTAI)",
-      "oldindex": 3123
+      "oldindex": 3122
     },
     {
       "Name": "NetWalkerStore",
@@ -1762,7 +1785,7 @@
       "lien": "https://haveibeenpwned.com/Breach/NetWalkerStore",
       "index": 3123,
       "title": "NetWalkerStore",
-      "oldindex": 3124
+      "oldindex": 3123
     },
     {
       "Name": "MATY",
@@ -1798,7 +1821,7 @@
       "lien": "https://haveibeenpwned.com/Breach/MATY",
       "index": 3124,
       "title": "MATY",
-      "oldindex": 3125
+      "oldindex": 3124
     },
     {
       "Name": "Interdiscount (Groupe Coop)",
@@ -1833,7 +1856,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Interdiscount (Groupe Coop)",
       "index": 3125,
       "title": "Interdiscount (Groupe Coop)",
-      "oldindex": 3126
+      "oldindex": 3125
     },
     {
       "Name": "Samsung Benelux",
@@ -1868,7 +1891,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Samsung Benelux",
       "index": 3126,
       "title": "Samsung Benelux",
-      "oldindex": 3127
+      "oldindex": 3126
     },
     {
       "Name": "Lambin",
@@ -1903,7 +1926,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Lambin",
       "index": 3127,
       "title": "Lambin",
-      "oldindex": 3128
+      "oldindex": 3127
     },
     {
       "Name": "Kaliti",
@@ -1939,7 +1962,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Kaliti",
       "index": 3128,
       "title": "Kaliti",
-      "oldindex": 3129
+      "oldindex": 3128
     },
     {
       "Name": "Experience CRM",
@@ -1974,7 +1997,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Experience CRM",
       "index": 3129,
       "title": "Experience CRM",
-      "oldindex": 3130
+      "oldindex": 3129
     },
     {
       "Name": "Majestic Shop",
@@ -2009,7 +2032,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Majestic Shop",
       "index": 3130,
       "title": "Majestic Shop",
-      "oldindex": 3131
+      "oldindex": 3130
     },
     {
       "Name": "Espace Phone",
@@ -2045,7 +2068,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Espace Phone",
       "index": 3131,
       "title": "Espace Phone",
-      "oldindex": 3132
+      "oldindex": 3131
     },
     {
       "Name": "Spendesk",
@@ -2080,7 +2103,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Spendesk",
       "index": 3132,
       "title": "Spendesk",
-      "oldindex": 3133
+      "oldindex": 3132
     },
     {
       "Name": "Hello Fresh",
@@ -2115,7 +2138,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Hello Fresh",
       "index": 3133,
       "title": "Hello Fresh",
-      "oldindex": 3134
+      "oldindex": 3133
     },
     {
       "Name": "Singapore Health Group Investigates Cyberattack",
@@ -2155,7 +2178,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Singapore Health Group Investigates Cyberattack",
       "index": 3134,
       "title": "Singapore Health Group Investigates Cyberattack",
-      "oldindex": 3135
+      "oldindex": 3134
     },
     {
       "Name": "MaQuestionMedicale",
@@ -2204,7 +2227,7 @@
       "lien": "https://haveibeenpwned.com/Breach/MaQuestionMedicale",
       "index": 3135,
       "title": "MaQuestionMedicale : une fuite de données revendiquée",
-      "oldindex": 3136
+      "oldindex": 3135
     },
     {
       "Name": "TotalEnergies Belgique",
@@ -2239,7 +2262,7 @@
       "lien": "https://haveibeenpwned.com/Breach/TotalEnergies Belgique",
       "index": 3136,
       "title": "TotalEnergies Belgique",
-      "oldindex": 3137
+      "oldindex": 3136
     },
     {
       "Name": "Isautier",
@@ -2274,7 +2297,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Isautier",
       "index": 3137,
       "title": "Isautier",
-      "oldindex": 3138
+      "oldindex": 3137
     },
     {
       "Name": "ZenFacture",
@@ -2309,7 +2332,7 @@
       "lien": "https://haveibeenpwned.com/Breach/ZenFacture",
       "index": 3138,
       "title": "ZenFacture",
-      "oldindex": 3139
+      "oldindex": 3138
     },
     {
       "Name": "Darrois Villey Maillot Brochie",
@@ -2344,7 +2367,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Darrois Villey Maillot Brochie",
       "index": 3139,
       "title": "Darrois Villey Maillot Brochie",
-      "oldindex": 3140
+      "oldindex": 3139
     },
     {
       "Name": "DiviaMobilités (Keolis Dijon Multimodalité)",
@@ -2379,7 +2402,7 @@
       "lien": "https://haveibeenpwned.com/Breach/DiviaMobilités (Keolis Dijon Multimodalité)",
       "index": 3140,
       "title": "DiviaMobilités (Keolis Dijon Multimodalité)",
-      "oldindex": 3141
+      "oldindex": 3140
     },
     {
       "Name": "suez-victime-dune-cyberattaque-au-moins-24-portails-de-services-deau-suspendus-en-france",
@@ -2412,7 +2435,7 @@
       "lien": "https://haveibeenpwned.com/Breach/suez-victime-dune-cyberattaque-au-moins-24-portails-de-services-deau-suspendus-en-france",
       "index": 3141,
       "title": "SUEZ victime d'une cyberattaque : au moins 24 portails de services d'eau suspendus en France",
-      "oldindex": 3142
+      "oldindex": 3141
     },
     {
       "Name": "agence nationale de traitement automatisé des infractions (antai)",
@@ -2450,7 +2473,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3143,
+      "oldindex": 3142,
       "title": "agence nationale de traitement automatisé des infractions (antai) fuite du 2026-12-24"
     },
     {
@@ -2486,7 +2509,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Rethinking Data Breach Notification Laws",
       "index": 3092,
       "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
-      "oldindex": 3093
+      "oldindex": 3092
     },
     {
       "Name": "Tourisme Bretagne (via Nurtik)",
@@ -2521,7 +2544,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Tourisme Bretagne (via Nurtik)",
       "index": 3093,
       "title": "Tourisme Bretagne (via Nurtik)",
-      "oldindex": 3094
+      "oldindex": 3093
     },
     {
       "Name": "Speedo (via Yotpo)",
@@ -2556,7 +2579,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Speedo (via Yotpo)",
       "index": 3094,
       "title": "Speedo (via Yotpo)",
-      "oldindex": 3095
+      "oldindex": 3094
     },
     {
       "Name": "OHLALA Sellerie (via YOTPO)",
@@ -2591,7 +2614,7 @@
       "lien": "https://haveibeenpwned.com/Breach/OHLALA Sellerie (via YOTPO)",
       "index": 3095,
       "title": "OHLALA Sellerie (via YOTPO)",
-      "oldindex": 3096
+      "oldindex": 3095
     },
     {
       "Name": "Crosscall (via Yotpo)",
@@ -2626,7 +2649,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Crosscall (via Yotpo)",
       "index": 3096,
       "title": "Crosscall (via Yotpo)",
-      "oldindex": 3097
+      "oldindex": 3096
     },
     {
       "Name": "Adecco Group AG",
@@ -2661,7 +2684,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Adecco Group AG",
       "index": 3097,
       "title": "Adecco Group AG",
-      "oldindex": 3098
+      "oldindex": 3097
     },
     {
       "Name": "Visilab",
@@ -2696,7 +2719,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Visilab",
       "index": 3098,
       "title": "Visilab",
-      "oldindex": 3099
+      "oldindex": 3098
     },
     {
       "Name": "Total Waste Solutions",
@@ -2731,7 +2754,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Total Waste Solutions",
       "index": 3099,
       "title": "Total Waste Solutions",
-      "oldindex": 3100
+      "oldindex": 3099
     },
     {
       "Name": "Ma Garantie Auto (Inassur)",
@@ -2766,7 +2789,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Ma Garantie Auto (Inassur)",
       "index": 3100,
       "title": "Ma Garantie Auto (Inassur)",
-      "oldindex": 3101
+      "oldindex": 3100
     },
     {
       "Name": "MyVariations (via Yotpo)",
@@ -2801,7 +2824,7 @@
       "lien": "https://haveibeenpwned.com/Breach/MyVariations (via Yotpo)",
       "index": 3101,
       "title": "MyVariations (via Yotpo)",
-      "oldindex": 3102
+      "oldindex": 3101
     },
     {
       "Name": "commune de versailles",
@@ -2841,7 +2864,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3103,
+      "oldindex": 3102,
       "title": "commune de versailles fuite du 2026-12-23"
     },
     {
@@ -2882,7 +2905,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3104,
+      "oldindex": 3103,
       "title": "emma fuite du 2026-12-23"
     },
     {
@@ -2923,7 +2946,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3105,
+      "oldindex": 3104,
       "title": "ikea fuite du 2026-12-23"
     },
     {
@@ -2961,7 +2984,7 @@
       "lien": "https://haveibeenpwned.com/Breach/MGEN (Mutuelle générale de l'Éducation nationale)",
       "index": 3105,
       "title": "MGEN (Mutuelle générale de l'Éducation nationale)",
-      "oldindex": 3106
+      "oldindex": 3105
     },
     {
       "Name": "Manuscrit (via Yotpo)",
@@ -2996,7 +3019,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Manuscrit (via Yotpo)",
       "index": 3106,
       "title": "Manuscrit (via Yotpo)",
-      "oldindex": 3107
+      "oldindex": 3106
     },
     {
       "Name": "Convention Gymnique de Lyon (MonClub)",
@@ -3031,7 +3054,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Convention Gymnique de Lyon (MonClub)",
       "index": 3107,
       "title": "Convention Gymnique de Lyon (MonClub)",
-      "oldindex": 3108
+      "oldindex": 3107
     },
     {
       "Name": "Extenso Partner (filiale de Flowbird)",
@@ -3066,7 +3089,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Extenso Partner (filiale de Flowbird)",
       "index": 3108,
       "title": "Extenso Partner (filiale de Flowbird)",
-      "oldindex": 3109
+      "oldindex": 3108
     },
     {
       "Name": "Vaudoise Assurances",
@@ -3101,7 +3124,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Vaudoise Assurances",
       "index": 3109,
       "title": "Vaudoise Assurances",
-      "oldindex": 3110
+      "oldindex": 3109
     },
     {
       "Name": "La ville de Versailles (via Extenso)",
@@ -3136,7 +3159,7 @@
       "lien": "https://haveibeenpwned.com/Breach/La ville de Versailles (via Extenso)",
       "index": 3110,
       "title": "La ville de Versailles (via Extenso)",
-      "oldindex": 3111
+      "oldindex": 3110
     },
     {
       "Name": "piratage-de-la-carte-de-presse-la-france-arrte-un-pirate-de-19-ans",
@@ -3171,7 +3194,7 @@
       "lien": "https://haveibeenpwned.com/Breach/piratage-de-la-carte-de-presse-la-france-arrte-un-pirate-de-19-ans",
       "index": 3111,
       "title": "Piratage de la carte de presse : la France arrête un pirate de 19 ans",
-      "oldindex": 3112
+      "oldindex": 3111
     },
     {
       "Name": "Adecco enquête sur une possible cyberattaque",
@@ -3204,7 +3227,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Adecco enquête sur une possible cyberattaque",
       "index": 3112,
       "title": "Adecco enquête sur une possible cyberattaque",
-      "oldindex": 3113
+      "oldindex": 3112
     },
     {
       "Name": "cyberattaque-le-site-rpertoire-des-drones-en-france-vis-une-enqute-ouverte",
@@ -3237,7 +3260,7 @@
       "lien": "https://haveibeenpwned.com/Breach/cyberattaque-le-site-rpertoire-des-drones-en-france-vis-une-enqute-ouverte",
       "index": 3113,
       "title": "Cyberattaque : le site répertoire des drones en France visé, une enquête ouverte",
-      "oldindex": 3114
+      "oldindex": 3113
     },
     {
       "Name": "gl events",
@@ -3275,7 +3298,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3115,
+      "oldindex": 3114,
       "title": "gl events fuite du 2026-12-23"
     },
     {
@@ -3324,7 +3347,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Telegram",
       "index": 3072,
       "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
-      "oldindex": 3073
+      "oldindex": 3072
     },
     {
       "Name": "AIKAN (via Flatchr)",
@@ -3361,7 +3384,7 @@
       "lien": "https://haveibeenpwned.com/Breach/AIKAN (via Flatchr)",
       "index": 3073,
       "title": "AIKAN (via Flatchr)",
-      "oldindex": 3074
+      "oldindex": 3073
     },
     {
       "Name": "60 Millions de consommateurs (via OPPER)",
@@ -3396,7 +3419,7 @@
       "lien": "https://haveibeenpwned.com/Breach/60 Millions de consommateurs (via OPPER)",
       "index": 3074,
       "title": "60 Millions de consommateurs (via OPPER)",
-      "oldindex": 3075
+      "oldindex": 3074
     },
     {
       "Name": "fuite-de-donnes-hmrc-ce-qua-constat-lico-le-rgulateur",
@@ -3429,7 +3452,7 @@
       "lien": "https://haveibeenpwned.com/Breach/fuite-de-donnes-hmrc-ce-qua-constat-lico-le-rgulateur",
       "index": 3075,
       "title": "Fuite de données HMRC : ce qu’a constaté l’ICO, le régulateur",
-      "oldindex": 3076
+      "oldindex": 3075
     },
     {
       "Name": "stars music",
@@ -3467,7 +3490,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3077,
+      "oldindex": 3076,
       "title": "stars music fuite du 2026-12-22"
     },
     {
@@ -3506,7 +3529,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Cegid",
       "index": 3077,
       "title": "Cegid",
-      "oldindex": 3078
+      "oldindex": 3077
     },
     {
       "Name": "ENEMAT",
@@ -3541,7 +3564,7 @@
       "lien": "https://haveibeenpwned.com/Breach/ENEMAT",
       "index": 3078,
       "title": "ENEMAT",
-      "oldindex": 3079
+      "oldindex": 3078
     },
     {
       "Name": "Isoskèle (Groupe La Poste)",
@@ -3576,7 +3599,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Isoskèle (Groupe La Poste)",
       "index": 3079,
       "title": "Isoskèle (Groupe La Poste)",
-      "oldindex": 3080
+      "oldindex": 3079
     },
     {
       "Name": "Socialter (via OPPER)",
@@ -3611,7 +3634,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Socialter (via OPPER)",
       "index": 3080,
       "title": "Socialter (via OPPER)",
-      "oldindex": 3081
+      "oldindex": 3080
     },
     {
       "Name": "Ciel & Espace (via OPPER)",
@@ -3646,7 +3669,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Ciel & Espace (via OPPER)",
       "index": 3081,
       "title": "Ciel & Espace (via OPPER)",
-      "oldindex": 3082
+      "oldindex": 3081
     },
     {
       "Name": "Signpost",
@@ -3681,7 +3704,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Signpost",
       "index": 3082,
       "title": "Signpost",
-      "oldindex": 3083
+      "oldindex": 3082
     },
     {
       "Name": "Chilowé",
@@ -3717,7 +3740,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Chilowé",
       "index": 3083,
       "title": "Chilowé",
-      "oldindex": 3084
+      "oldindex": 3083
     },
     {
       "Name": "Clarens Automobiles",
@@ -3752,7 +3775,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Clarens Automobiles",
       "index": 3084,
       "title": "Clarens Automobiles",
-      "oldindex": 3085
+      "oldindex": 3084
     },
     {
       "Name": "Interhome",
@@ -3787,7 +3810,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Interhome",
       "index": 3085,
       "title": "Interhome",
-      "oldindex": 3086
+      "oldindex": 3085
     },
     {
       "Name": "linvosges",
@@ -3827,7 +3850,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3087,
+      "oldindex": 3086,
       "title": "linvosges fuite du 2026-12-22"
     },
     {
@@ -3866,7 +3889,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3088,
+      "oldindex": 3087,
       "title": "screwfix fuite du 2026-12-22"
     },
     {
@@ -3905,7 +3928,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3089,
+      "oldindex": 3088,
       "title": "w3c fuite du 2026-12-22"
     },
     {
@@ -3939,7 +3962,7 @@
       "lien": "https://haveibeenpwned.com/Breach/cyberattaques-en-france-des-milliers-de-journalistes-exposs-aprs-un-piratage-du-site-de-la-ccijp",
       "index": 3089,
       "title": "Cyberattaques en France: des milliers de journalistes exposés après un piratage du site de la CCIJP",
-      "oldindex": 3090
+      "oldindex": 3089
     },
     {
       "Name": "pseudonymes-adresses-photos-le-piratage-de-la-carte-de-presse-expose-des-milliers-de-journalistes-en-france",
@@ -3974,7 +3997,7 @@
       "lien": "https://haveibeenpwned.com/Breach/pseudonymes-adresses-photos-le-piratage-de-la-carte-de-presse-expose-des-milliers-de-journalistes-en-france",
       "index": 3090,
       "title": "Pseudonymes, adresses, photos : le piratage de la carte de presse expose des milliers de journalistes en France",
-      "oldindex": 3091
+      "oldindex": 3090
     },
     {
       "Name": "on that ass",
@@ -4012,7 +4035,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3092,
+      "oldindex": 3091,
       "title": "on that ass fuite du 2026-12-22"
     },
     {
@@ -4048,7 +4071,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Charlie Hebdo",
       "index": 3033,
       "title": "Charlie Hebdo",
-      "oldindex": 3034
+      "oldindex": 3033
     },
     {
       "Name": "Sumeria",
@@ -4083,7 +4106,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Sumeria",
       "index": 3034,
       "title": "Sumeria",
-      "oldindex": 3035
+      "oldindex": 3034
     },
     {
       "Name": "PSG",
@@ -4118,7 +4141,7 @@
       "lien": "https://haveibeenpwned.com/Breach/PSG",
       "index": 3035,
       "title": "PSG",
-      "oldindex": 3036
+      "oldindex": 3035
     },
     {
       "Name": "Argenta",
@@ -4155,7 +4178,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Argenta",
       "index": 3036,
       "title": "Argenta",
-      "oldindex": 3037
+      "oldindex": 3036
     },
     {
       "Name": "Carrefour Belgique",
@@ -4190,7 +4213,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Carrefour Belgique",
       "index": 3037,
       "title": "Carrefour Belgique",
-      "oldindex": 3038
+      "oldindex": 3037
     },
     {
       "Name": "le-secteur-financier-plus-que-jamais-expos-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france",
@@ -4225,7 +4248,7 @@
       "lien": "https://haveibeenpwned.com/Breach/le-secteur-financier-plus-que-jamais-expos-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france",
       "index": 3038,
       "title": "Le secteur financier plus que jamais exposé au risque de cyberattaques, alertent Bercy et la Banque de France",
-      "oldindex": 3039
+      "oldindex": 3038
     },
     {
       "Name": "darty",
@@ -4265,7 +4288,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3040,
+      "oldindex": 3039,
       "title": "darty fuite du 2026-12-21"
     },
     {
@@ -4304,7 +4327,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3041,
+      "oldindex": 3040,
       "title": "euroguitar fuite du 2026-12-21"
     },
     {
@@ -4340,7 +4363,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Le Point (via OPPER)",
       "index": 3041,
       "title": "Le Point (via OPPER)",
-      "oldindex": 3042
+      "oldindex": 3041
     },
     {
       "Name": "L'Express (via OPPER)",
@@ -4375,7 +4398,7 @@
       "lien": "https://haveibeenpwned.com/Breach/L'Express (via OPPER)",
       "index": 3042,
       "title": "L'Express (via OPPER)",
-      "oldindex": 3043
+      "oldindex": 3042
     },
     {
       "Name": "TADAAM",
@@ -4410,7 +4433,7 @@
       "lien": "https://haveibeenpwned.com/Breach/TADAAM",
       "index": 3043,
       "title": "TADAAM",
-      "oldindex": 3044
+      "oldindex": 3043
     },
     {
       "Name": "Securex",
@@ -4445,7 +4468,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Securex",
       "index": 3044,
       "title": "Securex",
-      "oldindex": 3045
+      "oldindex": 3044
     },
     {
       "Name": "Julhiet Sterwen",
@@ -4481,7 +4504,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Julhiet Sterwen",
       "index": 3045,
       "title": "Julhiet Sterwen",
-      "oldindex": 3046
+      "oldindex": 3045
     },
     {
       "Name": "Sanatorium Kilchberg",
@@ -4518,7 +4541,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Sanatorium Kilchberg",
       "index": 3046,
       "title": "Sanatorium Kilchberg",
-      "oldindex": 3047
+      "oldindex": 3046
     },
     {
       "Name": "VML",
@@ -4555,7 +4578,7 @@
       "lien": "https://haveibeenpwned.com/Breach/VML",
       "index": 3047,
       "title": "VML",
-      "oldindex": 3048
+      "oldindex": 3047
     },
     {
       "Name": "Fincons Group",
@@ -4590,7 +4613,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Fincons Group",
       "index": 3048,
       "title": "Fincons Group",
-      "oldindex": 3049
+      "oldindex": 3048
     },
     {
       "Name": "Mouvement Européen France",
@@ -4625,7 +4648,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Mouvement Européen France",
       "index": 3049,
       "title": "Mouvement Européen France",
-      "oldindex": 3050
+      "oldindex": 3049
     },
     {
       "Name": "Alternative économique (via OPPER)",
@@ -4660,7 +4683,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Alternative économique (via OPPER)",
       "index": 3050,
       "title": "Alternative économique (via OPPER)",
-      "oldindex": 3051
+      "oldindex": 3050
     },
     {
       "Name": "Simone Pérèle (via Yotpo)",
@@ -4695,7 +4718,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Simone Pérèle (via Yotpo)",
       "index": 3051,
       "title": "Simone Pérèle (via Yotpo)",
-      "oldindex": 3052
+      "oldindex": 3051
     },
     {
       "Name": "Fulli (via Mobilis)",
@@ -4731,7 +4754,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Fulli (via Mobilis)",
       "index": 3052,
       "title": "Fulli (via Mobilis)",
-      "oldindex": 3053
+      "oldindex": 3052
     },
     {
       "Name": "L'Humanité (via OPPER)",
@@ -4766,7 +4789,7 @@
       "lien": "https://haveibeenpwned.com/Breach/L'Humanité (via OPPER)",
       "index": 3053,
       "title": "L'Humanité (via OPPER)",
-      "oldindex": 3054
+      "oldindex": 3053
     },
     {
       "Name": "OPPER",
@@ -4801,7 +4824,7 @@
       "lien": "https://haveibeenpwned.com/Breach/OPPER",
       "index": 3054,
       "title": "OPPER",
-      "oldindex": 3055
+      "oldindex": 3054
     },
     {
       "Name": "Star’s Music",
@@ -4837,7 +4860,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Star’s Music",
       "index": 3055,
       "title": "Star’s Music",
-      "oldindex": 3056
+      "oldindex": 3055
     },
     {
       "Name": "DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”",
@@ -4874,7 +4897,7 @@
       "lien": "https://haveibeenpwned.com/Breach/DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”",
       "index": 3056,
       "title": "DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”",
-      "oldindex": 3057
+      "oldindex": 3056
     },
     {
       "Name": "piratage-de-la-commission-de-la-carte-de-presse-ce-qui-a-fuit-et-comment-se-protger",
@@ -4907,7 +4930,7 @@
       "lien": "https://haveibeenpwned.com/Breach/piratage-de-la-commission-de-la-carte-de-presse-ce-qui-a-fuit-et-comment-se-protger",
       "index": 3057,
       "title": "Piratage de la Commission de la carte de presse : ce qui a fuité et comment se protéger",
-      "oldindex": 3058
+      "oldindex": 3057
     },
     {
       "Name": "alternatives économiques",
@@ -4945,7 +4968,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3059,
+      "oldindex": 3058,
       "title": "alternatives économiques fuite du 2026-12-21"
     },
     {
@@ -4984,7 +5007,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3060,
+      "oldindex": 3059,
       "title": "hypersupers fuite du 2026-12-21"
     },
     {
@@ -5023,7 +5046,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3061,
+      "oldindex": 3060,
       "title": "institut supérieur de formation de l’enseignement catholique (ifsec) fuite du 2026-12-21"
     },
     {
@@ -5059,7 +5082,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Loge Pythagore",
       "index": 3061,
       "title": "Loge Pythagore",
-      "oldindex": 3062
+      "oldindex": 3061
     },
     {
       "Name": "Les Frères Gourmands",
@@ -5094,7 +5117,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Les Frères Gourmands",
       "index": 3062,
       "title": "Les Frères Gourmands",
-      "oldindex": 3063
+      "oldindex": 3062
     },
     {
       "Name": "Nirio",
@@ -5130,7 +5153,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Nirio",
       "index": 3063,
       "title": "Nirio - FDJ United (via Xpollens)",
-      "oldindex": 3064
+      "oldindex": 3063
     },
     {
       "Name": "L’Ordre de la Rose-Croix",
@@ -5165,7 +5188,7 @@
       "lien": "https://haveibeenpwned.com/Breach/L’Ordre de la Rose-Croix",
       "index": 3064,
       "title": "L’Ordre de la Rose-Croix",
-      "oldindex": 3065
+      "oldindex": 3064
     },
     {
       "Name": "ShinyHunters",
@@ -5219,7 +5242,7 @@
       "lien": "https://haveibeenpwned.com/Breach/ShinyHunters",
       "index": 3065,
       "title": "ShinyHunters : les révélations de la justice néerlandaise",
-      "oldindex": 3066
+      "oldindex": 3065
     },
     {
       "Name": "france-russie-les-connexions-russes-de-whitearmor-le-groupe-lorigine-de-la-cyberattaque-contre-ardian",
@@ -5252,7 +5275,7 @@
       "lien": "https://haveibeenpwned.com/Breach/france-russie-les-connexions-russes-de-whitearmor-le-groupe-lorigine-de-la-cyberattaque-contre-ardian",
       "index": 3066,
       "title": "France, Russie Les connexions russes de WhiteArmor, le groupe à l’origine de la cyberattaque contre Ardian",
-      "oldindex": 3067
+      "oldindex": 3066
     },
     {
       "Name": "trmnl",
@@ -5290,7 +5313,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3068,
+      "oldindex": 3067,
       "title": "trmnl fuite du 2026-12-21"
     },
     {
@@ -5329,7 +5352,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3069,
+      "oldindex": 3068,
       "title": "commission de la carte d’identité des journalistes professionnels fuite du 2026-12-21"
     },
     {
@@ -5376,7 +5399,7 @@
       "isNSFW": false,
       "nsfwConfidence": 0,
       "lien": "https://haveibeenpwned.com/Breach/CCIJP",
-      "oldindex": 3070,
+      "oldindex": 3069,
       "title": "CCIJP"
     },
     {
@@ -5410,7 +5433,7 @@
       "lien": "https://haveibeenpwned.com/Breach/le-bilan-de-la-cyberattaque-contre-galaxus-revu-la-baisse",
       "index": 3070,
       "title": "Le bilan de la cyberattaque contre Galaxus revu à la baisse",
-      "oldindex": 3071
+      "oldindex": 3070
     },
     {
       "Name": "Office public de l'habitat d'Aubervilliers",
@@ -5447,7 +5470,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Office public de l'habitat d'Aubervilliers",
       "index": 3018,
       "title": "Office public de l'habitat d'Aubervilliers",
-      "oldindex": 3019
+      "oldindex": 3018
     },
     {
       "Name": "Unis-Cité",
@@ -5482,7 +5505,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Unis-Cité",
       "index": 3019,
       "title": "Unis-Cité",
-      "oldindex": 3020
+      "oldindex": 3019
     },
     {
       "Name": "Eurostar",
@@ -5517,7 +5540,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Eurostar",
       "index": 3020,
       "title": "Eurostar",
-      "oldindex": 3021
+      "oldindex": 3020
     },
     {
       "Name": "Miason Thiriet (via Flatchr)",
@@ -5552,7 +5575,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Miason Thiriet (via Flatchr)",
       "index": 3021,
       "title": "Miason Thiriet (via Flatchr)",
-      "oldindex": 3022
+      "oldindex": 3021
     },
     {
       "Name": "Faux iPhone 18 Pro Max",
@@ -5598,7 +5621,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Faux iPhone 18 Pro Max",
       "index": 3022,
       "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
-      "oldindex": 3023
+      "oldindex": 3022
     },
     {
       "Name": "Leboncoin",
@@ -5647,7 +5670,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Leboncoin",
       "index": 3023,
       "title": "Leboncoin : pourquoi changer votre mot de passe ?",
-      "oldindex": 3024
+      "oldindex": 3023
     },
     {
       "Name": "itch.io",
@@ -5685,7 +5708,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3025,
+      "oldindex": 3024,
       "title": "itch.io fuite du 2026-12-20"
     },
     {
@@ -5722,7 +5745,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Pour la Science",
       "index": 3025,
       "title": "Pour la Science",
-      "oldindex": 3026
+      "oldindex": 3025
     },
     {
       "Name": "Syndex (via Flatchr)",
@@ -5757,7 +5780,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Syndex (via Flatchr)",
       "index": 3026,
       "title": "Syndex (via Flatchr)",
-      "oldindex": 3027
+      "oldindex": 3026
     },
     {
       "Name": "meet5",
@@ -5795,7 +5818,7 @@
       "content": "Source •",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3028,
+      "oldindex": 3027,
       "title": "meet5 fuite du 2026-12-20"
     },
     {
@@ -5831,7 +5854,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Loop Earplugs (via Yotpo)",
       "index": 3028,
       "title": "Loop Earplugs (via Yotpo)",
-      "oldindex": 3029
+      "oldindex": 3028
     },
     {
       "Name": "Commune de Liddes",
@@ -5868,7 +5891,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Commune de Liddes",
       "index": 3029,
       "title": "Commune de Liddes",
-      "oldindex": 3030
+      "oldindex": 3029
     },
     {
       "Name": "Auto Contrôle Savoyard",
@@ -5903,7 +5926,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Auto Contrôle Savoyard",
       "index": 3030,
       "title": "Auto Contrôle Savoyard",
-      "oldindex": 3031
+      "oldindex": 3030
     },
     {
       "Name": "Cyberattaque visant Crédit Mutuel Arkéa",
@@ -5938,7 +5961,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Cyberattaque visant Crédit Mutuel Arkéa",
       "index": 3031,
       "title": "Cyberattaque visant Crédit Mutuel Arkéa: neuf personnes mises en examen",
-      "oldindex": 3032
+      "oldindex": 3031
     },
     {
       "Name": "qonto",
@@ -5976,7 +5999,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 3033,
+      "oldindex": 3032,
       "title": "qonto fuite du 2026-12-20"
     },
     {
@@ -6015,7 +6038,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 2982,
+      "oldindex": 2981,
       "title": "birkenstock fuite du 2026-12-19"
     },
     {
@@ -6054,7 +6077,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 2983,
+      "oldindex": 2982,
       "title": "cycle tyres fuite du 2026-12-19"
     },
     {
@@ -6093,7 +6116,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 2984,
+      "oldindex": 2983,
       "title": "le cyclo fuite du 2026-12-19"
     },
     {
@@ -6132,7 +6155,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 2985,
+      "oldindex": 2984,
       "title": "patagonia fuite du 2026-12-19"
     },
     {
@@ -6168,7 +6191,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Grand Albigeois (via GESBAC)",
       "index": 2985,
       "title": "Grand Albigeois (via GESBAC)",
-      "oldindex": 2986
+      "oldindex": 2985
     },
     {
       "Name": "Le Creuset (via Yotpo)",
@@ -6203,7 +6226,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Le Creuset (via Yotpo)",
       "index": 2986,
       "title": "Le Creuset (via Yotpo)",
-      "oldindex": 2987
+      "oldindex": 2986
     },
     {
       "Name": "Zoomalia",
@@ -6238,7 +6261,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Zoomalia",
       "index": 2987,
       "title": "Zoomalia",
-      "oldindex": 2988
+      "oldindex": 2987
     },
     {
       "Name": "leclerc",
@@ -6278,7 +6301,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 2989,
+      "oldindex": 2988,
       "title": "leclerc fuite du 2026-12-19"
     },
     {
@@ -6317,7 +6340,7 @@
       "content": "Aucune description disponible pour cette fuite de données.",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "oldindex": 2990,
+      "oldindex": 2989,
       "title": "les jours fuite du 2026-12-19"
     },
     {
@@ -6354,7 +6377,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Wylson et Fuchsia Paris (via Arobases)",
       "index": 2990,
       "title": "Wylson et Fuchsia Paris (via Arobases)",
-      "oldindex": 2991
+      "oldindex": 2990
     },
     {
       "Name": "Challenge Diffusion (via Arobases)",
@@ -6389,7 +6412,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Challenge Diffusion (via Arobases)",
       "index": 2991,
       "title": "Challenge Diffusion (via Arobases)",
-      "oldindex": 2992
+      "oldindex": 2991
     },
     {
       "Name": "Bijouterie Salam (via Arobases)",
@@ -6424,7 +6447,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Bijouterie Salam (via Arobases)",
       "index": 2992,
       "title": "Bijouterie Salam (via Arobases)",
-      "oldindex": 2993
+      "oldindex": 2992
     },
     {
       "Name": "Solidaris Brabant",
@@ -6459,7 +6482,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Solidaris Brabant",
       "index": 2993,
       "title": "Solidaris Brabant",
-      "oldindex": 2994
+      "oldindex": 2993
     },
     {
       "Name": "Rolex",
@@ -6494,7 +6517,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Rolex",
       "index": 2994,
       "title": "Rolex",
-      "oldindex": 2995
+      "oldindex": 2994
     },
     {
       "Name": "Mairie de Thiverval-Grignon",
@@ -6531,7 +6554,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Mairie de Thiverval-Grignon",
       "index": 2995,
       "title": "Mairie de Thiverval-Grignon",
-      "oldindex": 2996
+      "oldindex": 2995
     },
     {
       "Name": "Numeripharm",
@@ -6566,7 +6589,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Numeripharm",
       "index": 2996,
       "title": "Numeripharm",
-      "oldindex": 2997
+      "oldindex": 2996
     },
     {
       "Name": "C-Négoce",
@@ -6601,7 +6624,7 @@
       "lien": "https://haveibeenpwned.com/Breach/C-Négoce",
       "index": 2997,
       "title": "C-Négoce",
-      "oldindex": 2998
+      "oldindex": 2997
     },
     {
       "Name": "Rasoir Expert",
@@ -6636,7 +6659,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Rasoir Expert",
       "index": 2998,
       "title": "Rasoir Expert",
-      "oldindex": 2999
+      "oldindex": 2998
     },
     {
       "Name": "Equipièce",
@@ -6671,7 +6694,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Equipièce",
       "index": 2999,
       "title": "Equipièce",
-      "oldindex": 3000
+      "oldindex": 2999
     },
     {
       "Name": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -6707,7 +6730,7 @@
       "lien": "https://haveibeenpwned.com/Breach/AI Attack Tools are Making Margin Calls on Tech Debt",
       "index": 3000,
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "oldindex": 3001
+      "oldindex": 3000
     },
     {
       "Name": "Leocare piraté",
@@ -6759,7 +6782,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Leocare piraté",
       "index": 3001,
       "title": "Leocare piraté : les données d’assurés dérobées",
-      "oldindex": 3002
+      "oldindex": 3001
     },
     {
       "Name": "Auchan et Waltio",
@@ -6808,7 +6831,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Auchan et Waltio",
       "index": 3002,
       "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
-      "oldindex": 3003
+      "oldindex": 3002
     },
     {
       "Name": "Manifestations",
@@ -6860,7 +6883,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Manifestations",
       "index": 3003,
       "title": "Manifestations : les réseaux sociaux sous surveillance",
-      "oldindex": 3004
+      "oldindex": 3003
     },
     {
       "Name": "CONSUEL",
@@ -6895,7 +6918,7 @@
       "lien": "https://haveibeenpwned.com/Breach/CONSUEL",
       "index": 3004,
       "title": "CONSUEL",
-      "oldindex": 3005
+      "oldindex": 3004
     },
     {
       "Name": "bpost",
@@ -6930,7 +6953,7 @@
       "lien": "https://haveibeenpwned.com/Breach/bpost",
       "index": 3005,
       "title": "bpost",
-      "oldindex": 3006
+      "oldindex": 3005
     },
     {
       "Name": "Institut scientifique de service public (ISSeP)",
@@ -6967,7 +6990,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Institut scientifique de service public (ISSeP)",
       "index": 3006,
       "title": "Institut scientifique de service public (ISSeP)",
-      "oldindex": 3007
+      "oldindex": 3006
     },
     {
       "Name": "Kimai Valais (JM Contactless)",
@@ -7002,7 +7025,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Kimai Valais (JM Contactless)",
       "index": 3007,
       "title": "Kimai Valais (JM Contactless)",
-      "oldindex": 3008
+      "oldindex": 3007
     },
     {
       "Name": "Tunnel du Grand-Saint-Bernard (TGSB / SISEX)",
@@ -7037,7 +7060,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Tunnel du Grand-Saint-Bernard (TGSB / SISEX)",
       "index": 3008,
       "title": "Tunnel du Grand-Saint-Bernard (TGSB / SISEX)",
-      "oldindex": 3009
+      "oldindex": 3008
     },
     {
       "Name": "Office de tourisme de Fouesnant-les Glénan (via Nurtik)",
@@ -7072,7 +7095,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Office de tourisme de Fouesnant-les Glénan (via Nurtik)",
       "index": 3009,
       "title": "Office de tourisme de Fouesnant-les Glénan (via Nurtik)",
-      "oldindex": 3010
+      "oldindex": 3009
     },
     {
       "Name": "La Clusaz (via e-Liberty)",
@@ -7107,7 +7130,7 @@
       "lien": "https://haveibeenpwned.com/Breach/La Clusaz (via e-Liberty)",
       "index": 3010,
       "title": "La Clusaz (via e-Liberty)",
-      "oldindex": 3011
+      "oldindex": 3010
     },
     {
       "Name": "Le Journal du Dimanche (JDD)",
@@ -7142,7 +7165,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Le Journal du Dimanche (JDD)",
       "index": 3011,
       "title": "Le Journal du Dimanche (JDD)",
-      "oldindex": 3012
+      "oldindex": 3011
     },
     {
       "Name": "about-350000-albertans-may-be-affected-by-cyberattack-province-says",
@@ -7179,7 +7202,7 @@
       "lien": "https://haveibeenpwned.com/Breach/about-350000-albertans-may-be-affected-by-cyberattack-province-says",
       "index": 3012,
       "title": "About 350,000 Albertans may be affected by cyberattack, province says",
-      "oldindex": 3013
+      "oldindex": 3012
     },
     {
       "Name": "Unigift",
@@ -7214,7 +7237,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Unigift",
       "index": 3013,
       "title": "Unigift",
-      "oldindex": 3014
+      "oldindex": 3013
     },
     {
       "Name": "Université de Bâle (Universität Basel)",
@@ -7249,7 +7272,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Université de Bâle (Universität Basel)",
       "index": 3014,
       "title": "Université de Bâle (Universität Basel)",
-      "oldindex": 3015
+      "oldindex": 3014
     },
     {
       "Name": "utmb-caprices-festival-foire-du-valais-un-piratage-massif-menace-les-donnes-de-festivaliers",
@@ -7282,7 +7305,7 @@
       "lien": "https://haveibeenpwned.com/Breach/utmb-caprices-festival-foire-du-valais-un-piratage-massif-menace-les-donnes-de-festivaliers",
       "index": 3015,
       "title": "UTMB, Caprices Festival, Foire du Valais : un piratage massif menace les données de festivaliers",
-      "oldindex": 3016
+      "oldindex": 3015
     },
     {
       "Name": "Alberta victime d’une",
@@ -7315,7 +7338,7 @@
       "lien": "https://haveibeenpwned.com/Breach/Alberta victime d’une",
       "index": 3016,
       "title": "Alberta victime d’une fuite visant 350 000 résidents",
-      "oldindex": 3017
+      "oldindex": 3016
     },
     {
       "Name": "Nation Informatique & Azaccessoires (via Arobases)",
@@ -14084,36 +14107,6 @@
       "nsfwConfidence": 0,
       "oldindex": 2790,
       "title": "otterbox fuite du 2026-12-10"
-    },
-    {
-      "Name": "clermont métropole fuite du 2026-12-10",
-      "Title": "clermont métropole fuite du 2026-12-10",
-      "Domain": null,
-      "BreachDate": "2026-12-10T00:00:00.000Z",
-      "AddedDate": "2026-12-26T22:58:29.902Z",
-      "ModifiedDate": "2026-12-26T22:58:29.902Z",
-      "PwnCount": 0,
-      "Description": "",
-      "LogoPath": "https://logos.haveibeenpwned.com/List.png",
-      "Attribution": null,
-      "DisclosureUrl": null,
-      "DataClasses": [],
-      "IsVerified": false,
-      "IsFabricated": false,
-      "IsSensitive": false,
-      "IsRetired": false,
-      "IsSpamList": false,
-      "IsMalware": false,
-      "IsSubscriptionFree": false,
-      "IsStealerLog": false,
-      "slug": "clermont-m-tropole-fuite-du-2026-12-10",
-      "path": "https://bonjourlafuite.eu.org/img/clermont-metropole.png",
-      "formattedDate": "2026-12-10",
-      "index": 2792,
-      "tags": [],
-      "lien": "https://bonjourlafuite.eu.org/img/clermont-metropole.png",
-      "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
     },
     {
       "Name": "Printemps",
@@ -35532,35 +35525,6 @@
       "title": "Institut national d'études démographiques (Ined)"
     },
     {
-      "Name": "solutions30 fuite du 2026-10-21",
-      "Title": "solutions30 fuite du 2026-10-21",
-      "Domain": null,
-      "BreachDate": "2026-10-21T00:00:00.000Z",
-      "AddedDate": "2026-12-26T22:58:30.020Z",
-      "ModifiedDate": "2026-12-26T22:58:30.020Z",
-      "PwnCount": 0,
-      "Description": "",
-      "LogoPath": "https://logos.haveibeenpwned.com/List.png",
-      "Attribution": null,
-      "DisclosureUrl": null,
-      "DataClasses": [],
-      "IsVerified": false,
-      "IsFabricated": false,
-      "IsSensitive": false,
-      "IsRetired": false,
-      "IsSpamList": false,
-      "IsMalware": false,
-      "IsSubscriptionFree": false,
-      "IsStealerLog": false,
-      "slug": "solutions30-fuite-du-2026-10-21",
-      "path": "https://www.cyberattaque.org/solutions30-103-millions-de-lignes-mises-en-vente-les-clients-de-grands-groupes-exposes/",
-      "formattedDate": "2026-10-21",
-      "index": 2185,
-      "tags": [],
-      "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
-    },
-    {
       "Name": "Livre officiel des origines félines (LOOF)",
       "Title": "Livre officiel des origines félines (LOOF)",
       "Domain": "frenchbreaches.com",
@@ -38271,36 +38235,6 @@
       "lien": "https://haveibeenpwned.com/Breach/Trump Mobile serait victime d'un groupe de ransomware",
       "oldindex": 2095,
       "title": "Trump Mobile serait victime d'un groupe de ransomware"
-    },
-    {
-      "Name": "maileva fuite du 2026-10-6",
-      "Title": "maileva fuite du 2026-10-6",
-      "Domain": null,
-      "BreachDate": "2026-10-6",
-      "AddedDate": "2026-12-26T22:58:29.975Z",
-      "ModifiedDate": "2026-12-26T22:58:29.975Z",
-      "PwnCount": 0,
-      "Description": "",
-      "LogoPath": "https://logos.haveibeenpwned.com/List.png",
-      "Attribution": null,
-      "DisclosureUrl": null,
-      "DataClasses": [],
-      "IsVerified": false,
-      "IsFabricated": false,
-      "IsSensitive": false,
-      "IsRetired": false,
-      "IsSpamList": false,
-      "IsMalware": false,
-      "IsSubscriptionFree": false,
-      "IsStealerLog": false,
-      "slug": "maileva-fuite-du-2026-10-6",
-      "path": "https://bonjourlafuite.eu.org/img/maileva.png",
-      "formattedDate": "2026-10-06",
-      "index": 2096,
-      "tags": [],
-      "lien": "https://bonjourlafuite.eu.org/img/maileva.png",
-      "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
     },
     {
       "Name": "Réussir",
@@ -43075,36 +43009,6 @@
       "lien": "https://haveibeenpwned.com/Breach/Neogen",
       "oldindex": 1955,
       "title": "Neogen"
-    },
-    {
-      "Name": "lcommerce fuite du 2026-8-29",
-      "Title": "lcommerce fuite du 2026-8-29",
-      "Domain": null,
-      "BreachDate": "2026-8-29",
-      "AddedDate": "2026-12-26T22:58:29.964Z",
-      "ModifiedDate": "2026-12-26T22:58:29.964Z",
-      "PwnCount": 0,
-      "Description": "",
-      "LogoPath": "https://logos.haveibeenpwned.com/List.png",
-      "Attribution": null,
-      "DisclosureUrl": null,
-      "DataClasses": [],
-      "IsVerified": false,
-      "IsFabricated": false,
-      "IsSensitive": false,
-      "IsRetired": false,
-      "IsSpamList": false,
-      "IsMalware": false,
-      "IsSubscriptionFree": false,
-      "IsStealerLog": false,
-      "slug": "lcommerce-fuite-du-2026-8-29",
-      "path": "https://bonjourlafuite.eu.org/img/lcommerce.png",
-      "formattedDate": "2026-08-29",
-      "index": 1956,
-      "tags": [],
-      "lien": "https://bonjourlafuite.eu.org/img/lcommerce.png",
-      "IsCritical": false,
-      "SeverityLevel": "FAIBLE"
     },
     {
       "Name": "Ultra Premium Direct",
@@ -62316,6 +62220,36 @@
       "title": "lilagora fuite du 2026-4-10"
     },
     {
+      "Name": "son fuite du 2026-4-10",
+      "Title": "son fuite du 2026-4-10",
+      "Domain": null,
+      "BreachDate": "2026-4-10",
+      "AddedDate": "2026-12-27T02:29:58.883Z",
+      "ModifiedDate": "2026-12-27T02:29:58.883Z",
+      "PwnCount": 0,
+      "Description": "Nom\nprénom • Adresse email • Adresse postale • Numéro de téléphone • Historique des commandes •",
+      "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+      "Attribution": null,
+      "DisclosureUrl": null,
+      "DataClasses": [],
+      "IsVerified": false,
+      "IsFabricated": false,
+      "IsSensitive": false,
+      "IsRetired": false,
+      "IsSpamList": false,
+      "IsMalware": false,
+      "IsSubscriptionFree": false,
+      "IsStealerLog": false,
+      "slug": "son-fuite-du-2026-4-10",
+      "path": "https://bonjourlafuite.eu.org/img/son-video.png",
+      "formattedDate": "2026-04-10",
+      "index": 1483,
+      "tags": [],
+      "lien": "https://bonjourlafuite.eu.org/img/son-video.png",
+      "IsCritical": false,
+      "SeverityLevel": "FAIBLE"
+    },
+    {
       "Name": "DCL (Diplôme de Compétence en Langue)",
       "Title": "DCL (Diplôme de Compétence en Langue)",
       "Domain": "education.gouv.fr",
@@ -63088,6 +63022,39 @@
       "nsfwConfidence": 0,
       "oldindex": 1449,
       "title": "gold union fuite du 2026-4-2",
+      "tags": [],
+      "IsCritical": true,
+      "SeverityLevel": "CRITIQUE"
+    },
+    {
+      "Name": "SongTrivia2",
+      "Title": "SongTrivia2",
+      "Domain": "songtrivia2.io",
+      "BreachDate": "2026-04-02",
+      "AddedDate": "2026-04-04T01:59:01Z",
+      "ModifiedDate": "2026-04-04T01:59:01Z",
+      "PwnCount": 291739,
+      "Description": "In April 2026, the music trivia platform SongTrivia2 suffered a data breach that was subsequently published to a public hacking forum. The data contained a total of 291k unique email addresses sourced from either Google OAuth logins or accounts created on the site, the latter also containing bcrypt password hashes. The data also included names, usernames and avatars.",
+      "LogoPath": "https://logos.haveibeenpwned.com/SongTrivia2.png",
+      "Attribution": null,
+      "DisclosureUrl": null,
+      "DataClasses": [
+        "Adresses email",
+        "Adresses postales",
+        "Auth tokens",
+        "Avatars",
+        "Mots de passe",
+        "Noms"
+      ],
+      "IsVerified": true,
+      "IsFabricated": false,
+      "IsSensitive": false,
+      "IsRetired": false,
+      "IsSpamList": false,
+      "IsMalware": false,
+      "IsSubscriptionFree": false,
+      "IsStealerLog": false,
+      "index": 1450,
       "tags": [],
       "IsCritical": true,
       "SeverityLevel": "CRITIQUE"
