@@ -294,7 +294,7 @@
             <h2>Mini résumé (pour X / Twitter)</h2>
             <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; padding: 1em; margin-bottom: 1em;">
               <p style="margin: 0 0 0.8em 0; color: var(--text-secondary); line-height: 1.6;">${breach.resume}</p>
-              <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent((breach.Title || breach.Name) + ' — ' + breach.resume)}&url=${encodeURIComponent(location.origin + '/fuites/' + encodeURIComponent(idOf(breach)) + '/')}" target="_blank" rel="noopener noreferrer" class="nav-btn primary" style="display: inline-block;">𝕏 Poster sur Twitter</a>
+              <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent((breach.Title || breach.Name) + ' — ' + breach.resume)}&url=${encodeURIComponent(location.origin + '/fuites/?id=' + idOf(breach))}" target="_blank" rel="noopener noreferrer" class="nav-btn primary" style="display: inline-block;">𝕏 Poster sur Twitter</a>
             </div>` : ''}
 
             ${breach.DataClasses && breach.DataClasses.length > 0 ? `
