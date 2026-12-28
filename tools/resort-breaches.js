@@ -1,13 +1,29 @@
 'use strict';
 
 const fs = require('fs');
-const https = require('https');
 const path = require('path');
 const { NSFWDetector } = require('../nsfw-detector');
 
 const { getBreachesDB } = require('../scripts/db');
 
 const baseDir = process.cwd();
+
+// Liste officielle HIBP en cache (écrite par tools/fix-fabricated-links.js).
+// Sert à ne JAMAIS fabriquer de lien HIBP : on n'en pose un que si le nom
+// de la fiche correspond à un breach officiel de la liste.
+const HIBP_CACHE = path.join(baseDir, 'hibp-official-cache.json');
+const hibpOfficialByNorm = new Map();
+const normName = (s) => String(s || '').toLowerCase().normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '').trim();
+if (fs.existsSync(HIBP_CACHE)) {
+  try {
+    const list = JSON.parse(fs.readFileSync(HIBP_CACHE, 'utf8'));
+    list.forEach((b) => hibpOfficialByNorm.set(normName(b.Name), b.Name));
+    console.log('Cache HIBP officiel chargé : ' + list.length + ' breaches.');
+  } catch (e) {
+    console.error('Cache HIBP illisible, aucun lien HIBP ne sera ajouté :', e.message);
+  }
+}
 
 /**
  * Safely extract the hostname from a URL string.
@@ -37,33 +53,9 @@ const nsfwDetector = new NSFWDetector(
 
 
 // Fonction pour vérifier un lien HIBP de manière asynchrone
-function verifyHibpLink(slug) {
-  return new Promise((resolve) => {
-    const url = `https://haveibeenpwned.com/api/v3/breach/${encodeURIComponent(slug)}`;
-    
-    const req = https.get(url, { 
-      headers: { 'User-Agent': 'Mozilla/5.0' },
-      timeout: 5000 
-    }, (res) => {
-      if (res.statusCode === 200) {
-        resolve(`https://haveibeenpwned.com/Breach/${slug}`);
-      } else {
-        resolve(`https://haveibeenpwned.com/Breach/${slug}`); // Utiliser le lien par défaut même si non vérifié
-      }
-    });
-    
-    req.on('error', (e) => {
-      console.error(`Erreur lors de la vérification du lien HIBP pour ${slug}: ${e.message}`);
-      resolve(`https://haveibeenpwned.com/Breach/${slug}`); // Utiliser le lien par défaut en cas d'erreur
-    });
-    
-    req.on('timeout', () => {
-      req.destroy();
-      console.warn(`Timeout lors de la vérification du lien HIBP pour ${slug}`);
-      resolve(`https://haveibeenpwned.com/Breach/${slug}`); // Utiliser le lien par défaut en cas de timeout
-    });
-  });
-}
+// SUPPRIMÉE : elle renvoyait l'URL fabriquée même quand l'API répondait 404.
+// La validation des liens HIBP est assurée par tools/fix-fabricated-links.js
+// (comparaison avec la liste officielle des breaches).
 
 // Fonction principale asynchrone
 async function processBreaches() {
@@ -117,9 +109,6 @@ async function processBreaches() {
   let i = -1;
   const invalidcategory = ["hygiène numérique", "sécurité", "cybersécurité", "cybercriminalité", "cyberguerre"];
   
-  // Préparer les vérifications de liens
-  const linkVerifications = [];
-
   // Première passe: traiter les données de base
   db.breaches.forEach((breach) => {
     if (breach == null) {
@@ -238,37 +227,20 @@ async function processBreaches() {
     }
     
 
-    if (!Object.keys(breach).includes("lien") || breach.lien === null || String(breach.lien).includes('undefined')) {
-      let fixSlug = breach.Name;
-      if (breach.path && breach.path.includes("breaches/")) {
-        fixSlug = breach.path.split("breaches/")[1];
+    // Ne jamais fabriquer de lien HIBP à partir du nom : on n'en pose un que
+    // si le nom correspond à un breach officiel (cache hibp-official-cache.json).
+    if (!Object.keys(breach).includes("lien") || breach.lien === null || String(breach.lien).includes('undefined') || String(breach.lien).trim() === '') {
+      breach.lien = '';
+      const officialName = hibpOfficialByNorm.get(normName(breach.Name || breach.Title));
+      if (officialName) {
+        breach.lien = 'https://haveibeenpwned.com/Breach/' + officialName;
       }
-      breach.lien = fixSlug && fixSlug !== 'undefined' ? "https://haveibeenpwned.com/Breach/" + fixSlug : "https://haveibeenpwned.com/";
     }
 
     if (breach?.validated) {
       breach.IsRetired = false;
     }
   });
-
-  // Vérifier les liens si nécessaire (désactivé par défaut pour éviter les ralentissements)
-  if (linkVerifications.length > 0) {
-    console.log(`Vérification de ${linkVerifications.length} liens...`);
-    const verificationPromises = linkVerifications.map(({ breach, slug }) =>
-      verifyHibpLink(slug).then(link => {
-        breach.lien = link;
-      }).catch(err => {
-        console.error(`Erreur lors de la vérification de ${slug}:`, err.message);
-      })
-    );
-
-    try {
-      await Promise.all(verificationPromises);
-      console.log('Vérification des liens terminée.');
-    } catch (err) {
-      console.error('Erreur lors de la vérification des liens:', err.message);
-    }
-  }
 
   // Filtrer et indexer
   db.breaches = db.breaches.filter(breach => !breach.IsRetired);
