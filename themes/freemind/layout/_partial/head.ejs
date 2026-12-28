@@ -31,6 +31,17 @@
   <% if (page.title){ %><meta property="og:title" content="<%= page.title %>"/><% } %>
   <meta property="og:site_name" content="<%= config.title %>"/>
 
+  <%# Cartes sociales complètes pour les pages récap (og:/twitter: avec le résumé) %>
+  <% if (page.layout === 'recap' && page.description){ %>
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="<%= page.description %>">
+  <meta property="og:url" content="<%= full_url_for(page.path) %>">
+  <link rel="canonical" href="<%= full_url_for(page.path) %>">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="<%= page.title ? page.title + ' | ' + config.title : config.title %>">
+  <meta name="twitter:description" content="<%= page.description %>">
+  <% } %>
+
   <% if(page.cover) { %>
     <meta property="og:image" content="<%= page.cover %>" />
   <% } else { %>
