@@ -28,29 +28,32 @@
   <% if (page.keywords){ %><meta name="keywords" content="<%= page.keywords %>"><% } %>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 
-  <% if (page.title){ %><meta property="og:title" content="<%= page.title %>"/><% } %>
-  <meta property="og:site_name" content="<%= config.title %>"/>
-
-  <%# Cartes sociales complètes pour les pages récap (og:/twitter: avec le résumé) %>
-  <% if (page.layout === 'recap' && page.description){ %>
-  <%
-    var recapPath = String(page.path || '').replace(/index\.html$/, '').replace(/\.html$/, '/');
-    var recapUrl = full_url_for(recapPath);
+  <%#
+    Meta sociales unifiées (og:/twitter:) pour toutes les pages :
+    - titre    : page.title + nom du site
+    - description : page.description > config.description > texte par défaut
+    - image    : page.cover > config.cover > images/og-default.png (1200x630)
+    - URL      : canonique normalisée (index.html -> dossier, .html -> slash)
   %>
-  <meta property="og:type" content="website">
-  <meta property="og:description" content="<%= page.description %>">
-  <meta property="og:url" content="<%= recapUrl %>">
-  <link rel="canonical" href="<%= recapUrl %>">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="<%= page.title ? page.title + ' | ' + config.title : config.title %>">
-  <meta name="twitter:description" content="<%= page.description %>">
-  <% } %>
-
-  <% if(page.cover) { %>
-    <meta property="og:image" content="<%= page.cover %>" />
-  <% } else { %>
-    <meta property="og:image" content="<%= config.cover %>"/>
-  <% } %>
+  <%
+    var socialTitle = page.title ? page.title + ' | ' + config.title : config.title;
+    var socialDesc = page.description || config.description || 'Veille cybersécurité : fuites de données, fiches détaillées et récapitulatifs annuels.';
+    var socialImage = page.cover || config.cover || (String(config.url).replace(/\/+$/, '') + config.root + 'images/og-default.png');
+    var socialPath = String(page.path || '').replace(/index\.html$/, '').replace(/\.html$/, '/');
+    var socialUrl = full_url_for(socialPath);
+    var socialType = (page.layout === 'post') ? 'article' : 'website';
+  %>
+  <meta property="og:site_name" content="<%= config.title %>"/>
+  <meta property="og:type" content="<%= socialType %>">
+  <meta property="og:title" content="<%= socialTitle %>">
+  <meta property="og:description" content="<%= socialDesc %>">
+  <meta property="og:image" content="<%= socialImage %>">
+  <meta property="og:url" content="<%= socialUrl %>">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<%= socialTitle %>">
+  <meta name="twitter:description" content="<%= socialDesc %>">
+  <meta name="twitter:image" content="<%= socialImage %>">
+  <link rel="canonical" href="<%= socialUrl %>">
 
   <% if (theme.rss){ %>
     <link rel="alternative" href="<%- url_for(theme.rss) %>" title="<%= config.title %>" type="application/atom+xml">

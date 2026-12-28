@@ -71,7 +71,7 @@ function main() {
     pages.push({
       file: path.join(OUT_DIR, y + '.md'),
       content: '---\n'
-        + 'title: "Récap fuites ' + y + '"\n'
+        + 'title: "Récap fuites ' + y + ' : synthèse annuelle"\n'
         + 'layout: "recap"\n'
         + 'year: ' + y + '\n'
         + 'description: "Récap fuites ' + y + ' : ' + fmt(s.count) + ' incidents recensés, '
