@@ -40,8 +40,8 @@ const CLOSE_MS = 90 * DAY_MS;
 // merge = slug de la fiche absorbée puis supprimée.
 const MANUAL_MERGES = [
   {
-    keep: 'amendesgouvfr-dgfip-antai',
-    merge: 'agence-nationale-de-traitement-automatis-des-infractions-antai-fuite-du-2026-12-24',
+    keep: 'amendes-gouv-fr-dgfip-antai-2026-12-24',
+    merge: 'agence-nationale-de-traitement-automatise-des-infractions-an-2026-12-24',
     note: 'ANTAI 2026-12-24 : même incident (fuite frenchbreaches + fiche Manuel franceinfo)',
     overrides: { Domain: 'amendes.gouv.fr', LogoPath: '' }
   }
@@ -53,7 +53,11 @@ const MANUAL_MERGES = [
 // vers la page HIBP 2022, ce qui est peut-être faux. Ne pas fusionner tant que
 // l'utilisateur n'a pas tranché.
 const MANUAL_EXCLUDE = [
-  ['la-poste-mobile', 'lapostemobile']
+  ['la-poste-mobile-2026-10-21', 'lapostemobile-2022-07-04'],
+  // Sport 2000 : fiche frenchbreaches (2024-12-19, sans description) vs fiche
+  // HIBP officielle Sport2000 (2024-04-18, 3,19 M comptes) — incident distinct
+  // possible (même ambiguïté que La Poste Mobile), en attente de décision.
+  ['sport-2000-2024-12-19', 'sport2000-2024-04-18']
 ];
 const excludedKey = (a, b) => [String(a || ''), String(b || '')].sort().join('|');
 const EXCLUDED_PAIRS = new Set(MANUAL_EXCLUDE.map(([a, b]) => excludedKey(a, b)));
