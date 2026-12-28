@@ -101,7 +101,7 @@
                   };
                 %>
                   <li class="tw-border-b tw-border-slate-900 tw-pb-2">
-                    <a href="<%- url_for('/fuites?id=' + breach.index) %>" class="tw-flex tw-justify-between tw-items-start tw-text-sm tw-text-slate-400 hover:tw-text-sky-300 tw-no-underline">
+                    <a href="<%- url_for('/fuites?id=' + (breach.slug || breach.index)) %>" class="tw-flex tw-justify-between tw-items-start tw-text-sm tw-text-slate-400 hover:tw-text-sky-300 tw-no-underline">
                       <span class="tw-truncate tw-mr-2">
                         <%= breach.Title || breach.Name %>
                         <% if (breach.SeverityLevel) { %>

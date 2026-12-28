@@ -53,6 +53,9 @@
     const container = document.getElementById('fuites-container');
     const params = new URLSearchParams(window.location.search);
     const breachId = params.get('id');
+    // Identifiant stable pour les URL : le slug (ne change pas aux réindexations).
+    // Repli sur l'index numérique pour les fiches sans slug.
+    const idOf = (b) => String(b.slug || b.index);
 
     container.addEventListener('change', (e) => {
       if (e.target && e.target.id === 'fuites-sort') {
@@ -103,7 +106,12 @@
         const sorted = sortBreaches(allBreaches, currentSort);
 
         if (breachId !== null) {
-          const currentIndex = sorted.findIndex(b => b.index == breachId );
+          // Recherche par slug d'abord (URL stables), puis par index numérique
+          // (anciens liens partagés, les index changent à chaque réindexation).
+          let currentIndex = sorted.findIndex(b => String(b.slug || '') === breachId);
+          if (currentIndex === -1 && /^\d+$/.test(breachId)) {
+            currentIndex = sorted.findIndex(b => String(b.index) === breachId);
+          }
           if (currentIndex !== -1) {
             renderDetails(sorted, currentIndex);
           } else {
@@ -186,12 +194,12 @@
             <div class="nsfw-warning">
               <h3>⚠️ Contenu NSFW</h3>
               <p>Ce lien peut contenir du contenu sensible.</p>
-              <button data-nsfw-index="${breach.index}" class="show-nsfw-link">Révéler la fuite</button>
-              <a href="/fuites?id=${breach.index}" data-nsfw-id="${breach.index}" class="title-link hidden">${breach.Title || breach.Name}</a>
+              <button data-nsfw-index="${idOf(breach)}" class="show-nsfw-link">Révéler la fuite</button>
+              <a href="/fuites?id=${encodeURIComponent(idOf(breach))}" data-nsfw-id="${idOf(breach)}" class="title-link hidden">${breach.Title || breach.Name}</a>
             </div>
           `;
         } else {
-          contentHtml = `<a href="/fuites?id=${breach.index}" class="title-link">${breach.Title || breach.Name}</a>`;
+          contentHtml = `<a href="/fuites?id=${encodeURIComponent(idOf(breach))}" class="title-link">${breach.Title || breach.Name}</a>`;
         }
 
         let classesHtml = '';
@@ -303,9 +311,9 @@
           </div>
           
           <div class="nav-buttons">
-            ${prevBreach ? `<a href="/fuites?id=${prevBreach.index}" class="nav-btn">&larr; Précédent</a>` : '<span></span>'}
+            ${prevBreach ? `<a href="/fuites?id=${encodeURIComponent(idOf(prevBreach))}" class="nav-btn">&larr; Précédent</a>` : '<span></span>'}
             <a href="/fuites/" class="nav-btn primary">Retour à la liste</a>
-            ${nextBreach ? `<a href="/fuites?id=${nextBreach.index}" class="nav-btn">Suivant &rarr;</a>` : '<span></span>'}
+            ${nextBreach ? `<a href="/fuites?id=${encodeURIComponent(idOf(nextBreach))}" class="nav-btn">Suivant &rarr;</a>` : '<span></span>'}
           </div>
         </div>
       `;
