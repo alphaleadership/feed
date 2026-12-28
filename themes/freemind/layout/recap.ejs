@@ -1,0 +1,264 @@
+<%
+  // Récap annuel des fuites — rendu serveur à partir de site.data.breaches.
+  // Deux modes : page.year défini -> récap de l'année ; sinon -> index des années.
+  var allBreaches = (site.data && site.data.breaches && site.data.breaches.breaches) ? site.data.breaches.breaches : [];
+  var year = page.year ? parseInt(page.year, 10) : null;
+
+  function yearOf(b) {
+    var m = String(b.BreachDate || '').match(/(\d{4})/);
+    return m ? parseInt(m[1], 10) : null;
+  }
+  function fmtNum(n) {
+    return (n || 0).toLocaleString('fr-FR');
+  }
+  function esc(s) {
+    return String(s == null ? '' : s);
+  }
+
+  // Filtrage de base : pas de fiches retirées, années plausibles
+  var valid = allBreaches.filter(function (b) {
+    if (!b || b.IsRetired) return false;
+    var y = yearOf(b);
+    return y !== null && y >= 2000 && y <= 2100;
+  });
+
+  // Années disponibles (pour l'index et la navigation)
+  var yearsMap = {};
+  valid.forEach(function (b) {
+    var y = yearOf(b);
+    if (!yearsMap[y]) yearsMap[y] = { count: 0, victims: 0 };
+    yearsMap[y].count++;
+    yearsMap[y].victims += (b.PwnCount || 0);
+  });
+  var years = Object.keys(yearsMap).map(Number).sort(function (a, b) { return b - a; });
+
+  var yearBreaches = [];
+  if (year) {
+    yearBreaches = valid.filter(function (b) { return yearOf(b) === year; });
+  }
+
+  // Stats de l'année
+  var stats = null;
+  if (year) {
+    var victims = 0, sevCount = {}, classCount = {}, sourceCount = {}, monthCount = {};
+    yearBreaches.forEach(function (b) {
+      victims += (b.PwnCount || 0);
+      var sev = b.SeverityLevel || 'Non classé';
+      sevCount[sev] = (sevCount[sev] || 0) + 1;
+      (b.DataClasses || []).forEach(function (c) { classCount[c] = (classCount[c] || 0) + 1; });
+      var src = b.source || 'Inconnu';
+      sourceCount[src] = (sourceCount[src] || 0) + 1;
+      var m = String(b.BreachDate || '').match(/\d{4}-(\d{1,2})/);
+      var mo = m ? parseInt(m[1], 10) : 0;
+      if (mo >= 1 && mo <= 12) monthCount[mo] = (monthCount[mo] || 0) + 1;
+    });
+    var topVictims = yearBreaches.slice().sort(function (a, b) { return (b.PwnCount || 0) - (a.PwnCount || 0); }).slice(0, 10);
+    var topClasses = Object.keys(classCount).sort(function (a, b) { return classCount[b] - classCount[a]; }).slice(0, 8);
+    var topSources = Object.keys(sourceCount).sort(function (a, b) { return sourceCount[b] - sourceCount[a]; }).slice(0, 6);
+    var maxMonth = Math.max.apply(null, Object.keys(monthCount).map(function (k) { return monthCount[k]; }).concat([1]));
+    var sevOrder = ['CRITIQUE', 'ÉLEVÉ', 'MODÉRÉ', 'FAIBLE', 'Non classé'];
+    var prevYear = years.filter(function (y) { return y < year; }).sort(function (a, b) { return b - a; })[0];
+    var nextYear = years.filter(function (y) { return y > year; }).sort(function (a, b) { return a - b; })[0];
+    stats = {
+      count: yearBreaches.length,
+      victims: victims,
+      critical: (sevCount['CRITIQUE'] || 0) + (sevCount['ÉLEVÉ'] || 0),
+      sources: Object.keys(sourceCount).length,
+      sevCount: sevCount, sevOrder: sevOrder,
+      topVictims: topVictims, topClasses: topClasses, classCount: classCount,
+      topSources: topSources, sourceCount: sourceCount,
+      monthCount: monthCount, maxMonth: maxMonth,
+      prevYear: prevYear, nextYear: nextYear
+    };
+  }
+  var monthNames = ['Jan', 'Fév', 'Mar', 'Avr', 'Mai', 'Juin', 'Juil', 'Août', 'Sep', 'Oct', 'Nov', 'Déc'];
+%>
+<style>
+  :root {
+    --bg-main: #0c1022;
+    --bg-card: #161c36;
+    --border-color: #2a3358;
+    --text-primary: #eef2ff;
+    --text-secondary: #b6c2dd;
+    --accent: #a3e635;
+    --accent-hover: #bef264;
+  }
+  .recap-container {
+    padding: 2em 1em;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: var(--text-primary);
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .recap-container h1 { font-size: 2em; font-weight: 600; margin: 0 0 0.3em 0; }
+  .recap-container h2 {
+    font-size: 1.25em; font-weight: 600; margin: 1.8em 0 0.8em 0;
+    padding-bottom: 0.4em; border-bottom: 1px solid var(--border-color);
+  }
+  .recap-sub { color: var(--text-secondary); margin: 0 0 1.5em 0; }
+  .recap-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1em; margin-bottom: 1em; }
+  .recap-kpi {
+    background: var(--bg-card); border: 1px solid var(--border-color);
+    border-radius: 10px; padding: 1.2em;
+  }
+  .recap-kpi .num { font-size: 1.8em; font-weight: 700; color: var(--accent); }
+  .recap-kpi .lbl { color: var(--text-secondary); font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.3em; }
+  .recap-card {
+    background: var(--bg-card); border: 1px solid var(--border-color);
+    border-radius: 10px; padding: 1.2em; margin-bottom: 1em;
+  }
+  .recap-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1em; }
+  .recap-bar-row { display: flex; align-items: center; gap: 0.6em; margin: 0.35em 0; font-size: 0.9em; }
+  .recap-bar-row .name { min-width: 110px; color: var(--text-secondary); }
+  .recap-bar-track { flex: 1; background: #0c1022; border-radius: 6px; height: 14px; overflow: hidden; border: 1px solid var(--border-color); }
+  .recap-bar-fill { background: var(--accent); height: 100%; border-radius: 6px; }
+  .recap-bar-row .val { min-width: 60px; text-align: right; color: var(--text-primary); }
+  .recap-table { width: 100%; border-collapse: collapse; font-size: 0.92em; }
+  .recap-table th {
+    text-align: left; color: var(--text-secondary); font-weight: 600;
+    padding: 0.5em 0.6em; border-bottom: 1px solid var(--border-color);
+    text-transform: uppercase; font-size: 0.78em; letter-spacing: 0.05em;
+  }
+  .recap-table td { padding: 0.5em 0.6em; border-bottom: 1px solid #1c2340; }
+  .recap-table a { color: var(--accent); text-decoration: none; }
+  .recap-table a:hover { color: var(--accent-hover); text-decoration: underline; }
+  .recap-months { display: flex; align-items: flex-end; gap: 6px; height: 120px; padding-top: 1em; }
+  .recap-month { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .recap-month .bar { width: 100%; background: var(--accent); border-radius: 4px 4px 0 0; min-height: 2px; }
+  .recap-month .lbl { font-size: 0.7em; color: var(--text-secondary); margin-top: 4px; }
+  .recap-month .val { font-size: 0.7em; color: var(--text-primary); }
+  .recap-nav { display: flex; flex-wrap: wrap; gap: 0.5em; margin: 1.5em 0; }
+  .recap-nav a, .recap-yearlink {
+    display: inline-block; padding: 0.4em 0.9em; border-radius: 8px;
+    background: var(--bg-card); border: 1px solid var(--border-color);
+    color: var(--text-primary); text-decoration: none; font-size: 0.9em;
+  }
+  .recap-nav a:hover, .recap-yearlink:hover { border-color: var(--accent); color: var(--accent); }
+  .recap-yearlink.current { border-color: var(--accent); color: var(--accent); }
+  .recap-badge {
+    display: inline-block; padding: 0.15em 0.6em; border-radius: 10px;
+    font-size: 0.75em; font-weight: 600; text-transform: uppercase;
+  }
+  .sev-CRITIQUE { background: rgba(220,38,38,0.2); color: #fca5a5; border: 1px solid rgba(220,38,38,0.4); }
+  .sev-ÉLEVÉ { background: rgba(251,191,36,0.2); color: #fcd34d; border: 1px solid rgba(251,191,36,0.4); }
+  .sev-MODÉRÉ { background: rgba(59,130,246,0.2); color: #93c5fd; border: 1px solid rgba(59,130,246,0.4); }
+  .sev-FAIBLE { background: rgba(107,114,128,0.2); color: #d1d5db; border: 1px solid rgba(107,114,128,0.4); }
+  .sev-Non { background: rgba(107,114,128,0.15); color: #b6c2dd; border: 1px solid var(--border-color); }
+</style>
+
+<div class="recap-container">
+<% if (!year) { %>
+  <h1>Récapitulatifs annuels des fuites</h1>
+  <p class="recap-sub">Une page de synthèse par année : volume, victimes, sévérités et principales fuites.</p>
+  <div class="recap-card">
+    <table class="recap-table">
+      <thead>
+        <tr><th>Année</th><th>Fuites</th><th>Victimes (cumul)</th><th></th></tr>
+      </thead>
+      <tbody>
+      <% years.forEach(function (y) { %>
+        <tr>
+          <td><strong><%= y %></strong></td>
+          <td><%= fmtNum(yearsMap[y].count) %></td>
+          <td><%= fmtNum(yearsMap[y].victims) %></td>
+          <td><a class="recap-yearlink" href="<%- url_for('/recap/' + y + '/') %>">Voir le récap →</a></td>
+        </tr>
+      <% }); %>
+      </tbody>
+    </table>
+  </div>
+  <p class="recap-sub">Liste complète et recherche : <a href="<%- url_for('/fuites/') %>" style="color: var(--accent);">/fuites/</a></p>
+<% } else { %>
+  <h1>Récap fuites <%= year %></h1>
+  <p class="recap-sub"><%= fmtNum(stats.count) %> incident(s) recensé(s) en <%= year %> — synthèse générée automatiquement depuis la base.</p>
+
+  <div class="recap-nav">
+    <% if (stats.prevYear) { %><a href="<%- url_for('/recap/' + stats.prevYear + '/') %>">← <%= stats.prevYear %></a><% } %>
+    <a href="<%- url_for('/recap/') %>">Toutes les années</a>
+    <% if (stats.nextYear) { %><a href="<%- url_for('/recap/' + stats.nextYear + '/') %>"><%= stats.nextYear %> →</a><% } %>
+    <a href="<%- url_for('/fuites/') %>">Liste complète /fuites/</a>
+  </div>
+
+  <div class="recap-kpis">
+    <div class="recap-kpi"><div class="num"><%= fmtNum(stats.count) %></div><div class="lbl">Fuites recensées</div></div>
+    <div class="recap-kpi"><div class="num"><%= fmtNum(stats.victims) %></div><div class="lbl">Victimes (cumul PwnCount)</div></div>
+    <div class="recap-kpi"><div class="num"><%= fmtNum(stats.critical) %></div><div class="lbl">Sévérité critique / élevée</div></div>
+    <div class="recap-kpi"><div class="num"><%= fmtNum(stats.sources) %></div><div class="lbl">Sources distinctes</div></div>
+  </div>
+
+  <h2>Répartition par mois</h2>
+  <div class="recap-card">
+    <div class="recap-months">
+      <% for (var mo = 1; mo <= 12; mo++) { var c = stats.monthCount[mo] || 0; var h = Math.round(c / stats.maxMonth * 100); %>
+        <div class="recap-month" title="<%= monthNames[mo-1] %> : <%= c %> fuites">
+          <span class="val"><%= c || '' %></span>
+          <div class="bar" style="height: <%= h %>%;"></div>
+          <span class="lbl"><%= monthNames[mo-1] %></span>
+        </div>
+      <% } %>
+    </div>
+  </div>
+
+  <div class="recap-grid2">
+    <div>
+      <h2>Sévérité</h2>
+      <div class="recap-card">
+        <% stats.sevOrder.forEach(function (s) { var c = stats.sevCount[s] || 0; if (!c) return; var pct = Math.round(c / stats.count * 100); %>
+          <div class="recap-bar-row">
+            <span class="name"><%= s %></span>
+            <div class="recap-bar-track"><div class="recap-bar-fill" style="width: <%= pct %>%;"></div></div>
+            <span class="val"><%= c %> (<%= pct %>%)</span>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+    <div>
+      <h2>Données compromises (top)</h2>
+      <div class="recap-card">
+        <% stats.topClasses.forEach(function (c) { var n = stats.classCount[c]; var pct = Math.round(n / stats.count * 100); %>
+          <div class="recap-bar-row">
+            <span class="name" style="min-width: 140px;"><%= esc(c) %></span>
+            <div class="recap-bar-track"><div class="recap-bar-fill" style="width: <%= pct %>%;"></div></div>
+            <span class="val"><%= n %></span>
+          </div>
+        <% }); %>
+        <% if (!stats.topClasses.length) { %><p class="recap-sub">Aucune donnée classifiée pour cette année.</p><% } %>
+      </div>
+    </div>
+  </div>
+
+  <h2>Top 10 fuites par nombre de victimes</h2>
+  <div class="recap-card">
+    <table class="recap-table">
+      <thead><tr><th>Fuite</th><th>Date</th><th>Victimes</th><th>Sévérité</th></tr></thead>
+      <tbody>
+      <% stats.topVictims.forEach(function (b) { %>
+        <tr>
+          <td><a href="<%- url_for('/fuites?id=' + encodeURIComponent(String(b.slug || b.index))) %>"><%= esc(b.Title || b.Name) %></a></td>
+          <td><%= esc(String(b.BreachDate || '').slice(0, 10)) %></td>
+          <td><%= fmtNum(b.PwnCount) %></td>
+          <td><% if (b.SeverityLevel) { %><span class="recap-badge sev-<%= esc(b.SeverityLevel) %>"><%= esc(b.SeverityLevel) %></span><% } %></td>
+        </tr>
+      <% }); %>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Sources de l'année</h2>
+  <div class="recap-card">
+    <% stats.topSources.forEach(function (s) { var n = stats.sourceCount[s]; var pct = Math.round(n / stats.count * 100); %>
+      <div class="recap-bar-row">
+        <span class="name" style="min-width: 160px;"><%= esc(s) %></span>
+        <div class="recap-bar-track"><div class="recap-bar-fill" style="width: <%= pct %>%;"></div></div>
+        <span class="val"><%= n %> (<%= pct %>%)</span>
+      </div>
+    <% }); %>
+  </div>
+
+  <div class="recap-nav">
+    <% years.forEach(function (y) { %>
+      <a class="recap-yearlink <%= y === year ? 'current' : '' %>" href="<%- url_for('/recap/' + y + '/') %>"><%= y %></a>
+    <% }); %>
+  </div>
+<% } %>
+</div>
