@@ -33,10 +33,14 @@
 
   <%# Cartes sociales complètes pour les pages récap (og:/twitter: avec le résumé) %>
   <% if (page.layout === 'recap' && page.description){ %>
+  <%
+    var recapPath = String(page.path || '').replace(/index\.html$/, '').replace(/\.html$/, '/');
+    var recapUrl = full_url_for(recapPath);
+  %>
   <meta property="og:type" content="website">
   <meta property="og:description" content="<%= page.description %>">
-  <meta property="og:url" content="<%= full_url_for(page.path) %>">
-  <link rel="canonical" href="<%= full_url_for(page.path) %>">
+  <meta property="og:url" content="<%= recapUrl %>">
+  <link rel="canonical" href="<%= recapUrl %>">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="<%= page.title ? page.title + ' | ' + config.title : config.title %>">
   <meta name="twitter:description" content="<%= page.description %>">
