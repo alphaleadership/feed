@@ -34,6 +34,30 @@ const FILES = [
 const DAY_MS = 24 * 3600 * 1000;
 const CLOSE_MS = 90 * DAY_MS;
 
+// Fusions manuelles explicites (revues humainement) : paires de slugs
+// désignant le même incident mais que les règles automatiques ne détectent pas.
+// keep = slug de la fiche conservée (son URL /fuites/?id=<slug> reste valide),
+// merge = slug de la fiche absorbée puis supprimée.
+const MANUAL_MERGES = [
+  {
+    keep: 'amendesgouvfr-dgfip-antai',
+    merge: 'agence-nationale-de-traitement-automatis-des-infractions-antai-fuite-du-2026-12-24',
+    note: 'ANTAI 2026-12-24 : même incident (fuite frenchbreaches + fiche Manuel franceinfo)',
+    overrides: { Domain: 'amendes.gouv.fr', LogoPath: '' }
+  }
+];
+
+// Paires à ne JAMAIS fusionner automatiquement (en attente de décision humaine).
+// La Poste Mobile : la fiche frenchbreaches (2026-10-21) est peut-être un incident
+// DISTINCT du breach HIBP LaPosteMobile (2022) — son lien a été mappé automatiquement
+// vers la page HIBP 2022, ce qui est peut-être faux. Ne pas fusionner tant que
+// l'utilisateur n'a pas tranché.
+const MANUAL_EXCLUDE = [
+  ['la-poste-mobile', 'lapostemobile']
+];
+const excludedKey = (a, b) => [String(a || ''), String(b || '')].sort().join('|');
+const EXCLUDED_PAIRS = new Set(MANUAL_EXCLUDE.map(([a, b]) => excludedKey(a, b)));
+
 // Liens corrigés manuellement (vérifiés par curl) : les liens HIBP « alternatifs »
 // importés par frenchbreaches/fuitesinfos/xposedornot sont souvent fabriqués (404).
 // name -> nouveau lien ('' = lien mort supprimé, aucun lien valide trouvé).
@@ -98,6 +122,7 @@ function findGroups(breaches) {
       if (!B.key || B.stub || A.key !== B.key) continue;
       const close = A.day !== null && B.day !== null && Math.abs(A.day - B.day) <= CLOSE_MS;
       const sameLien = A.lien && A.lien === B.lien;
+      if (EXCLUDED_PAIRS.has(excludedKey(breaches[i].slug, breaches[j].slug))) continue;
       if (close || sameLien) union(i, j);
     }
   }
@@ -114,6 +139,7 @@ function findGroups(breaches) {
     let best = -1, bestRank = null;
     for (let j = 0; j < n; j++) {
       if (i === j || info[j].stub || !info[j].key) continue;
+      if (EXCLUDED_PAIRS.has(excludedKey(breaches[i].slug, breaches[j].slug))) continue;
       const B = info[j];
       if (A.day === null || B.day === null) continue;
       const diff = Math.abs(A.day - B.day);
@@ -136,6 +162,13 @@ function findGroups(breaches) {
     }
   }
 
+  // Fusions manuelles explicites (par slugs)
+  for (const m of MANUAL_MERGES) {
+    const ki = breaches.findIndex(b => String(b.slug || '') === m.keep);
+    const mi = breaches.findIndex(b => String(b.slug || '') === m.merge);
+    if (ki !== -1 && mi !== -1 && ki !== mi) union(ki, mi);
+  }
+
   const groups = new Map();
   for (let i = 0; i < n; i++) {
     const r = find(i);
@@ -145,10 +178,16 @@ function findGroups(breaches) {
   return { groups: [...groups.values()].filter(g => g.length > 1), stubAttach, info };
 }
 
-function mergeGroup(breaches, indices) {
-  const sorted = [...indices].sort((a, b) =>
-    completeness(breaches[b]) - completeness(breaches[a]) ||
-    (breaches[b].PwnCount || 0) - (breaches[a].PwnCount || 0));
+function mergeGroup(breaches, indices, forcedKeepSlug, overrides) {
+  let sorted;
+  if (forcedKeepSlug) {
+    const ki = indices.find(i => String(breaches[i].slug || '') === forcedKeepSlug);
+    sorted = ki !== undefined ? [ki, ...indices.filter(i => i !== ki)] : [...indices];
+  } else {
+    sorted = [...indices].sort((a, b) =>
+      completeness(breaches[b]) - completeness(breaches[a]) ||
+      (breaches[b].PwnCount || 0) - (breaches[a].PwnCount || 0));
+  }
   const golden = breaches[sorted[0]];
   const removed = sorted.slice(1).map(i => breaches[i]);
 
@@ -166,12 +205,13 @@ function mergeGroup(breaches, indices) {
     if (b.Description && String(b.Description).length > String(golden.Description || '').length) {
       golden.Description = b.Description;
     }
-    for (const f of ['Domain', 'lien', 'LogoPath', 'Title']) {
+    for (const f of ['Domain', 'lien', 'LogoPath', 'Title', 'path']) {
       if (!golden[f] && b[f]) golden[f] = b[f];
     }
     if (b.IsRetired === false) golden.IsRetired = false;
     golden.mergedFrom = [...new Set([...(golden.mergedFrom || []), b.source || 'inconnu'])];
   }
+  if (overrides) Object.assign(golden, overrides);
   return { golden, removed };
 }
 
@@ -187,8 +227,9 @@ for (const file of FILES) {
   console.log('\n=== ' + rel + ' : ' + before + ' entrées, ' + groups.length + ' groupes de doublons');
 
   for (const g of groups) {
-    const { golden, removed } = mergeGroup(breaches, g);
-    console.log('--- groupe de ' + g.length + ' -> garde « ' + golden.Name + ' » [' + golden.source + ']');
+    const manual = MANUAL_MERGES.find(m => g.some(i => String(breaches[i].slug || '') === m.keep));
+    const { golden, removed } = mergeGroup(breaches, g, manual ? manual.keep : null, manual ? manual.overrides : null);
+    console.log('--- groupe de ' + g.length + ' -> garde « ' + golden.Name + ' » [' + golden.source + ']' + (manual ? ' (fusion manuelle : ' + manual.note + ')' : ''));
     for (const b of removed) {
       console.log('    supprimé : « ' + b.Name + ' » [' + b.source + '] PwnCount=' + (b.PwnCount || 0) + ' date=' + String(b.BreachDate).slice(0, 10));
       removeIdx.add(breaches.indexOf(b));
