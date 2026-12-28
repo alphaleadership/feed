@@ -75,11 +75,18 @@ function fetchOfficial() {
 async function loadOfficial() {
   if (!REFRESH && fs.existsSync(CACHE)) {
     try {
-      const cached = JSON.parse(fs.readFileSync(CACHE, 'utf8'));
-      if (Array.isArray(cached) && cached.length > 0) {
-        console.log('Liste HIBP officielle chargée depuis le cache (' + cached.length + ' breaches).');
-        return cached;
+      // Cache de plus de 24 h : on rafraîchit (HIBP ajoute des breaches
+      // régulièrement — un cache périmé fait passer des liens légitimes
+      // pour des liens « fabriqués »).
+      const ageMs = Date.now() - fs.statSync(CACHE).mtimeMs;
+      if (ageMs < 24 * 3600 * 1000) {
+        const cached = JSON.parse(fs.readFileSync(CACHE, 'utf8'));
+        if (Array.isArray(cached) && cached.length > 0) {
+          console.log('Liste HIBP officielle chargée depuis le cache (' + cached.length + ' breaches, age < 24 h).');
+          return cached;
+        }
       }
+      console.log('Cache HIBP de plus de 24 h — rafraîchissement...');
     } catch (e) { /* cache illisible -> on refetch */ }
   }
   console.log('Récupération de la liste HIBP officielle...');
