@@ -28,6 +28,17 @@ const FILES = [
   path.join(BASE, 'source', 'data', 'breaches.json')
 ];
 
+// Corrections manuelles de liens par slug, appliquées APRÈS la logique basée sur
+// la liste officielle (elles priment donc même sur un slug HIBP exact) : cas où
+// la fiche désigne un incident DISTINCT du breach HIBP portant le même nom.
+// Valeur '' = lien à vider.
+const LIEN_OVERRIDES = {
+  // La Poste Mobile 2026 : incident distinct du breach HIBP LaPosteMobile (2022),
+  // survenu chez le prestataire INFFLUX (confirmé utilisateur). Vrai article
+  // frenchbreaches récupéré depuis leur flux RSS.
+  'la-poste-mobile': 'https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m'
+};
+
 function norm(s) {
   return String(s || '')
     .toLowerCase()
@@ -86,10 +97,22 @@ async function main() {
   for (const file of FILES) {
     if (!fs.existsSync(file)) continue;
     const data = JSON.parse(fs.readFileSync(file, 'utf8'));
-    const stats = { kept: 0, fixed: 0, cleared: 0, added: 0, other: 0 };
+    const stats = { kept: 0, fixed: 0, cleared: 0, added: 0, other: 0, overridden: 0 };
     const examples = { fixed: [], cleared: [], added: [] };
 
     for (const b of data.breaches || []) {
+      // Override manuel par slug : prioritaire sur toute la logique automatique
+      const slugKey = String(b.slug || '');
+      if (Object.prototype.hasOwnProperty.call(LIEN_OVERRIDES, slugKey)) {
+        const target = LIEN_OVERRIDES[slugKey];
+        if (String(b.lien || '') !== target) {
+          stats.overridden++;
+          if (APPLY) b.lien = target;
+        } else {
+          stats.kept++;
+        }
+        continue;
+      }
       const lien = String(b.lien || '').trim();
       if (lien.includes('haveibeenpwned.com/Breach/')) {
         let slug;
@@ -125,6 +148,7 @@ async function main() {
     const rel = path.relative(BASE, file);
     console.log('\n=== ' + rel);
     console.log('  conservés (exacts)      : ' + stats.kept);
+    console.log('  overrides manuels       : ' + stats.overridden);
     console.log('  corrigés (vraie URL)    : ' + stats.fixed);
     console.log('  supprimés (fabriqués)   : ' + stats.cleared);
     console.log('  ajoutés (fiche sans lien): ' + stats.added);
