@@ -1,0 +1,8 @@
+# security.txt (RFC 9116) — feed-blush.vercel.app
+# Copie racine pour les scanners qui verifient /security.txt (emplacement legacy).
+# Emplacement canonique : https://feed-blush.vercel.app/.well-known/security.txt
+Contact: https://github.com/alphaleadership/feed/security/advisories
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://feed-blush.vercel.app/.well-known/security.txt
+Policy: https://github.com/alphaleadership/feed/security
