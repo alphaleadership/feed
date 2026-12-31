@@ -154,6 +154,8 @@
     let filterSeverity = '';
     let filterYear = '';
     let filterSource = '';
+    // Prefill de la recherche depuis l'URL (?q=..., utilise par la page 404)
+    filterQuery = params.get('q') || '';
 
     const nameOf = (x) => (x.Name || x.Title || x.slug || '').toLowerCase();
     const byDateDesc = (a, b) => new Date(b.BreachDate || 0) - new Date(a.BreachDate || 0) || nameOf(a).localeCompare(nameOf(b), 'fr');
