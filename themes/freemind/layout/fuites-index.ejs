@@ -227,10 +227,64 @@
   .breach-details {
     background-color: var(--bg-card);
     border: 1px solid var(--border-color);
+    border-top: 4px solid var(--border-color);
     border-radius: 8px;
     padding: 2em;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
   }
+
+  /* Bandeau de sévérité en haut de la fiche détail (mêmes couleurs que les cartes) */
+  .breach-details.sev-critique { border-top-color: #dc2626; }
+  .breach-details.sev-eleve { border-top-color: #f59e0b; }
+  .breach-details.sev-modere { border-top-color: #3b82f6; }
+  .breach-details.sev-faible { border-top-color: #6b7280; }
+
+  /* Layout détail : contenu principal + sidebar méta (desktop) */
+  .breach-layout { display: grid; grid-template-columns: 1fr; gap: 1.5em; }
+  .breach-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.2em;
+    height: fit-content;
+  }
+  @media (min-width: 900px) {
+    .breach-layout { grid-template-columns: minmax(0, 1fr) 280px; align-items: start; }
+  }
+  @media (max-width: 899px) {
+    /* Sur mobile, les infos clés passent avant la description */
+    .breach-sidebar { order: -1; }
+  }
+
+  /* Rangée de partage en bas de fiche */
+  .share-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6em;
+    margin-top: 1.5em;
+    padding-top: 1.2em;
+    border-top: 1px solid var(--border-color);
+  }
+  .share-label { color: var(--text-secondary); font-size: 0.9em; }
+  .share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.45em 0.9em;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-main);
+    color: var(--text-primary);
+    font-size: 0.85em;
+    font-family: inherit;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .share-btn:hover { border-color: #f59e0b; color: #f59e0b; }
 
   .breach-header {
     border-bottom: 1px solid var(--border-color);

@@ -38,8 +38,35 @@
     }
   }
 
+  // Copie dans le presse-papiers avec repli pour les vieux navigateurs
+  function fallbackCopy(text, done) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) { /* copie impossible */ }
+    document.body.removeChild(ta);
+  }
+
   // Délégation d'événements (évite les handlers inline, requis par la CSP stricte)
   document.addEventListener('click', (event) => {
+    const copyBtn = event.target.closest('[data-copy-link]');
+    if (copyBtn) {
+      const url = copyBtn.getAttribute('data-copy-link');
+      const feedback = () => {
+        const original = copyBtn.textContent;
+        copyBtn.textContent = 'Lien copié !';
+        setTimeout(() => { copyBtn.textContent = original; }, 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(feedback).catch(() => fallbackCopy(url, feedback));
+      } else {
+        fallbackCopy(url, feedback);
+      }
+      return;
+    }
     const btn = event.target.closest('.show-nsfw-link');
     if (!btn) return;
     if (btn.dataset.nsfwIndex !== undefined) {
@@ -147,6 +174,11 @@
       });
 
     const SEVERITY_ORDER = { 'CRITIQUE': 4, 'ÉLEVÉ': 3, 'MODÉRÉ': 2, 'FAIBLE': 1 };
+    // Classes CSS de sévérité SANS accents (le CSS les déclare sans accents :
+    // severity-critique/eleve/modere/faible, sev-critique/...). Partagée entre
+    // les cartes de liste et la page détail.
+    const SEV_CLASS = { 'CRITIQUE': 'critique', 'ÉLEVÉ': 'eleve', 'MODÉRÉ': 'modere', 'FAIBLE': 'faible' };
+    const sevClassOf = (b) => SEV_CLASS[(b && b.SeverityLevel) || ''] || '';
     let allBreaches = [];
     let currentSort = 'date-desc';
     let currentList = [];
@@ -322,7 +354,7 @@
           `;
         }
 
-        const sevClass = { 'CRITIQUE': 'critique', 'ÉLEVÉ': 'eleve', 'MODÉRÉ': 'modere', 'FAIBLE': 'faible' }[breach.SeverityLevel] || '';
+        const sevClass = sevClassOf(breach);
         const source = breach.source || 'inconnue';
         const pwnChip = breach.PwnCount > 0
           ? `<span class="chip chip-pwn"><i class="fa fa-users"></i> ${breach.PwnCount.toLocaleString('fr-FR')} comptes</span>`
@@ -350,9 +382,12 @@
       const breach = breaches[currentIndex];
       const prevBreach = breaches[currentIndex - 1];
       const nextBreach = breaches[currentIndex + 1];
+      const sevClass = sevClassOf(breach);
+      const shareUrl = location.origin + '/fuites/?id=' + encodeURIComponent(idOf(breach));
+      const shareText = encodeURIComponent((breach.Title || breach.Name) + (breach.resume ? ' — ' + breach.resume : ''));
 
       let html = `
-        <div class="breach-details">
+        <div class="breach-details${sevClass ? ' sev-' + sevClass : ''}">
           <div class="breach-header">
             <h1>${breach.Title || breach.Name}</h1>
             ${renderTags(breach.tags)}
@@ -368,35 +403,9 @@
                 <h2>⚠️ Attention : Contenu potentiellement inadapté (NSFW)</h2>
               </div>
             ` : ''}
-            ${breach.SeverityLevel ? `<span class="severity-badge severity-${breach.SeverityLevel.toLowerCase()}">${breach.SeverityLevel}</span>` : ''}
-            
-            <div class="breach-meta-grid">
-              <div class="meta-item">
-                <span class="meta-label">Date de la fuite</span>
-                <span class="meta-value">${new Date(breach.BreachDate).toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
-              </div>
-              
-              ${breach.PwnCount > 0 ? `
-                <div class="meta-item">
-                  <span class="meta-label">Comptes affectés</span>
-                  <span class="meta-value">${breach.PwnCount.toLocaleString('fr-FR')}</span>
-                </div>
-              ` : ''}
-              
-              ${breach.Domain ? `
-                <div class="meta-item">
-                  <span class="meta-label">Domaine</span>
-                  <span class="meta-value"><a href="http://${breach.Domain}" target="_blank" rel="noopener noreferrer">${breach.Domain}</a></span>
-                </div>
-              ` : `
-                <div class="meta-item">
-                  <span class="meta-label">Domaine</span>
-                  <span class="meta-value">Non spécifié</span>
-                </div>
-              `}
-            </div>
           </div>
-          
+
+          <div class="breach-layout">
           <div class="breach-content">
             <h2>Description</h2>
             <div class="description">${breach.Description ? breach.Description.replace(/\\n/g, "<br/>") : 'Aucune description disponible.'}</div>
@@ -426,8 +435,41 @@
                 `}
               </p>
             ` : ''}
+            <div class="share-row">
+              <span class="share-label">Partager :</span>
+              <a class="share-btn" href="https://twitter.com/intent/tweet?text=${shareText}&url=${encodeURIComponent(shareUrl)}" target="_blank" rel="noopener noreferrer">𝕏 Twitter</a>
+              <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}" target="_blank" rel="noopener noreferrer">Facebook</a>
+              <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <button type="button" class="share-btn" data-copy-link="${shareUrl}">Copier le lien</button>
+            </div>
           </div>
-          
+
+          <aside class="breach-sidebar">
+            <div class="meta-item">
+              <span class="meta-label">Date de la fuite</span>
+              <span class="meta-value">${new Date(breach.BreachDate).toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
+            </div>
+            ${breach.PwnCount > 0 ? `
+            <div class="meta-item">
+              <span class="meta-label">Comptes affectés</span>
+              <span class="meta-value">${breach.PwnCount.toLocaleString('fr-FR')}</span>
+            </div>` : ''}
+            <div class="meta-item">
+              <span class="meta-label">Domaine</span>
+              <span class="meta-value">${breach.Domain ? `<a href="http://${breach.Domain}" target="_blank" rel="noopener noreferrer">${breach.Domain}</a>` : 'Non spécifié'}</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Source</span>
+              <span class="meta-value">${breach.source || 'inconnue'}</span>
+            </div>
+            ${breach.SeverityLevel ? `
+            <div class="meta-item">
+              <span class="meta-label">Sévérité</span>
+              <span class="meta-value"><span class="severity-badge severity-${sevClass}">${breach.SeverityLevel}</span></span>
+            </div>` : ''}
+          </aside>
+          </div>
+
           <div class="nav-buttons">
             ${prevBreach ? `<a href="/fuites?id=${encodeURIComponent(idOf(prevBreach))}" class="nav-btn">&larr; Précédent</a>` : '<span></span>'}
             <a href="/fuites/" class="nav-btn primary">Retour à la liste</a>
