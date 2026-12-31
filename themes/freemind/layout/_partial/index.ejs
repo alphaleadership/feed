@@ -11,23 +11,23 @@
 	<% } %>
 
 	<!-- Paragraphe explicatif -->
-	<div class="intro-section card shadow-sm mb-4" style="background: linear-gradient(135deg, #1e3a5f 0%, #0f0d0a 100%); border: 1px solid rgba(56, 189, 248, 0.3);">
-		<div class="card-body" style="padding: 2rem;">
-			<h2 style="color: #f59e0b; margin-bottom: 1rem; font-size: 1.8rem;">
+	<div class="intro-section home-intro mb-4">
+		<div class="home-panel-body" style="padding: 2rem;">
+			<h2 style="margin-bottom: 1rem; font-size: 1.8rem;">
 				<i class="fa fa-shield me-2"></i>Bienvenue sur le répertoire des fuites de données
 			</h2>
-			<p style="color: #bfae8e; font-size: 1.1rem; line-height: 1.8; margin-bottom: 1rem;">
-				Ce site recense et documente les <strong style="color: #fbbf24;">fuites de données</strong> affectant des millions d'utilisateurs à travers le monde. 
+			<p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1rem;">
+				Ce site recense et documente les <strong>fuites de données</strong> affectant des millions d'utilisateurs à travers le monde. 
 				Notre mission est de sensibiliser le public aux risques liés à la cybersécurité et de fournir des informations détaillées sur chaque incident.
 			</p>
-			<p style="color: #bfae8e; font-size: 1.1rem; line-height: 1.8; margin-bottom: 1rem;">
-				Vous trouverez ici des <strong style="color: #4ade80;">statistiques détaillées</strong>, les types de données compromises, 
+			<p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 1rem;">
+				Vous trouverez ici des <strong>statistiques détaillées</strong>, les types de données compromises, 
 				les entreprises touchées, et des conseils pour vérifier si vos informations ont été exposées. 
 				Chaque fuite est documentée avec sa date, le nombre de comptes affectés, et les données exposées.
 			</p>
-			<div style="background: rgba(56, 189, 248, 0.1); border-left: 4px solid #f59e0b; padding: 1rem; border-radius: 4px; margin-top: 1.5rem;">
-				<p style="color: #e9dfc9; margin: 0; font-size: 1rem;">
-					<i class="fa fa-info-circle me-2" style="color: #f59e0b;"></i>
+			<div class="home-tip" style="padding: 1rem; margin-top: 1.5rem;">
+				<p style="margin: 0; font-size: 1rem;">
+					<i class="fa fa-info-circle me-2"></i>
 					<strong>Conseil :</strong> Utilisez les archives pour explorer les fuites par année, ou consultez les statistiques ci-dessous pour découvrir les tendances et les secteurs les plus touchés.
 				</p>
 			</div>
@@ -35,14 +35,14 @@
 	</div>
 
 	<!-- Fuites critiques récentes -->
-	<div class="critical-breaches card shadow-sm mb-4" style="background: linear-gradient(135deg, #450a0a 0%, #7f1d1d 100%); border: 2px solid #f87171;">
-		<div class="card-header text-white d-flex align-items-center border-0" style="background: rgba(0,0,0,0.5) !important; border-bottom: 2px solid rgba(220, 38, 38, 0.5) !important;">
-			<i class="fa fa-exclamation-triangle me-3 fs-4" style="color: #fca5a5;"></i>
+	<div class="critical-breaches home-critical mb-4">
+		<div class="home-critical-header d-flex align-items-center">
+			<i class="fa fa-exclamation-triangle me-3 fs-4"></i>
 			<h3 class="mb-0 text-uppercase letter-spacing-1">
 				⚠️ Fuites Critiques Récentes
 			</h3>
 		</div>
-		<div class="card-body" style="background: #3f0e0e; padding: 1.5rem;">
+		<div class="home-critical-body">
 			<div id="critical-breaches-container">
 				<div class="text-center py-5">
 					<div class="spinner-border text-danger" role="status">
@@ -54,11 +54,11 @@
 	</div>
 
 	<!-- Statistiques globales -->
-	<div class="global-stats card shadow-sm mb-4" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border: none;">
-		<div class="card-header bg-dark text-white" style="background: rgba(0,0,0,0.5) !important; border-bottom: 2px solid rgba(255,255,255,0.1);">
+	<div class="global-stats home-panel mb-4">
+		<div class="home-panel-header">
 			<h3 class="mb-0">📈 Statistiques globales</h3>
 		</div>
-		<div class="card-body" style="background: #1e1e2e; padding: 1.5rem;">
+		<div class="home-panel-body">
 			<div class="row" id="global-stats-container">
 				<div class="col-12 text-center py-5">
 					<div class="spinner-border text-primary" role="status">
@@ -70,11 +70,11 @@
 	</div>
 
 	<!-- Types de données les plus fuitées -->
-	<div class="dataclass-stats card shadow-sm mb-4" style="background: linear-gradient(135deg, #2e1a1a 0%, #3e1616 100%); border: none;">
-		<div class="card-header bg-dark text-white" style="background: rgba(0,0,0,0.5) !important; border-bottom: 2px solid rgba(255,255,255,0.1);">
+	<div class="dataclass-stats home-panel mb-4">
+		<div class="home-panel-header">
 			<h3 class="mb-0">🔐 Types de données les plus fuités </h3>
 		</div>
-		<div class="card-body" style="background: #2e1e1e; padding: 1.5rem;">
+		<div class="home-panel-body">
 			<div class="row" id="dataclass-container">
 				<div class="col-12 text-center py-5">
 					<div class="spinner-border text-danger" role="status">
@@ -86,11 +86,11 @@
 	</div>
 
 	<!-- Entreprises les plus touchées -->
-	<div class="company-stats card shadow-sm mb-4" style="background: linear-gradient(135deg, #1f2937 0%, #111827 100%); border: none;">
-		<div class="card-header bg-dark text-white" style="background: rgba(0,0,0,0.5) !important; border-bottom: 2px solid rgba(255,255,255,0.1);">
+	<div class="company-stats home-panel mb-4">
+		<div class="home-panel-header">
 			<h3 class="mb-0">🏢 Entreprises / Sites les plus touchés </h3>
 		</div>
-		<div class="card-body" style="background: #1f2937; padding: 1.5rem;">
+		<div class="home-panel-body">
 			<div class="row" id="company-container">
 				<div class="col-12 text-center py-5">
 					<div class="spinner-border text-success" role="status">
@@ -102,12 +102,12 @@
 	</div>
 
 	<!-- Entreprises ayant le plus de fuites -->
-	<div class="category-stats card shadow-sm mb-4">
-		<div class="card-header bg-dark text-white">
+	<div class="category-stats home-panel mb-4">
+		<div class="home-panel-header">
 			<h3 class="mb-0">🏛️ Entreprises ayant le plus de fuites </h3>
 			<small class="text-muted" id="breach-count">Chargement...</small>
 		</div>
-		<div class="card-body">
+		<div class="home-panel-body">
 			<div class="row" id="category-container">
 				<div class="col-12 text-center py-5">
 					<div class="spinner-border text-primary" role="status">

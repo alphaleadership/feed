@@ -19,6 +19,7 @@
   --danger-bg: rgba(127, 29, 29, 0.35);
   --danger-text: #fecaca;
   --danger-border: #991b1b;
+  --hero-halo: rgba(245, 158, 11, 0.16);
 }
 
 /* =============================================================================
@@ -600,6 +601,7 @@ html[data-theme="light"] {
   --danger-bg: #fef2f2;
   --danger-text: #b91c1c;
   --danger-border: #fca5a5;
+  --hero-halo: rgba(180, 83, 9, 0.10);
 }
 
 html[data-theme="light"] body {
@@ -708,4 +710,163 @@ html[data-theme="light"] .severity-faible { background-color: #e5e7eb; color: #3
 html[data-theme="light"] .fuite-card:hover,
 html[data-theme="light"] .recap-card:hover {
   box-shadow: 0 12px 28px -14px rgba(180, 83, 9, 0.25);
+}
+
+/* =============================================================================
+   Hero (page d'accueil) — halo ambre animé, stats count-up, CTA.
+   Couleurs via variables : compatible thème sombre ET clair.
+   ========================================================================== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  padding: 3.5rem 2rem 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.hero-halo {
+  position: absolute;
+  top: -40%;
+  left: 50%;
+  width: 120%;
+  height: 140%;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, var(--hero-halo) 0%, transparent 60%);
+  animation: hero-halo-pulse 6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes hero-halo-pulse {
+  0%, 100% { opacity: 0.7; transform: translateX(-50%) scale(1); }
+  50% { opacity: 1; transform: translateX(-50%) scale(1.08); }
+}
+.hero-inner { position: relative; }
+.hero-kicker {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 0 0 0.8rem;
+}
+.hero-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 1rem;
+  line-height: 1.15;
+}
+.hero-tagline {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+.hero-stat { display: flex; flex-direction: column; gap: 0.3rem; }
+.hero-stat-value {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+.hero-stat-label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.hero-cta {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.15s ease, border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+.hero-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+.hero-btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #1a1611;
+}
+.hero-btn-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: #1a1611;
+}
+.hero-updated { color: var(--text-muted); font-size: 0.85rem; margin: 0; }
+
+/* Panneaux statiques de la page d'accueil (ex-styles inline en dur) */
+.home-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+}
+.home-panel-header {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.home-panel-body { padding: 1.5rem; color: var(--text-body); }
+.home-intro { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius); }
+.home-intro h2 { color: var(--accent); }
+.home-intro p { color: var(--text-secondary); }
+.home-intro strong { color: var(--text-primary); }
+.home-tip {
+  background: var(--bg-main);
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+}
+.home-tip p { color: var(--text-body); }
+.home-critical {
+  background: var(--danger-bg);
+  border: 2px solid var(--danger-border);
+  border-radius: var(--radius);
+}
+.home-critical-header {
+  color: var(--danger-text);
+  border-bottom: 1px solid var(--danger-border);
+  padding: 1rem 1.5rem;
+}
+.home-critical-body { padding: 1.5rem; }
+
+@media (max-width: 640px) {
+  .hero { padding: 2.5rem 1.2rem 2rem; }
+  .hero-title { font-size: 1.9rem; }
+  .hero-stat-value { font-size: 1.7rem; }
+  .hero-stats { gap: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-halo { animation: none; }
+  .hero-btn { transition: none; }
+  .hero-btn:hover { transform: none; }
 }

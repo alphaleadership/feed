@@ -1,40 +1,40 @@
-<div class="page-header bg-dark text-white rounded shadow-lg p-3 mb-4">
-  <div class="d-flex justify-content-between align-items-center flex-wrap">
-    <h1 class="title text-uppercase letter-spacing-1 mb-0">
-      <% if (config.subtitle){ %><%= config.subtitle %><% } else { %><%= config.title %><% } %>
-    </h1>
+<section class="hero">
+  <div class="hero-halo" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="hero-kicker" data-reveal><i class="fa fa-shield"></i> Veille cybersécurité</p>
+    <h1 class="hero-title" data-reveal><% if (config.subtitle){ %><%= config.subtitle %><% } else { %><%= config.title %><% } %></h1>
+    <p class="hero-tagline" data-reveal>Le répertoire ouvert des fuites de données : explorez les incidents documentés, les comptes exposés et les données compromises.</p>
     <% if (site.data.breaches && site.data.breaches.breaches) { %>
-      <div class="breach-stats d-flex gap-3 flex-wrap">
-        <span class="badge badge-danger p-2" style="font-size: 1.2rem;">
-          <i class="fa fa-exclamation-triangle mr-2"></i>
-          <%= site.data.breaches.breaches.length %> fuites
-        </span>
-        <% 
-        var totalPwn = site.data.breaches.breaches.reduce((sum, b) => sum + (b.PwnCount || 0), 0);
-        var currentYear = new Date().getFullYear();
-        var currentYearBreaches = site.data.breaches.breaches.filter(b => {
-          var year = new Date(b.BreachDate).getFullYear();
-          return year === currentYear;
-        });
-        %>
-        <span class="badge badge-warning p-2" style="font-size: 1.2rem;">
-          <i class="fa fa-users mr-2"></i>
-          <%= (totalPwn / 1000000000).toFixed(2) %>Md comptes
-        </span>
-        <span class="badge badge-info p-2" style="font-size: 1.2rem;">
-          <i class="fa fa-calendar mr-2"></i>
-          <%= currentYearBreaches.length %> en <%= currentYear %>
-        </span>
+      <%
+        var heroBreaches = site.data.breaches.breaches;
+        var heroTotalPwn = heroBreaches.reduce((sum, b) => sum + (b.PwnCount || 0), 0);
+        var heroYear = new Date().getFullYear();
+        var heroYearCount = heroBreaches.filter(b => new Date(b.BreachDate).getFullYear() === heroYear).length;
+      %>
+      <div class="hero-stats">
+        <div class="hero-stat" data-reveal>
+          <span class="hero-stat-value" data-countup data-value="<%= heroBreaches.length %>"><%= heroBreaches.length.toLocaleString('fr-FR') %></span>
+          <span class="hero-stat-label">fuites documentées</span>
+        </div>
+        <div class="hero-stat" data-reveal>
+          <span class="hero-stat-value" data-countup data-value="<%= heroTotalPwn %>"><%= heroTotalPwn.toLocaleString('fr-FR') %></span>
+          <span class="hero-stat-label">comptes exposés</span>
+        </div>
+        <div class="hero-stat" data-reveal>
+          <span class="hero-stat-value" data-countup data-value="<%= heroYearCount %>"><%= heroYearCount.toLocaleString('fr-FR') %></span>
+          <span class="hero-stat-label">fuites en <%= heroYear %></span>
+        </div>
       </div>
     <% } %>
-  </div>
-  <% if (site.data.breaches && site.data.breaches.lastUpdated) { %>
-    <div class="text-muted mt-2" style="font-size: 0.9rem;">
-      <i class="fa fa-clock-o mr-1"></i>
-      Dernière mise à jour : <%= new Date(site.data.breaches.lastUpdated).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }) %>
+    <div class="hero-cta" data-reveal>
+      <a href="<%- config.root %>fuites/" class="hero-btn hero-btn-primary"><i class="fa fa-search"></i> Explorer les fuites</a>
+      <a href="<%- config.root %>recap/" class="hero-btn"><i class="fa fa-calendar"></i> Récaps annuels</a>
     </div>
-  <% } %>
-</div>
+    <% if (site.data.breaches && site.data.breaches.lastUpdated) { %>
+      <p class="hero-updated"><i class="fa fa-clock-o"></i> Dernière mise à jour : <%= new Date(site.data.breaches.lastUpdated).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }) %></p>
+    <% } %>
+  </div>
+</section>
 <script src="<%- config.root %>js/vercel-stubs.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 

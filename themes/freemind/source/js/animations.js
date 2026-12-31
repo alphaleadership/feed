@@ -12,7 +12,7 @@
 (function () {
   'use strict';
 
-  var SELECTORS = '.fuite-card, .recap-kpi, .recap-card, .recap-table tbody tr, [data-reveal]';
+  var SELECTORS = '.fuite-card, .recap-kpi, .recap-card, .recap-table tbody tr, [data-reveal], [data-countup]';
   var reducedQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 
   function prefersReduced() {
