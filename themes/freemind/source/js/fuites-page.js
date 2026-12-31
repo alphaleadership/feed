@@ -58,9 +58,24 @@
     const idOf = (b) => String(b.slug || b.index);
 
     container.addEventListener('change', (e) => {
-      if (e.target && e.target.id === 'fuites-sort') {
-        currentSort = e.target.value;
-        renderList(sortBreaches(allBreaches, currentSort));
+      const t = e.target;
+      if (!t || !t.id) return;
+      if (t.id === 'fuites-sort') {
+        currentSort = t.value;
+        currentList = sortBreaches(allBreaches, currentSort);
+        renderGrid();
+      } else if (t.id === 'fuites-filter-severity') {
+        filterSeverity = t.value; renderGrid();
+      } else if (t.id === 'fuites-filter-year') {
+        filterYear = t.value; renderGrid();
+      } else if (t.id === 'fuites-filter-source') {
+        filterSource = t.value; renderGrid();
+      }
+    });
+    container.addEventListener('input', (e) => {
+      if (e.target && e.target.id === 'fuites-search') {
+        filterQuery = e.target.value;
+        renderGrid(); // seul le grid est re-rendu : le champ garde le focus
       }
     });
 
@@ -134,6 +149,11 @@
     const SEVERITY_ORDER = { 'CRITIQUE': 4, 'ÉLEVÉ': 3, 'MODÉRÉ': 2, 'FAIBLE': 1 };
     let allBreaches = [];
     let currentSort = 'date-desc';
+    let currentList = [];
+    let filterQuery = '';
+    let filterSeverity = '';
+    let filterYear = '';
+    let filterSource = '';
 
     const nameOf = (x) => (x.Name || x.Title || x.slug || '').toLowerCase();
     const byDateDesc = (a, b) => new Date(b.BreachDate || 0) - new Date(a.BreachDate || 0) || nameOf(a).localeCompare(nameOf(b), 'fr');
@@ -171,30 +191,95 @@
       if (window.VeilleAnim) window.VeilleAnim.scan(container);
     }
 
+    const selectStyle = 'margin-left: 6px; background: var(--bg-secondary, #1a1611); color: inherit; border: 1px solid #57452a; border-radius: 6px; padding: 4px 8px;';
+
+    function applyFilters(list) {
+      const q = filterQuery.trim().toLowerCase();
+      return list.filter((b) => {
+        if (filterSeverity && (b.SeverityLevel || '') !== filterSeverity) return false;
+        if (filterYear && !String(b.BreachDate || '').startsWith(filterYear)) return false;
+        if (filterSource && (b.source || 'inconnue') !== filterSource) return false;
+        if (q) {
+          const hay = (String(b.Name || '') + ' ' + String(b.Title || '') + ' ' + String(b.Domain || '') + ' ' + String(b.slug || '')).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
     function renderList(breaches) {
-      let html = `
+      currentList = breaches;
+      const years = [...new Set(breaches.map((b) => String(b.BreachDate || '').slice(0, 4)).filter(Boolean))].sort().reverse();
+      const sources = [...new Set(breaches.map((b) => b.source || 'inconnue'))].sort((a, b) => a.localeCompare(b, 'fr'));
+      const severities = Object.keys(SEVERITY_ORDER);
+      const escAttr = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+      container.innerHTML = `
         <div class="fuites-header">
           <h1>Liste des Fuites de Données</h1>
-          <p style="color: var(--text-secondary)">Total : ${breaches.length} incidents recensés${window.__fuitesDupCount ? ` (${window.__fuitesDupCount} doublon${window.__fuitesDupCount > 1 ? 's' : ''} retiré${window.__fuitesDupCount > 1 ? 's' : ''})` : ''}</p>
-          <label style="color: var(--text-secondary); font-size: 0.9em;">Trier par :
-            <select id="fuites-sort" style="margin-left: 6px; background: var(--bg-secondary, #1a1611); color: inherit; border: 1px solid #57452a; border-radius: 6px; padding: 4px 8px;">
-              <option value="date-desc">Date (récent → ancien)</option>
-              <option value="date-asc">Date (ancien → récent)</option>
-              <option value="name-asc">Nom (A → Z)</option>
-              <option value="pwn-desc">Victimes (décroissant)</option>
-              <option value="severity-desc">Sévérité (critique d'abord)</option>
-            </select>
-          </label>
+          <p style="color: var(--text-secondary)"><span id="fuites-count"></span></p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0;">
+            <input id="fuites-search" type="search" placeholder="Rechercher (nom, domaine, slug…)" value="${escAttr(filterQuery)}"
+              style="background: var(--bg-secondary, #1a1611); color: inherit; border: 1px solid #57452a; border-radius: 6px; padding: 6px 10px; min-width: 220px; flex: 1;" />
+            <label style="color: var(--text-secondary); font-size: 0.9em;">Sévérité :
+              <select id="fuites-filter-severity" style="${selectStyle}">
+                <option value="">Toutes</option>
+                ${severities.map((s) => `<option value="${s}"${filterSeverity === s ? ' selected' : ''}>${s}</option>`).join('')}
+              </select>
+            </label>
+            <label style="color: var(--text-secondary); font-size: 0.9em;">Année :
+              <select id="fuites-filter-year" style="${selectStyle}">
+                <option value="">Toutes</option>
+                ${years.map((y) => `<option value="${y}"${filterYear === y ? ' selected' : ''}>${y}</option>`).join('')}
+              </select>
+            </label>
+            <label style="color: var(--text-secondary); font-size: 0.9em;">Source :
+              <select id="fuites-filter-source" style="${selectStyle}">
+                <option value="">Toutes</option>
+                ${sources.map((s) => `<option value="${escAttr(s)}"${filterSource === s ? ' selected' : ''}>${escAttr(s)}</option>`).join('')}
+              </select>
+            </label>
+            <label style="color: var(--text-secondary); font-size: 0.9em;">Trier par :
+              <select id="fuites-sort" style="${selectStyle}">
+                <option value="date-desc">Date (récent → ancien)</option>
+                <option value="date-asc">Date (ancien → récent)</option>
+                <option value="name-asc">Nom (A → Z)</option>
+                <option value="pwn-desc">Victimes (décroissant)</option>
+                <option value="severity-desc">Sévérité (critique d'abord)</option>
+              </select>
+            </label>
+          </div>
         </div>
-        <div class="fuite-grid">
+        <div class="fuite-grid" id="fuites-grid"></div>
       `;
-      
-      if (!breaches || breaches.length === 0) {
-        container.innerHTML = '<div class="fuites-header"><h1>Liste des Fuites</h1><p>Aucune fuite trouvée.</p></div>';
+      const sel = document.getElementById('fuites-sort');
+      if (sel) sel.value = currentSort;
+      renderGrid();
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('fuites-grid');
+      if (!grid) return;
+      const count = document.getElementById('fuites-count');
+      if (currentList.length === 0) {
+        if (count) count.textContent = 'Aucune fuite trouvée.';
+        grid.innerHTML = '';
         return;
       }
+      const shown = applyFilters(currentList);
+      if (count) {
+        count.textContent = shown.length === currentList.length
+          ? `Total : ${currentList.length} incidents recensés`
+          : `${shown.length} fiche${shown.length > 1 ? 's' : ''} affichée${shown.length > 1 ? 's' : ''} sur ${currentList.length}`;
+      }
+      if (shown.length === 0) {
+        grid.innerHTML = '<p style="color: var(--text-secondary); padding: 1em;">Aucune fuite ne correspond aux filtres.</p>';
+        return;
+      }
+      grid.innerHTML = shown.map(cardHtml).join('');
+      if (window.VeilleAnim) window.VeilleAnim.scan(grid);
+    }
 
-      html += breaches.map((breach) => {
+    function cardHtml(breach) {
         const NEW_PERIOD_DAYS = 7;
         const now = new Date();
         const addedDate = new Date(breach.AddedDate || breach.BreachDate);
@@ -248,13 +333,6 @@
             ${classesHtml}
           </div>
         `;
-      }).join('');
-      
-      html += '</div>';
-      container.innerHTML = html;
-      if (window.VeilleAnim) window.VeilleAnim.scan(container);
-      const sel = document.getElementById('fuites-sort');
-      if (sel) sel.value = currentSort;
     }
 
     function renderDetails(breaches, currentIndex) {
