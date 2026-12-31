@@ -1050,3 +1050,111 @@ html[data-theme="light"] {
 .quick-link-green:hover { background: var(--chart-verified); color: var(--bg-main); }
 .quick-link-amber { border-color: var(--chart-eleve); color: var(--chart-eleve); }
 .quick-link-amber:hover { background: var(--chart-eleve); color: var(--bg-main); }
+
+/* =============================================================================
+   Badges de sévérité GLOBAUX (avant : définis seulement dans le <style> inline
+   de fuites-index.ejs — indisponibles sur les autres pages). Mêmes valeurs ;
+   les overrides light existent déjà plus haut dans ce fichier.
+   ========================================================================== */
+.severity-badge {
+  display: inline-block;
+  padding: 0.3em 0.8em;
+  border-radius: 12px;
+  font-size: 0.75em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.severity-critique { background-color: rgba(220, 38, 38, 0.2); color: #fca5a5; border: 1px solid rgba(220, 38, 38, 0.4); }
+.severity-eleve { background-color: rgba(251, 191, 36, 0.2); color: #fcd34d; border: 1px solid rgba(251, 191, 36, 0.4); }
+.severity-modere { background-color: rgba(59, 130, 246, 0.2); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.4); }
+.severity-faible { background-color: rgba(107, 114, 128, 0.2); color: #d1d5db; border: 1px solid rgba(107, 114, 128, 0.4); }
+
+/* Badges de sévérité des pages recap (classes .sev-* de recap.ejs) — overrides light */
+html[data-theme="light"] .sev-CRITIQUE { background: #fee2e2; color: #b91c1c; border-color: #fca5a5; }
+html[data-theme="light"] .sev-ÉLEVÉ { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+html[data-theme="light"] .sev-MODÉRÉ { background: #dbeafe; color: #1d4ed8; border-color: #93c5fd; }
+html[data-theme="light"] .sev-FAIBLE { background: #e5e7eb; color: #374151; border-color: #d1d5db; }
+html[data-theme="light"] .sev-Non { background: #f1eadd; color: #6f6350; border-color: #e3d9c6; }
+
+/* =============================================================================
+   Classes partagees des pages de donnees (dataclasses, threat-actors, archive)
+   ========================================================================== */
+.search-box { position: relative; margin-bottom: 1.5em; }
+.search-box-icon {
+  position: absolute; left: 1em; top: 50%; transform: translateY(-50%);
+  color: var(--text-muted); pointer-events: none;
+}
+.search-box input {
+  width: 100%; box-sizing: border-box;
+  background: var(--bg-main); border: 1px solid var(--border-color);
+  color: var(--text-primary); border-radius: 12px;
+  padding: 0.75em 1em 0.75em 2.75em; font-size: 1em; font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.search-box input:focus {
+  outline: none; border-color: var(--chart-sky);
+  box-shadow: 0 0 0 3px var(--chart-sky-bg);
+}
+.search-box input::placeholder { color: var(--text-muted); }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25em;
+}
+.data-card {
+  background: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.25em;
+  display: flex; flex-direction: column;
+  height: 100%; box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.data-card:hover { transform: translateY(-4px); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25); }
+.data-card.rank-top { border-color: var(--chart-critique); }
+.data-card.rank-top:hover { border-color: var(--chart-critique); }
+.data-card.rank-mid { border-color: var(--chart-eleve); }
+.data-card.rank-low:hover { border-color: var(--chart-sky); }
+.data-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1em; }
+.data-card-pct { font-size: 0.75em; color: var(--text-muted); font-weight: 500; }
+.data-card-title {
+  font-size: 1.05em; font-weight: 600; color: var(--text-primary);
+  margin: 0 0 1em; display: flex; align-items: center; gap: 0.5em;
+}
+.data-card-rows { margin-bottom: 1em; }
+.data-row { display: flex; align-items: center; justify-content: space-between; font-size: 0.9em; margin-bottom: 0.5em; }
+.data-row-label { color: var(--text-secondary); }
+.data-row-label .fa { margin-right: 0.5em; }
+.data-row-val { color: var(--text-primary); font-weight: 600; }
+.stat-warn { color: var(--chart-eleve); }
+.rank-chip.rank-top { background: var(--danger-bg); color: var(--danger-text); border: 1px solid var(--danger-border); }
+.rank-chip.rank-mid { background: var(--chart-sky-bg); color: var(--chart-eleve); border: 1px solid var(--border-color); }
+.rank-chip.rank-low { background: var(--chart-sky-bg); color: var(--chart-sky); border: 1px solid var(--border-color); }
+
+.data-summary {
+  font-size: 0.9em; color: var(--chart-sky); cursor: pointer;
+  font-weight: 500; list-style: none; margin-top: auto;
+}
+.data-summary:hover { color: var(--accent); }
+.data-summary .fa { font-size: 0.75em; margin-right: 0.4em; }
+.data-summary::-webkit-details-marker { display: none; }
+.data-list {
+  list-style: none; padding: 0; margin: 0.75em 0 0;
+  max-height: 240px; overflow-y: auto; scrollbar-width: thin;
+  scrollbar-color: var(--accent) var(--bg-main);
+}
+.data-list::-webkit-scrollbar { width: 4px; }
+.data-list::-webkit-scrollbar-track { background: var(--bg-main); }
+.data-list::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
+.data-list-item { border-bottom: 1px solid var(--border-color); padding-bottom: 0.5em; margin-bottom: 0.5em; }
+.data-list-item:last-child { border-bottom: none; }
+.data-list-link {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  font-size: 0.85em; color: var(--text-secondary); text-decoration: none; gap: 0.5em;
+}
+.data-list-link:hover { color: var(--chart-sky); }
+.data-list-name { overflow: hidden; text-overflow: ellipsis; }
+.data-list-name .severity-badge { font-size: 0.65em; padding: 0.1em 0.5em; margin-left: 0.4em; }
+.data-list-pwn { font-size: 0.8em; color: var(--text-muted); flex-shrink: 0; white-space: nowrap; }
