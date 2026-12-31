@@ -13,6 +13,12 @@
   --accent: #f59e0b;
   --accent-hover: #fbbf24;
   --radius: 10px;
+  /* Variables utilisees par les templates (avant : simples fallbacks inline) */
+  --bg-secondary: #1a1611;
+  --border-color: #3d3120;
+  --danger-bg: rgba(127, 29, 29, 0.35);
+  --danger-text: #fecaca;
+  --danger-border: #991b1b;
 }
 
 /* =============================================================================
@@ -564,4 +570,142 @@ html {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* =============================================================================
+   Theme clair — active par data-theme="light" sur <html> (bouton 🌙/☀️ dans
+   la navigation, preference stockee dans localStorage, script theme-toggle.js)
+   ============================================================================= */
+html {
+  transition: background-color 0.2s ease;
+}
+body {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html[data-theme="light"] {
+  --bg-main: #f7f3ea;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1eadd;
+  --border: #e3d9c6;
+  --border-color: #e3d9c6;
+  --border-strong: #cbbfa5;
+  --text-primary: #221c12;
+  --text-body: #3f372a;
+  --text-secondary: #6f6350;
+  --text-muted: #8d8069;
+  --accent: #b45309;
+  --accent-hover: #92400e;
+  --danger-bg: #fef2f2;
+  --danger-text: #b91c1c;
+  --danger-border: #fca5a5;
+}
+
+html[data-theme="light"] body {
+  color: #3f372a;
+  background-color: #f7f3ea;
+}
+
+/* Barre de navigation (classes bootstrap navbar-dark bg-dark + skin style.css) */
+html[data-theme="light"] .bg-dark,
+html[data-theme="light"] .navbar-default,
+html[data-theme="light"] .navbar-inverse {
+  background-color: #fffdf8 !important;
+  border-color: #e3d9c6 !important;
+  background-image: none;
+}
+html[data-theme="light"] .navbar-dark .navbar-nav .nav-link,
+html[data-theme="light"] .navbar-dark .navbar-brand,
+html[data-theme="light"] .navbar-default .navbar-brand,
+html[data-theme="light"] .navbar-default .navbar-nav > li > a,
+html[data-theme="light"] .text-light {
+  color: #3f372a !important;
+}
+html[data-theme="light"] .navbar-dark .navbar-nav .nav-link:hover,
+html[data-theme="light"] .navbar-dark .navbar-nav .nav-link:focus,
+html[data-theme="light"] .navbar-default .navbar-nav > .active > a,
+html[data-theme="light"] .navbar-default .navbar-nav > .active > a:hover,
+html[data-theme="light"] .navbar-default .navbar-nav > .active > a:focus {
+  color: #b45309 !important;
+  background-color: transparent;
+}
+
+/* Boutons */
+html[data-theme="light"] .btn-default {
+  color: #3f372a;
+  background-color: #f1eadd;
+  border-color: #cbbfa5;
+}
+html[data-theme="light"] .btn-default:hover,
+html[data-theme="light"] .btn-default:focus {
+  color: #221c12;
+  background-color: #e7dcc8;
+  border-color: #b3a486;
+}
+
+/* Surfaces (panneaux, listes, modales) */
+html[data-theme="light"] .panel,
+html[data-theme="light"] .well,
+html[data-theme="light"] .list-group-item,
+html[data-theme="light"] .modal-content,
+html[data-theme="light"] .popover {
+  background-color: #ffffff;
+  color: #3f372a;
+  border-color: #e3d9c6;
+}
+html[data-theme="light"] .panel-heading {
+  background-color: #f1eadd !important;
+  border-color: #e3d9c6 !important;
+  color: #221c12 !important;
+}
+html[data-theme="light"] .list-group-item {
+  background-color: #ffffff;
+  border-color: #e3d9c6;
+}
+
+/* Alertes */
+html[data-theme="light"] .alert-info { color: #075985; background-color: #e0f2fe; border-color: #7dd3fc; }
+html[data-theme="light"] .alert-success { color: #166534; background-color: #dcfce7; border-color: #86efac; }
+html[data-theme="light"] .alert-warning { color: #854d0e; background-color: #fef9c3; border-color: #fde047; }
+html[data-theme="light"] .alert-danger { color: #b91c1c; background-color: #fee2e2; border-color: #fca5a5; }
+
+/* Code */
+html[data-theme="light"] code {
+  color: #b45309;
+  background-color: #f1eadd;
+  border-color: #e3d9c6;
+}
+html[data-theme="light"] pre {
+  background-color: #f1eadd;
+  border-color: #e3d9c6;
+}
+html[data-theme="light"] pre code {
+  color: #3f372a;
+  background-color: transparent;
+}
+
+/* Pagination */
+html[data-theme="light"] .pagination > li > a,
+html[data-theme="light"] .pagination > li > span {
+  background-color: #ffffff;
+  border-color: #e3d9c6;
+  color: #6f6350;
+}
+html[data-theme="light"] .pagination > li > a:hover,
+html[data-theme="light"] .pagination > li > span:hover {
+  background-color: #f1eadd;
+  color: #221c12;
+}
+
+/* Badges de severite : contraste adaptee au fond clair */
+html[data-theme="light"] .severity-critique { background-color: #fee2e2; color: #b91c1c; border-color: #fca5a5; }
+html[data-theme="light"] .severity-eleve { background-color: #fef3c7; color: #92400e; border-color: #fcd34d; }
+html[data-theme="light"] .severity-modere { background-color: #dbeafe; color: #1d4ed8; border-color: #93c5fd; }
+html[data-theme="light"] .severity-faible { background-color: #e5e7eb; color: #374151; border-color: #d1d5db; }
+
+/* Ombres de survol plus douces sur fond clair */
+html[data-theme="light"] .fuite-card:hover,
+html[data-theme="light"] .recap-card:hover {
+  box-shadow: 0 12px 28px -14px rgba(180, 83, 9, 0.25);
 }
