@@ -21,10 +21,12 @@ for (const line of lines) {
     }
 }
 
+// SECURITE : ne PLUS ecrire dans slugs-a-supprimer.txt (faux positifs possibles).
+// Analyse affichee uniquement.
 if (duplicateSlugs.length > 0) {
-    fs.appendFileSync('slugs-a-supprimer.txt', '\n' + duplicateSlugs.filter(s=>!s.includes('france')).join('\n') + '\n');
-    console.log(`Ajouté ${duplicateSlugs.length} slugs en double à slugs-a-supprimer.txt`);
-    console.log('Doublons trouvés:', duplicateSlugs);
+    const result = duplicateSlugs.filter(s=>!s.includes('france'));
+    console.log(`${result.length} slug(s) en double (NON ajoutes a la liste — verification manuelle requise) :`);
+    console.log('Doublons trouvés:', result);
 } else {
     console.log('Aucun doublon trouvé.');
 }

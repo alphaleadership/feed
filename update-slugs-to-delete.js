@@ -61,12 +61,13 @@ entries.forEach(e => {
     }
 });
 
-// 4. Fusion et sauvegarde (Ajout uniquement)
+// 4. Fusion et sauvegarde — SECURITE : ne PLUS ecrire dans slugs-a-supprimer.txt
+// (alimentait la liste de blocage automatiquement avec des faux positifs).
+// Analyse affichee uniquement ; ajout manuel dans la liste si valide.
 if (newSlugsFound.size > 0) {
-    const allSlugs = new Set([...existingSlugs, ...newSlugsFound]);
-    const result = Array.from(allSlugs).filter(s => !s.includes('france')).sort().join('\n');
-    fs.writeFileSync(OUTPUT_FILE, result + '\n');
-    console.log(`Ajouté ${newSlugsFound.size} nouveaux slugs à ${OUTPUT_FILE}.`);
+    const result = Array.from(newSlugsFound).filter(s => !s.includes('france')).sort();
+    console.log(`${result.length} nouveau(x) slug(s) suspect(s) (NON ajoutes a ${OUTPUT_FILE} — verification manuelle requise) :`);
+    console.log(result);
 } else {
     console.log('Aucun nouveau doublon à ajouter.');
 }

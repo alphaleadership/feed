@@ -6,7 +6,7 @@ const lines = data.split('\n').filter(line => line.trim() !== '');
 const entries = lines.map(line => {
     const parts = line.split(':');
     if (parts.length < 2) return null;
-    const name = parts[0].trim().split("(")[0].trim(); // On prend le nom avant les parenthèses
+    const name = parts[0].trim(); // Nom complet : ne PLUS tronquer a la parenthese (creait de fausses collisions, ex. « Ville de Paris (Decider Paris) » = « Ville de Paris »)
     const slug = parts.slice(1).join(':').trim();
     return { name, slug };
 }).filter(e => e && e.slug !== 'undefined');
@@ -94,11 +94,14 @@ entries.forEach(e => {
     }
 });
 
+// SECURITE : cet outil ne doit PLUS ecrire dans slugs-a-supprimer.txt.
+// Il alimentait automatiquement la liste de blocage avec des faux positifs
+// (ex. ville-de-paris-decider-paris-2026-12-30), ce qui supprimait des fiches
+// legitimes au cycle suivant. Desormais : analyse affichee uniquement.
 if (slugsToRemove.size > 0) {
-    const result = Array.from(slugsToRemove).filter(s => !s.includes('france')).join('\n');
-    fs.appendFileSync('slugs-a-supprimer.txt', '\n' + result + '\n');
-    console.log(`Ajouté ${slugsToRemove.size} slugs (acronymes/doublons) à slugs-a-supprimer.txt`);
-    console.log('Slugs identifiés:', Array.from(slugsToRemove));
+    const result = Array.from(slugsToRemove).filter(s => !s.includes('france'));
+    console.log(`${result.length} slug(s) suspect(s) (NON ajoutes a la liste — verification manuelle requise) :`);
+    console.log(result);
 } else {
     console.log('Aucun doublon ou acronyme trouvé.');
 }

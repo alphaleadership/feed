@@ -97,66 +97,8 @@ function extractMissingDomains(breaches) {
 }
 
 // --- Deduplication Function ---
-function deduplicate(breaches) {
-    console.log("\nLancement du processus de déduplication...");
-    const originalCount = breaches.length;
-
-    const fuse = new Fuse(breaches, { keys: ['Name'], threshold: 0.15, includeScore: true });
-    const fuzzyDuplicateGroups = [];
-    const processedIndices = new Set();
-
-    breaches.forEach((breach, index) => {
-
-        if (processedIndices.has(index)) return;
-        const searchResults = fuse.search(getBreachName(breach));
-        const similarItems = searchResults.filter(result => result.score < 0.15 && result.refIndex !== index);
-        if (similarItems.length === 0) return;
-
-        const mainDate = new Date(breach.BreachDate);
-        const group = [{ index, item: breach }];
-        processedIndices.add(index);
-
-        similarItems.forEach(match => {
-            if (processedIndices.has(match.refIndex)) return;
-            const matchDate = new Date(match.item.BreachDate);
-            const timeDiff = Math.abs(mainDate.getTime() - matchDate.getTime());
-            const diffDays = Math.ceil(timeDiff / (1000 * 3600 * 24));
-            if (diffDays <= 90) {
-                group.push({ index: match.refIndex, item: match.item });
-                processedIndices.add(match.refIndex);
-            }
-        });
-
-        if (group.length > 1) fuzzyDuplicateGroups.push(group);
-    });
-
-    if (fuzzyDuplicateGroups.length === 0) {
-        return breaches;
-    }
-
-    const indicesToRemove = new Set();
-    fuzzyDuplicateGroups.forEach(group => {
-        group.sort((a, b) => (b.item.PwnCount || 0) - (a.item.PwnCount || 0));
-        const goldenRecordIndex = group[0].index;
-        const duplicates = group.slice(1);
-
-        duplicates.forEach(dupInfo => {
-            const goldenRecord = breaches[goldenRecordIndex];
-            const duplicateRecord = dupInfo.item;
-            
-            const goldenClasses = Array.isArray(goldenRecord.DataClasses) ? goldenRecord.DataClasses : [];
-            const duplicateClasses = Array.isArray(duplicateRecord.DataClasses) ? duplicateRecord.DataClasses : [];
-            goldenRecord.DataClasses = Array.from(new Set([...goldenClasses, ...duplicateClasses]));
-            
-            indicesToRemove.add(dupInfo.index);
-        });
-    });
-
-    const finalBreaches = breaches.filter((_, index) => !indicesToRemove.has(index));
-    console.log(`Déduplication terminée: ${originalCount - finalBreaches.length} doublon(s) supprimé(s).`);
-    
-    return finalBreaches;
-}
+// La fonction deduplicate() (Fuse.js, seuil 0.15) a ete SUPPRIMEE : elle
+// supprimait des fiches legitimes par similitude de nom. Voir tools/dedup-breaches.js.
 
 // --- Main Function ---
 async function runImport() {
@@ -250,7 +192,9 @@ async function runImport() {
     }
 
     if (totalAdded >= 0) {
-        existingBreaches = deduplicate(existingBreaches);
+        // PAS de deduplication floue ici : elle supprimait des fiches legitimes
+        // (faux positifs Fuse, ex. clermont-metropole / maileva). Le dedoublonnage
+        // est fait cote serveur par tools/dedup-breaches.js (regles nom+date).
         
         // Filtre final : supprimer les brèches avec des slugs à supprimer
         const beforeFilter = existingBreaches.length;
