@@ -97,13 +97,25 @@
           // Recherche par slug d'abord (URL stables), puis par index numérique
           // (anciens liens partagés, les index changent à chaque réindexation).
           let currentIndex = sorted.findIndex(b => String(b.slug || '') === breachId);
+          let viaNumeric = false;
           if (currentIndex === -1 && /^\d+$/.test(breachId)) {
             currentIndex = sorted.findIndex(b => String(b.index) === breachId);
+            viaNumeric = currentIndex !== -1;
           }
           if (currentIndex !== -1) {
+            // Canonicalisation : un ancien lien numerique qui resout est reecrit
+            // vers le slug stable (replaceState, sans rechargement) pour que les
+            // prochains partages utilisent l'URL permanente.
+            if (viaNumeric && sorted[currentIndex].slug) {
+              try {
+                const url = new URL(window.location.href);
+                url.searchParams.set('id', sorted[currentIndex].slug);
+                window.history.replaceState(null, '', url.pathname + url.search);
+              } catch (e) { /* canonicalisation best-effort */ }
+            }
             renderDetails(sorted, currentIndex);
           } else {
-            renderList(sorted);
+            renderNotFound(breachId);
           }
         } else {
           renderList(sorted);
@@ -136,6 +148,27 @@
         default: arr.sort(byDateDesc); // date-desc
       }
       return arr;
+    }
+
+    // Affiche un message clair quand l'identifiant ne resout aucune fiche
+    // (au lieu de replier silencieusement sur la liste, ce qui rendait les
+    // liens casses invisibles). L'id vient de l'URL : echappement HTML obligatoire.
+    function renderNotFound(breachId) {
+      const safeId = String(breachId).replace(/[&<>"']/g, (c) => (
+        { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+      ));
+      container.innerHTML = `
+        <div class="breach-details">
+          <div class="nsfw-warning">
+            <h2>⚠️ Fiche introuvable</h2>
+            <p>Aucune fuite ne correspond à l'identifiant « ${safeId} ».</p>
+            <p>Elle a peut-être été supprimée, fusionnée avec une autre fiche, ou son identifiant a changé.
+            Les anciens liens numériques (<code>?id=123</code>) ne sont plus stables : privilégiez les liens avec slug.</p>
+            <p><a href="/fuites/" class="nav-btn primary">Retour à la liste des fuites</a></p>
+          </div>
+        </div>
+      `;
+      if (window.VeilleAnim) window.VeilleAnim.scan(container);
     }
 
     function renderList(breaches) {
