@@ -322,15 +322,24 @@
           `;
         }
 
+        const sevClass = { 'CRITIQUE': 'critique', 'ÉLEVÉ': 'eleve', 'MODÉRÉ': 'modere', 'FAIBLE': 'faible' }[breach.SeverityLevel] || '';
+        const source = breach.source || 'inconnue';
+        const pwnChip = breach.PwnCount > 0
+          ? `<span class="chip chip-pwn"><i class="fa fa-users"></i> ${breach.PwnCount.toLocaleString('fr-FR')} comptes</span>`
+          : '';
         return `
-          <div class="fuite-card ${breach.isBlocked ? 'blocked-card' : ''}">
+          <div class="fuite-card sev-${sevClass} ${breach.isBlocked ? 'blocked-card' : ''}">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5em;">
               ${breach.isBlocked ? `<span class="severity-badge" style="background-color: #450a0a; color: #fecaca; border: 1px solid #991b1b; margin-bottom: 0;">DOMAINE BLOQUÉ</span>` : '<span></span>'}
               ${newBadgeHtml}
             </div>
             ${contentHtml}
-            <div class="date">${new Date(breach.BreachDate).toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' })}</div>
-            ${breach.SeverityLevel ? `<span class="severity-badge severity-${breach.SeverityLevel.toLowerCase()}">${breach.SeverityLevel}</span>` : ''}
+            <div class="fuite-card-meta">
+              <span class="date"><i class="fa fa-calendar-o"></i> ${new Date(breach.BreachDate).toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
+              <span class="chip chip-source" title="Source de la fiche"><i class="fa fa-database"></i> ${source}</span>
+              ${pwnChip}
+            </div>
+            ${breach.SeverityLevel ? `<span class="severity-badge severity-${sevClass}">${breach.SeverityLevel}</span>` : ''}
             ${renderTags(breach.tags)}
             ${classesHtml}
           </div>

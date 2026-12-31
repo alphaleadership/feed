@@ -339,6 +339,57 @@
     background-color: var(--accent);
     color: #0f0d0a;
   }
+
+  /* Skeleton loaders (pendant le chargement du JSON) */
+  .skeleton {
+    display: block;
+    height: 1em;
+    border-radius: 6px;
+    margin-bottom: 0.8em;
+    background: linear-gradient(90deg, var(--bg-elevated, #241d14) 25%, var(--border-color, #3d3120) 50%, var(--bg-elevated, #241d14) 75%);
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.4s infinite linear;
+  }
+  .skeleton-card { min-height: 170px; }
+  @keyframes skeleton-shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .skeleton { animation: none; }
+  }
+
+  /* Bandeau de sévérité sur les cartes */
+  .fuite-card { border-left: 4px solid var(--border-color); }
+  .fuite-card.sev-critique { border-left-color: #dc2626; }
+  .fuite-card.sev-eleve { border-left-color: #f59e0b; }
+  .fuite-card.sev-modere { border-left-color: #3b82f6; }
+  .fuite-card.sev-faible { border-left-color: #6b7280; }
+
+  /* Ligne méta des cartes : date, source, victimes */
+  .fuite-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    align-items: center;
+    margin-bottom: 0.8em;
+    font-size: 0.85em;
+  }
+  .fuite-card-meta .date { margin-bottom: 0; }
+  .chip {
+    display: inline-block;
+    padding: 0.15em 0.6em;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    background-color: var(--bg-elevated, #241d14);
+    white-space: nowrap;
+    font-size: 0.95em;
+  }
+  .chip-pwn {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
 </style>
 
 
@@ -347,7 +398,20 @@
 </p>
 
 <div id="fuites-container">
-  <h1>Chargement des données...</h1>
+  <div class="fuites-header">
+    <h1>Liste des Fuites de Données</h1>
+    <p class="skeleton skeleton-line" style="width: 240px;"></p>
+  </div>
+  <div class="fuite-grid" aria-hidden="true">
+    <% for (let i = 0; i < 6; i++) { %>
+    <div class="fuite-card skeleton-card">
+      <div class="skeleton skeleton-line" style="width: 55%; height: 1.4em;"></div>
+      <div class="skeleton skeleton-line" style="width: 35%;"></div>
+      <div class="skeleton skeleton-line" style="width: 90%;"></div>
+      <div class="skeleton skeleton-line" style="width: 65%;"></div>
+    </div>
+    <% } %>
+  </div>
 </div>
 
 <script src="<%- config.root %>js/fuites-page.js"></script>
