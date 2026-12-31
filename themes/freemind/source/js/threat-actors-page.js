@@ -91,7 +91,7 @@
             <div class="tw-space-y-2 tw-border-t tw-border-slate-900 tw-pt-3">
               ${actor.breaches.sort((a, b) => new Date(b.BreachDate) - new Date(a.BreachDate)).map(breach => `
                 <div class="tw-flex tw-justify-between tw-items-center tw-text-sm tw-py-1">
-                  <a href="/fuites?id=${breach.index}" class="tw-text-sky-400 hover:tw-text-sky-300 tw-no-underline tw-truncate tw-mr-2">${breach.Title || breach.Name}</a>
+                  <a href="/fuites?id=${breach.slug || breach.index}" class="tw-text-sky-400 hover:tw-text-sky-300 tw-no-underline tw-truncate tw-mr-2">${breach.Title || breach.Name}</a>
                   <span class="tw-text-xs tw-text-slate-500 tw-shrink-0">${new Date(breach.BreachDate).toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
                 </div>
               `).join('')}

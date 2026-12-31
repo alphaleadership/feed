@@ -138,7 +138,7 @@ const SITE_URL = SITE_CONFIG.url;
       recentBreaches.forEach(breach => {
         const date = new Date(breach.BreachDate).toLocaleDateString('fr-FR');
         const pwn = breach.PwnCount ? breach.PwnCount.toLocaleString() : '0';
-        const breachUrl = `${SITE_URL}/fuites?id=${breach.index}`;
+        const breachUrl = `${SITE_URL}/fuites?id=${breach.slug || breach.index}`;
         html += `
               <a href="${breachUrl}" style="text-decoration: none; color: inherit;">
                 <div class="list-group-item bg-black border-matrix-bottom py-2" style="border-color: #3d3120 !important; cursor: pointer; transition: background-color 0.2s;">

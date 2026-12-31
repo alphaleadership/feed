@@ -122,7 +122,7 @@ const SITE_URL = SITE_CONFIG.url;
 												<p class="mb-3" style="color: #fecaca; font-size: 0.85rem;">
 													<i class="fa fa-database me-2"></i>${dataClassesDisplay}
 												</p>
-												<a href="<%- config.url %>/fuites?id=${breach.index}" class="btn btn-sm btn-danger w-100">
+												<a href="/fuites?id=${breach.slug || breach.index}" class="btn btn-sm btn-danger w-100">
 													<i class="fa fa-eye me-1"></i>Détails
 												</a>
 											</div>
