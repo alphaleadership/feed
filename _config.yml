@@ -63,6 +63,14 @@ search:
   path: search.xml
   field: post
   content: true
+feed:
+  enable: true
+  type: atom
+  path: atom.xml
+  limit: 0
+  content: true
+  order_by: -date
+  autodiscovery: true
 date_format: YYYY-MM-DD
 time_format: HH:mm:ss
 updated_option: mtime
