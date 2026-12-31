@@ -1,0 +1,73 @@
+name: Auto-import fuites
+
+# Pipeline d'import/nettoyage des fuites, execute cote GitHub (plus de clone
+# local qui derive). Vercel redeploie automatiquement a chaque push sur main.
+# IMPORTANT : desactiver l'ancien processus auto local pour eviter les doubles
+# imports (tache planifiee Windows).
+
+on:
+  schedule:
+    # Toutes les 30 minutes (UTC). GitHub peut decaler legerement les runs.
+    - cron: '*/30 * * * *'
+  workflow_dispatch: # bouton "Run workflow" manuel dans l'onglet Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Installation des dependances
+        run: npm install --no-audit --no-fund
+
+      - name: Pipeline import + nettoyage
+        run: |
+          set -e
+          node manager.js
+          node index.js
+          node indexator.js
+          node tools/import.js
+          node import-remote-breaches.js
+          node detecter-fuites-sans-nombre.js
+          node update-breach-links.js
+          node remove-invalid-breaches.js
+          node clean-html-tags.js
+          node tools/update-actors.js
+          node scripts/tag-ia-auto.js
+          node tools/classify-breaches.js
+          node tools/clean-press-articles.js --apply
+          node tools/dedup-breaches.js --apply
+          node tools/purge-retired.js --apply
+          node tools/fix-fabricated-links.js --apply
+          node tools/ensure-slugs.js --apply
+          node tools/generate-summaries.js --apply
+          node tools/generate-recap-pages.js --apply
+          node tools/generate-seo.js
+
+      - name: Commit et push si changements
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Aucun changement, rien a commiter."
+            exit 0
+          fi
+          git commit -m "Mise a jour automatique de l'indexation des articles"
+          # Un push local/auto peut arriver entre-temps : on rebase avant de pousser.
+          git pull --rebase origin main
+          git push origin main
