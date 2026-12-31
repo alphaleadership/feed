@@ -189,11 +189,15 @@ class breach {
           newBreach.LogoPath = newBreach.LogoPath || "https://logos.haveibeenpwned.com/List.png";
 	 // Le slug est desormais date (canonicalSlug) : on verifie AUSSI l'ancien format
 	 // dans slugs-a-supprimer.txt pour continuer a bloquer les entrees deja listees.
+	 // Les entrees bloquees sont IGNOREES (fichier supprime, fiche non ajoutee) :
+	 // avant, elles etaient ajoutees avec IsRetired=true, ce qui accumulait des
+	 // centaines de fiches masquees dans le JSON a chaque cycle.
 	 const legacySlug = newBreach.Name.toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/--+/g, '-');
 	 if (bad.has(newBreach.slug) || bad.has(legacySlug)) {
-            newBreach.IsRetired = true; // Marquer pour suppression
-            console.log(`  - Suppression : ${newBreach.Name} (slug: ${newBreach.slug})`);
-            
+            skippedCount++;
+            console.log(`  - Ignore (liste de blocage) : ${newBreach.Name} (slug: ${newBreach.slug})`);
+            fs.unlinkSync(filePath);
+            return;
         }
 
           newBreaches.push(newBreach); // Pousser l'objet enrichi
