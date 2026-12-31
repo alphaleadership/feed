@@ -1,0 +1,100 @@
+<%
+  // Graphe des fuites — visualisation serveur a partir de site.data.breaches.
+  // Pur HTML/CSS (aucun JS requis) : compatible CSP stricte et theme clair/sombre
+  // (couleurs via les variables CSS globales de style.css, dont --chart-*).
+  var allBreaches = (site.data && site.data.breaches && site.data.breaches.breaches) ? site.data.breaches.breaches : [];
+
+  function yearOf(b) {
+    var m = String(b.BreachDate || '').match(/(\d{4})/);
+    return m ? parseInt(m[1], 10) : null;
+  }
+  function fmtNum(n) {
+    return (n || 0).toLocaleString('fr-FR');
+  }
+  function esc(s) {
+    return String(s == null ? '' : s);
+  }
+  // Couleur de sévérité via les variables --chart-* (variantes clair/sombre)
+  function sevColor(s) {
+    return {
+      'CRITIQUE': 'var(--chart-critique)',
+      'ÉLEVÉ': 'var(--chart-eleve)',
+      'MODÉRÉ': 'var(--chart-modere)',
+      'FAIBLE': 'var(--chart-faible)'
+    }[s] || 'var(--chart-nondef)';
+  }
+
+  var valid = allBreaches.filter(function (b) {
+    if (!b || b.IsRetired) return false;
+    var y = yearOf(b);
+    return y !== null && y >= 2000 && y <= 2100;
+  });
+
+  // Volume par année
+  var yearsMap = {};
+  valid.forEach(function (b) {
+    var y = yearOf(b);
+    yearsMap[y] = (yearsMap[y] || 0) + 1;
+  });
+  var years = Object.keys(yearsMap).map(Number).sort(function (a, b) { return b - a; });
+  var maxYear = Math.max.apply(null, years.map(function (y) { return yearsMap[y]; }).concat([1]));
+
+  // Chronologie des plus grosses fuites (par nombre de victimes)
+  var top = valid.slice().sort(function (a, b) {
+    return (b.PwnCount || 0) - (a.PwnCount || 0);
+  }).slice(0, 25);
+
+  var totalVictims = valid.reduce(function (s, b) { return s + (b.PwnCount || 0); }, 0);
+%>
+<style>
+  .graph-page { max-width: 900px; margin: 0 auto; padding: 2em 1em; color: var(--text-primary); font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  .graph-title { font-size: 2em; font-weight: 700; margin: 0 0 0.3em; }
+  .graph-sub { color: var(--text-secondary); margin: 0 0 1.5em; line-height: 1.6; }
+  .graph-sub a { color: var(--accent); }
+  .graph-h2 { font-size: 1.25em; font-weight: 600; margin: 1.8em 0 0.8em; padding-bottom: 0.4em; border-bottom: 1px solid var(--border-color); }
+  .graph-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 10px; padding: 1.2em; }
+  .graph-year-row { display: flex; align-items: center; gap: 0.8em; padding: 0.3em 0; text-decoration: none; color: var(--text-primary); }
+  .graph-year-row:hover .graph-year-label { color: var(--accent); }
+  .graph-year-label { min-width: 3.5em; font-weight: 600; color: var(--text-secondary); }
+  .graph-bar-track { flex: 1; background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 6px; height: 16px; overflow: hidden; }
+  .graph-bar-fill { display: block; height: 100%; background: var(--accent); border-radius: 6px; }
+  .graph-year-val { min-width: 4em; text-align: right; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+  .graph-timeline { position: relative; margin-left: 0.5em; padding-left: 1.5em; border-left: 2px solid var(--border-color); }
+  .graph-tl-item { position: relative; padding-bottom: 1.2em; }
+  .graph-tl-dot { position: absolute; left: -1.5em; top: 0.35em; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; border: 2px solid var(--bg-main); }
+  .graph-tl-date { font-size: 0.8em; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .graph-tl-title { color: var(--text-primary); font-weight: 600; text-decoration: none; }
+  .graph-tl-title:hover { color: var(--accent); text-decoration: underline; }
+  .graph-tl-meta { font-size: 0.85em; color: var(--text-secondary); }
+</style>
+
+<div class="graph-page">
+  <h1 class="graph-title">Graphe des fuites</h1>
+  <p class="graph-sub">Visualisation de l'ensemble de la base : <strong><%= fmtNum(valid.length) %></strong> incidents recensés, <strong><%= fmtNum(totalVictims) %></strong> comptes exposés.</p>
+
+  <h2 class="graph-h2">Volume par année</h2>
+  <div class="graph-card">
+    <% years.forEach(function (y) { var c = yearsMap[y]; var pct = Math.max(2, Math.round(c / maxYear * 100)); %>
+      <a class="graph-year-row" href="<%- url_for('/recap/' + y + '/') %>" title="Voir le récap <%= y %>">
+        <span class="graph-year-label"><%= y %></span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: <%= pct %>%;"></span></span>
+        <span class="graph-year-val"><%= fmtNum(c) %></span>
+      </a>
+    <% }); %>
+  </div>
+
+  <h2 class="graph-h2">Chronologie des 25 plus grosses fuites</h2>
+  <div class="graph-timeline">
+    <% top.forEach(function (b) { %>
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: <%= sevColor(b.SeverityLevel) %>;" title="<%= esc(b.SeverityLevel || 'Non classé') %>"></span>
+        <div class="graph-tl-date"><%= esc(String(b.BreachDate || '').slice(0, 10)) %></div>
+        <a class="graph-tl-title" href="<%- url_for('/fuites?id=' + encodeURIComponent(String(b.slug || b.index))) %>"><%= esc(b.Title || b.Name) %></a>
+        <div class="graph-tl-meta"><%= fmtNum(b.PwnCount) %> comptes<% if (b.SeverityLevel) { %> · <span style="color: <%= sevColor(b.SeverityLevel) %>;"><%= esc(b.SeverityLevel) %></span><% } %></div>
+      </div>
+    <% }); %>
+    <% if (!top.length) { %><p class="graph-sub">Aucune fuite recensée pour le moment.</p><% } %>
+  </div>
+
+  <p class="graph-sub">Explorer aussi : <a href="<%- url_for('/stat/') %>">statistiques détaillées</a> · <a href="<%- url_for('/recap/') %>">récaps annuels</a> · <a href="<%- url_for('/fuites/') %>">liste complète des fuites</a></p>
+</div>

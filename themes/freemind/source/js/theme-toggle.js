@@ -28,6 +28,9 @@
     var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
     try { window.localStorage.setItem(STORAGE_KEY, next); } catch (e) { /* mode prive */ }
     apply(next);
+    // Permet aux graphiques D3 (js/stats-page.js) de se re-colorer :
+    // ils lisent leurs couleurs via des variables CSS au moment du rendu.
+    window.dispatchEvent(new CustomEvent('veille:theme', { detail: { theme: next } }));
   };
 
   // Delegation sur document : fonctionne meme si le bouton arrive apres ce script
