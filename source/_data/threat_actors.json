@@ -56,12 +56,22 @@
       "note": "Identifié comme auteur de fuites de données dans la base."
     },
     {
+      "name": "atix",
+      "status": "Actif",
+      "note": "Identifié comme auteur de fuites de données dans la base."
+    },
+    {
       "name": "badhou3a",
       "status": "Actif",
       "note": "Identifié comme auteur de fuites de données dans la base."
     },
     {
       "name": "breachdirectory",
+      "status": "Actif",
+      "note": "Identifié comme auteur de fuites de données dans la base."
+    },
+    {
+      "name": "breached_db_person",
       "status": "Actif",
       "note": "Identifié comme auteur de fuites de données dans la base."
     },
@@ -222,6 +232,11 @@
     },
     {
       "name": "spirigatito",
+      "status": "Actif",
+      "note": "Identifié comme auteur de fuites de données dans la base."
+    },
+    {
+      "name": "Split10",
       "status": "Actif",
       "note": "Identifié comme auteur de fuites de données dans la base."
     },
