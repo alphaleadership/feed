@@ -473,3 +473,95 @@ h5.archive-ul:hover {
   text-decoration: underline;
 }
 
+
+/* =============================================================================
+   Animations (maj graphique) — révélations au scroll, survols, défilement doux.
+   Le JS (js/animations.js) ajoute la classe .veal puis .veal-in ;
+   sans JS ou avec prefers-reduced-motion, tout reste visible et statique.
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.veal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.veal.veal-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Survols doux et cohérents avec la charte ambre */
+.fuite-card,
+.recap-card,
+.recap-kpi,
+.listing-item {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.fuite-card:hover,
+.recap-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent, #f59e0b);
+  box-shadow: 0 12px 28px -14px rgba(245, 158, 11, 0.35);
+}
+
+.recap-kpi:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent, #f59e0b);
+}
+
+.nav-btn,
+.btn,
+.recap-yearlink,
+.recap-nav a,
+.listing-item a {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.nav-btn:hover,
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+#gotop {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+#gotop:hover {
+  transform: translateY(-3px);
+}
+
+/* Accessibilité : on coupe tout si l'utilisateur préfère réduire les animations */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .veal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .fuite-card:hover,
+  .recap-card:hover,
+  .recap-kpi:hover,
+  .nav-btn:hover,
+  .btn:hover,
+  #gotop:hover {
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

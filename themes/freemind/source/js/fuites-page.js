@@ -231,6 +231,7 @@
       
       html += '</div>';
       container.innerHTML = html;
+      if (window.VeilleAnim) window.VeilleAnim.scan(container);
       const sel = document.getElementById('fuites-sort');
       if (sel) sel.value = currentSort;
     }
@@ -325,5 +326,6 @@
         </div>
       `;
       container.innerHTML = html;
+      if (window.VeilleAnim) window.VeilleAnim.scan(container);
     }
   });

@@ -103,6 +103,9 @@
   }
   .recap-kpi .num { font-size: 1.8em; font-weight: 700; color: var(--accent); }
   .recap-kpi .lbl { color: var(--text-secondary); font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.3em; }
+  .recap-card, .recap-kpi { transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
+  .recap-card:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 12px 28px -14px rgba(245, 158, 11, 0.35); }
+  .recap-kpi:hover { transform: translateY(-2px); border-color: var(--accent); }
   .recap-card {
     background: var(--bg-card); border: 1px solid var(--border-color);
     border-radius: 10px; padding: 1.2em; margin-bottom: 1em;
@@ -180,10 +183,10 @@
   </div>
 
   <div class="recap-kpis">
-    <div class="recap-kpi"><div class="num"><%= fmtNum(stats.count) %></div><div class="lbl">Fuites recensées</div></div>
-    <div class="recap-kpi"><div class="num"><%= fmtNum(stats.victims) %></div><div class="lbl">Victimes (cumul PwnCount)</div></div>
-    <div class="recap-kpi"><div class="num"><%= fmtNum(stats.critical) %></div><div class="lbl">Sévérité critique / élevée</div></div>
-    <div class="recap-kpi"><div class="num"><%= fmtNum(stats.sources) %></div><div class="lbl">Sources distinctes</div></div>
+    <div class="recap-kpi"><div class="num" data-countup data-value="<%= stats.count %>"><%= fmtNum(stats.count) %></div><div class="lbl">Fuites recensées</div></div>
+    <div class="recap-kpi"><div class="num" data-countup data-value="<%= stats.victims %>"><%= fmtNum(stats.victims) %></div><div class="lbl">Victimes (cumul PwnCount)</div></div>
+    <div class="recap-kpi"><div class="num" data-countup data-value="<%= stats.critical %>"><%= fmtNum(stats.critical) %></div><div class="lbl">Sévérité critique / élevée</div></div>
+    <div class="recap-kpi"><div class="num" data-countup data-value="<%= stats.sources %>"><%= fmtNum(stats.sources) %></div><div class="lbl">Sources distinctes</div></div>
   </div>
 
   <h2>Répartition par mois</h2>
