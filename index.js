@@ -5,6 +5,7 @@ const yaml = require('js-yaml');
 const parser = new Parser();
 const axios = require('axios');
 const { getBreachesDB } = require('./scripts/db');
+const { canonicalSlug } = require('./scripts/slug');
 const rssUrl = 'https://thomas-iniguez-visioli.github.io/nodejs-news-feeder/feed.xml';
 const PostDir = './';
 
@@ -26,6 +27,7 @@ async function updateHIBPBreaches() {
       const index = data.breaches.findIndex((b) => b && typeof b === 'object' && b.Name === breach.Name);
       
       if (index === -1) {
+        breach.slug = canonicalSlug(breach);
         data.breaches.push(breach);
         updated = true;
         // console.log(`✨ Nouvelle fuite HIBP ajoutée: ${breach.Name}`);

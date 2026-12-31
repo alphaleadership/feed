@@ -8,6 +8,7 @@ const { tagIABreaches } = require('./scripts/tag-ia-auto');
 const DATE_FILE = path.join(process.cwd(), 'source', '_data', 'last_import_date.json');
 const bad=new Set(fs.readFileSync(path.join(process.cwd(), 'slugs-a-supprimer.txt'), 'utf8').split("\n").filter(slug => slug.trim() !== '').map(slug => slug.trim().replace(/\r/g, '')));
 const { SOURCES, normalizeSource } = require('./scripts/sources');
+const { canonicalSlug } = require('./scripts/slug');
 
 // --- Utility Functions ---
 function readLastImportDate() {
@@ -226,11 +227,13 @@ async function runImport() {
                     ...remote,
                     AddedDate: new Date().toISOString(),
                     ModifiedDate: new Date().toISOString(),
-                    slug: slugify(remote.Name || remote.Title),
+                    slug: canonicalSlug(remote),
                 };
 
                 // Vérifier si le slug est dans la liste de suppression
-                if (bad.has(newBreach.slug)) {
+                // Le slug est desormais date (canonicalSlug) : on verifie AUSSI l'ancien
+                // format dans slugs-a-supprimer.txt pour continuer a bloquer les entrees listees.
+                if (bad.has(newBreach.slug) || bad.has(slugify(remote.Name || remote.Title))) {
                     console.log(`  ⊘ Ignorée (dans slugs-a-supprimer) : ${newBreach.Name} (slug: ${newBreach.slug})`);
                     continue;
                 }

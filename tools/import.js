@@ -5,6 +5,7 @@ const path = require('path');
 const matter = require('gray-matter');
 const fetch = require("axios")
 const { getBreachesDB } = require('../scripts/db');
+const { canonicalSlug } = require('../scripts/slug');
 const bad=new Set(fs.readFileSync(path.join(process.cwd(),'slugs-a-supprimer.txt'), 'utf8').split("\n").filter(slug => slug.trim() !== '').map(slug => slug.trim().replace(/\r/g, '')));
 
 const fetchjson = async (url) => {
@@ -165,7 +166,7 @@ class breach {
             return;
           }
 
-          const generatedSlug = newBreach.title.toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/--+/g, '-');
+          const generatedSlug = canonicalSlug({ Name: newBreach.title, BreachDate: breachDataFromMatter.date });
           if (db.breaches.some(b => b.slug === generatedSlug)) {
             console.warn(`Fuite '${newBreach.title}' (depuis ${filename}) existe déjà par Slug (${generatedSlug}). Ignorée.`);
             skippedCount++;
@@ -181,13 +182,15 @@ class breach {
           newBreach.Title = breachDataFromMatter.title
           newBreach.BreachDate = breachDataFromMatter.date
           newBreach.Description = fileContent.split("---")[2]?.trim() || "pas d'information actuellement";
-          const slug = newBreach.Name.toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/--+/g, '-');
-          newBreach.slug = slug;
+          newBreach.slug = canonicalSlug(newBreach);
           newBreach.path = breachDataFromMatter.lien;
           newBreach.formattedDate = newBreach.BreachDate ? new Date(newBreach.BreachDate).toISOString().split('T')[0] : '1970-01-01';
           // Assurer que LogoPath a une valeur par défaut si non fourni
           newBreach.LogoPath = newBreach.LogoPath || "https://logos.haveibeenpwned.com/List.png";
-	 if (bad.has(newBreach.slug)) {
+	 // Le slug est desormais date (canonicalSlug) : on verifie AUSSI l'ancien format
+	 // dans slugs-a-supprimer.txt pour continuer a bloquer les entrees deja listees.
+	 const legacySlug = newBreach.Name.toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/--+/g, '-');
+	 if (bad.has(newBreach.slug) || bad.has(legacySlug)) {
             newBreach.IsRetired = true; // Marquer pour suppression
             console.log(`  - Suppression : ${newBreach.Name} (slug: ${newBreach.slug})`);
             

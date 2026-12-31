@@ -3,6 +3,7 @@ const path = require('path');
 const { Input, Confirm, Select } = require('enquirer');
 const chalk = require('chalk');
 const { getBreachesDB } = require('./scripts/db');
+const { canonicalSlug } = require('./scripts/slug');
 
 /**
  * Parseur d'arguments simple pour éviter d'ajouter une dépendance
@@ -126,7 +127,7 @@ async function main() {
 
   const now = new Date().toISOString();
   const finalBreachDate = isValidIsoDate(breachDate) ? breachDate : '1970-01-01';
-  const slug = slugify(name);
+  const slug = canonicalSlug({ Name: name, BreachDate: finalBreachDate });
   
   const newBreach = {
     Name: name,

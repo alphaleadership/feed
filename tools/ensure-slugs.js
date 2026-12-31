@@ -16,6 +16,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const { canonicalSlug, uniqueSlug } = require('../scripts/slug');
 
 const APPLY = process.argv.includes('--apply');
 const BASE = process.cwd();
@@ -23,29 +24,6 @@ const FILES = [
   path.join(BASE, 'source', '_data', 'breaches.json'),
   path.join(BASE, 'source', 'data', 'breaches.json')
 ];
-
-function slugify(text) {
-  const s = String(text || '')
-    .replace(/fuite du [\d\-]{6,}/gi, ' ') // retire « fuite du 2026-12-24 » des noms
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, 60);
-  return s || 'fuite';
-}
-
-function normDate(s) {
-  const m = String(s || '').match(/(\d{4})-(\d{1,2})-(\d{1,2})/);
-  if (!m) return null;
-  return m[1] + '-' + String(+m[2]).padStart(2, '0') + '-' + String(+m[3]).padStart(2, '0');
-}
-
-function canonicalSlug(b) {
-  const d = normDate(b.BreachDate);
-  return slugify(b.Name || b.Title) + (d ? '-' + d : '');
-}
 
 for (const file of FILES) {
   if (!fs.existsSync(file)) continue;
@@ -57,14 +35,7 @@ for (const file of FILES) {
   const examples = [];
 
   for (const b of breaches) {
-    const base = canonicalSlug(b);
-    let candidate = base;
-    let i = 2;
-    while (used.has(candidate)) {
-      candidate = base + '-' + i;
-      i++;
-    }
-    used.add(candidate);
+    const candidate = uniqueSlug(canonicalSlug(b), used);
     const old = String(b.slug || '');
     if (old !== candidate) {
       changed++;
