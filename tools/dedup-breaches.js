@@ -52,11 +52,12 @@ const MANUAL_MERGES = [
   }
 ];
 
-// Paires à ne JAMAIS fusionner automatiquement (en attente de décision humaine).
-// La Poste Mobile : la fiche frenchbreaches (2026-10-21) est peut-être un incident
-// DISTINCT du breach HIBP LaPosteMobile (2022) — son lien a été mappé automatiquement
-// vers la page HIBP 2022, ce qui est peut-être faux. Ne pas fusionner tant que
-// l'utilisateur n'a pas tranché.
+// Paires à ne JAMAIS fusionner (décisions humaines actées).
+// La Poste Mobile : incidents DISTINCTS confirmés par l'utilisateur —
+//   - la-poste-mobile-2026-10-21 : revendication NoName057(16) (2026, ~25 000 clients),
+//     lien = vrai article frenchbreaches (LIEN_OVERRIDES dans fix-fabricated-links.js) ;
+//   - lapostemobile-2022-07-04 : ransomware LockBit (2022, 533 886 comptes HIBP).
+// Ne jamais fusionner ces deux fiches.
 const MANUAL_EXCLUDE = [
   ['la-poste-mobile-2026-10-21', 'lapostemobile-2022-07-04']
 ];
