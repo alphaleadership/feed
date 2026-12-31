@@ -81,26 +81,14 @@
           return !name.includes('cve');
         });
 
-        // Dedoublonnage : meme titre normalise = meme incident.
-        // On garde la fiche la plus complete (description + nb de victimes).
-        const normTitle = (t) => (t || '').toLowerCase().trim().replace(/\s+/g, ' ').replace(/[.,!?:;-–—_]/g, '');
-        const score = (x) => (x.Description ? x.Description.length : 0) + (x.PwnCount || 0);
-        const seen = new Map();
-        const breaches = [];
-        let dupCount = 0;
-        filtered.forEach(item => {
-          const k = normTitle(item.Title || item.Name || item.slug);
-          if (!k) { breaches.push(item); return; }
-          const prev = seen.get(k);
-          if (!prev) { seen.set(k, item); breaches.push(item); return; }
-          dupCount++;
-          if (score(item) > score(prev)) {
-            seen.set(k, item);
-            const i = breaches.indexOf(prev);
-            if (i !== -1) breaches[i] = item;
-          }
-        });
-        window.__fuitesDupCount = dupCount;
+        // Pas de dédoublonnage côté navigateur : il est fait côté serveur
+        // (tools/dedup-breaches.js, règles nom+date + décisions manuelles).
+        // Un dedup par titre seul ici masquerait des incidents DISTINCTS partageant
+        // un meme nom (ex. La Poste Mobile 2022 vs 2026, confirmes distincts ;
+        // Canada Goose 2025 vs 2026). Bug passe : une regex defaillante y masquait
+        // 1138 fiches a tort, dont Ville de Paris 2026-12-30 (slug introuvable).
+        const breaches = filtered;
+        window.__fuitesDupCount = 0;
 
         allBreaches = breaches;
         const sorted = sortBreaches(allBreaches, currentSort);
