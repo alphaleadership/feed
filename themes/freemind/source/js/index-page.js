@@ -55,31 +55,31 @@ const SITE_URL = SITE_CONFIG.url;
 				// Afficher statistiques globales
 				const globalStats = `
 					<div class="col-md-6 col-lg-3 mb-3">
-						<div style="background: rgba(56, 189, 248, 0.1); border-left: 4px solid #a3e635; padding: 15px; border-radius: 8px;">
-							<div style="font-size: 0.85em; color: #9aa7c7; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Total fuites</div>
-							<div style="font-size: 2em; font-weight: bold; color: #a3e635;">${formatNumber(breaches.length)}</div>
-							<div style="font-size: 0.75em; color: #8b96b8; margin-top: 5px;">répertoriées</div>
+						<div style="background: rgba(56, 189, 248, 0.1); border-left: 4px solid #f59e0b; padding: 15px; border-radius: 8px;">
+							<div style="font-size: 0.85em; color: #a3927a; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Total fuites</div>
+							<div style="font-size: 2em; font-weight: bold; color: #f59e0b;">${formatNumber(breaches.length)}</div>
+							<div style="font-size: 0.75em; color: #8f7f63; margin-top: 5px;">répertoriées</div>
 						</div>
 					</div>
 					<div class="col-md-6 col-lg-3 mb-3">
 						<div style="background: rgba(249, 115, 22, 0.1); border-left: 4px solid #fb923c; padding: 15px; border-radius: 8px;">
-							<div style="font-size: 0.85em; color: #9aa7c7; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Comptes compromis</div>
+							<div style="font-size: 0.85em; color: #a3927a; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Comptes compromis</div>
 							<div style="font-size: 2em; font-weight: bold; color: #fb923c;">${formatPwnCount(totalPwnCount)}</div>
-							<div style="font-size: 0.75em; color: #8b96b8; margin-top: 5px;">au total</div>
+							<div style="font-size: 0.75em; color: #8f7f63; margin-top: 5px;">au total</div>
 						</div>
 					</div>
 					<div class="col-md-6 col-lg-3 mb-3">
 						<div style="background: rgba(74, 222, 128, 0.1); border-left: 4px solid #4ade80; padding: 15px; border-radius: 8px;">
-							<div style="font-size: 0.85em; color: #9aa7c7; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Année ${currentYear}</div>
+							<div style="font-size: 0.85em; color: #a3927a; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Année ${currentYear}</div>
 							<div style="font-size: 2em; font-weight: bold; color: #4ade80;">${formatNumber(currentYearCount)}</div>
-							<div style="font-size: 0.75em; color: #8b96b8; margin-top: 5px;">fuites en ${currentYear}</div>
+							<div style="font-size: 0.75em; color: #8f7f63; margin-top: 5px;">fuites en ${currentYear}</div>
 						</div>
 					</div>
 					<div class="col-md-6 col-lg-3 mb-3">
 						<div style="background: rgba(239, 68, 68, 0.1); border-left: 4px solid #f87171; padding: 15px; border-radius: 8px;">
-							<div style="font-size: 0.85em; color: #9aa7c7; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Vérifiées</div>
+							<div style="font-size: 0.85em; color: #a3927a; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Vérifiées</div>
 							<div style="font-size: 2em; font-weight: bold; color: #f87171;">${formatNumber(verifiedCount)}</div>
-							<div style="font-size: 0.75em; color: #8b96b8; margin-top: 5px;">(${(verifiedCount / breaches.length * 100).toFixed(1)}%)</div>
+							<div style="font-size: 0.75em; color: #8f7f63; margin-top: 5px;">(${(verifiedCount / breaches.length * 100).toFixed(1)}%)</div>
 						</div>
 					</div>
 				`;
@@ -167,7 +167,7 @@ const SITE_URL = SITE_CONFIG.url;
 												${item.count}
 											</span>
 										</div>
-										<div style="color: #b6c2dd; font-size: 0.9em; margin-bottom: 8px;">
+										<div style="color: #bfae8e; font-size: 0.9em; margin-bottom: 8px;">
 											${formatPwnCount(item.pwnCount)} comptes
 										</div>
 										<div style="width: 100%; background: rgba(0,0,0,0.3); border-radius: 4px; height: 6px; overflow: hidden;">
@@ -211,10 +211,10 @@ const SITE_URL = SITE_CONFIG.url;
 										<div style="color: #93c5fd; font-weight: bold; margin-bottom: 8px; word-break: break-word; padding-right: 30px;">
 											${company.name}
 										</div>
-										<div style="font-size: 0.85em; color: #b6c2dd; margin-bottom: 6px;">
+										<div style="font-size: 0.85em; color: #bfae8e; margin-bottom: 6px;">
 											<i class="fa fa-shield"></i> ${company.count} ${pluralize(company.count, 'fuite', 'fuites')}
 										</div>
-										<div style="font-size: 0.85em; color: #b6c2dd; margin-bottom: 10px;">
+										<div style="font-size: 0.85em; color: #bfae8e; margin-bottom: 10px;">
 											<i class="fa fa-users"></i> ${formatPwnCount(company.pwnCount)}
 										</div>
 										<div style="width: 100%; background: rgba(0,0,0,0.3); border-radius: 4px; height: 4px; overflow: hidden;">
@@ -248,7 +248,7 @@ const SITE_URL = SITE_CONFIG.url;
 											${company.count} fuites
 										</span>
 									</div>
-									<div style="color: #b6c2dd; font-size: 0.85em;">
+									<div style="color: #bfae8e; font-size: 0.85em;">
 										${formatPwnCount(company.pwnCount)} comptes compromis
 									</div>
 								</div>
