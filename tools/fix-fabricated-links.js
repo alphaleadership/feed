@@ -36,7 +36,10 @@ const LIEN_OVERRIDES = {
   // La Poste Mobile 2026 : incident distinct du breach HIBP LaPosteMobile (2022),
   // survenu chez le prestataire INFFLUX (confirmé utilisateur). Vrai article
   // frenchbreaches récupéré depuis leur flux RSS.
-  'la-poste-mobile-2026-10-21': 'https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m'
+  'la-poste-mobile-2026-10-21': 'https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m',
+  // Décider Paris (Ville de Paris) 2026-12-30 : la fiche n'avait aucun lien.
+  // Vrai article frenchbreaches (URL vérifiée HTTP 200, titre correspondant).
+  'ville-de-paris-decider-paris-2026-12-30': 'https://frenchbreaches.com/alertes/ville-paris-piratage-decider-paris-budget-participatif-fuite-donnees-myadi1agogclbnqzdt'
 };
 
 function norm(s) {

@@ -3,6 +3,10 @@ const SITE_URL = SITE_CONFIG.url;
 
 		// Utilitaires de formatage
 		const formatNumber = (n) => new Intl.NumberFormat('fr-FR').format(n);
+		// Échappe le HTML injecté dans les templates (noms/titres vemant des données)
+		const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => (
+			{ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+		));
 		const formatPwnCount = (count) => {
 			if (count >= 1000000000) return (count / 1000000000).toFixed(2) + 'Md';
 			if (count >= 1000000) return (count / 1000000).toFixed(1) + 'M';
@@ -113,13 +117,13 @@ const SITE_URL = SITE_CONFIG.url;
 												</span>
 											</div>
 											<h5 class="stat-card-title" style="color: var(--stat-critical-text);">
-												<i class="fa fa-exclamation-triangle me-2"></i>${breach.Title || breach.Name}
+												<i class="fa fa-exclamation-triangle me-2"></i>${esc(breach.Title || breach.Name)}
 											</h5>
 											<p class="stat-card-muted" style="font-size: 0.9rem;">
 												<i class="fa fa-users me-2"></i><strong>${pwnDisplay}</strong> comptes compromis
 											</p>
 											<p class="stat-card-muted" style="font-size: 0.85rem;">
-												<i class="fa fa-database me-2"></i>${dataClassesDisplay}
+												<i class="fa fa-database me-2"></i>${esc(dataClassesDisplay)}
 											</p>
 											<a href="/fuites?id=${breach.slug || breach.index}" class="btn btn-sm btn-danger" style="display: block; text-align: center;">
 												<i class="fa fa-eye me-1"></i>Détails
@@ -160,7 +164,7 @@ const SITE_URL = SITE_CONFIG.url;
 								<div class="col-md-6 col-lg-4 mb-3">
 									<div class="stat-card">
 										<div class="mb-2">
-											<span class="stat-card-title" style="color: var(--stat-name-green);">${idx + 1}. ${item.name}</span>
+											<span class="stat-card-title" style="color: var(--stat-name-green);">${idx + 1}. ${esc(item.name)}</span>
 											<span class="stat-chip" style="float: right; background: var(--stat-track); color: var(--stat-name-green);">
 												${item.count}
 											</span>
@@ -207,7 +211,7 @@ const SITE_URL = SITE_CONFIG.url;
 									<div class="stat-card" style="position: relative;">
 										${medal ? '<div style="position: absolute; top: 10px; right: 10px; font-size: 1.5em;">' + medal + '</div>' : ''}
 										<div class="stat-card-title" style="color: var(--stat-name-blue); padding-right: 30px;">
-											${company.name}
+											${esc(company.name)}
 										</div>
 										<div class="stat-card-muted" style="font-size: 0.85em; margin-bottom: 6px;">
 											<i class="fa fa-shield"></i> ${company.count} ${pluralize(company.count, 'fuite', 'fuites')}
@@ -240,7 +244,7 @@ const SITE_URL = SITE_CONFIG.url;
 								<div class="stat-card stat-card-violet">
 									<div class="mb-2">
 										<div class="stat-card-title" style="color: var(--stat-name-violet); margin-bottom: 4px;">
-											${idx + 1}. ${company.name}
+											${idx + 1}. ${esc(company.name)}
 										</div>
 										<span class="stat-chip" style="background: var(--stat-track); color: var(--stat-name-violet); font-size: 0.75em;">
 											${company.count} fuites

@@ -83,6 +83,12 @@
     // Identifiant stable pour les URL : le slug (ne change pas aux réindexations).
     // Repli sur l'index numérique pour les fiches sans slug.
     const idOf = (b) => String(b.slug || b.index);
+    // Échappe le HTML injecté dans les templates (titres, noms, sources...
+    // viennent des données). La Description reste volontairement brute
+    // (elle peut contenir du HTML intentionnel des imports) — voir renderDetails.
+    const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => (
+      { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+    ));
 
     container.addEventListener('change', (e) => {
       const t = e.target;
@@ -335,11 +341,11 @@
               <h3>⚠️ Contenu NSFW</h3>
               <p>Ce lien peut contenir du contenu sensible.</p>
               <button data-nsfw-index="${idOf(breach)}" class="show-nsfw-link">Révéler la fuite</button>
-              <a href="/fuites?id=${encodeURIComponent(idOf(breach))}" data-nsfw-id="${idOf(breach)}" class="title-link hidden">${breach.Title || breach.Name}</a>
+              <a href="/fuites?id=${encodeURIComponent(idOf(breach))}" data-nsfw-id="${idOf(breach)}" class="title-link hidden">${esc(breach.Title || breach.Name)}</a>
             </div>
           `;
         } else {
-          contentHtml = `<a href="/fuites?id=${encodeURIComponent(idOf(breach))}" class="title-link">${breach.Title || breach.Name}</a>`;
+          contentHtml = `<a href="/fuites?id=${encodeURIComponent(idOf(breach))}" class="title-link">${esc(breach.Title || breach.Name)}</a>`;
         }
 
         let classesHtml = '';
@@ -348,7 +354,7 @@
           const extra = breach.DataClasses.length > 5 ? `<span class="data-class">+${breach.DataClasses.length - 5}</span>` : '';
           classesHtml = `
             <div class="data-classes">
-              ${displayClasses.map(item => `<span class="data-class">${item}</span>`).join('')}
+              ${displayClasses.map(item => `<span class="data-class">${esc(item)}</span>`).join('')}
               ${extra}
             </div>
           `;
@@ -368,7 +374,7 @@
             ${contentHtml}
             <div class="fuite-card-meta">
               <span class="date"><i class="fa fa-calendar-o"></i> ${new Date(breach.BreachDate).toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
-              <span class="chip chip-source" title="Source de la fiche"><i class="fa fa-database"></i> ${source}</span>
+              <span class="chip chip-source" title="Source de la fiche"><i class="fa fa-database"></i> ${esc(source)}</span>
               ${pwnChip}
             </div>
             ${breach.SeverityLevel ? `<span class="severity-badge severity-${sevClass}">${breach.SeverityLevel}</span>` : ''}
@@ -389,13 +395,13 @@
       let html = `
         <div class="breach-details${sevClass ? ' sev-' + sevClass : ''}">
           <div class="breach-header">
-            <h1>${breach.Title || breach.Name}</h1>
+            <h1>${esc(breach.Title || breach.Name)}</h1>
             ${renderTags(breach.tags)}
             ${breach.isBlocked ? `
               <div class="nsfw-warning" style="margin-top: 15px; background-color: #450a0a; border-color: #991b1b;">
                 <h2 style="color: #fecaca;">⚠️ Attention : Domaine bloqué ou indésirable</h2>
-                <p style="color: #fecaca;">Ce domaine (<strong>${breach.Domain}</strong>) est répertorié comme potentiellement malveillant ou indésirable.</p>
-                ${breach.blockedNote ? `<p style="color: #fecaca;"><strong>Notes :</strong> ${breach.blockedNote}</p>` : ''}
+                <p style="color: #fecaca;">Ce domaine (<strong>${esc(breach.Domain)}</strong>) est répertorié comme potentiellement malveillant ou indésirable.</p>
+                ${breach.blockedNote ? `<p style="color: #fecaca;"><strong>Notes :</strong> ${esc(breach.blockedNote)}</p>` : ''}
               </div>
             ` : ''}
             ${breach.isNSFW ? `
@@ -413,14 +419,14 @@
             ${breach.resume ? `
             <h2>Mini résumé (pour X / Twitter)</h2>
             <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; padding: 1em; margin-bottom: 1em;">
-              <p style="margin: 0 0 0.8em 0; color: var(--text-secondary); line-height: 1.6;">${breach.resume}</p>
+              <p style="margin: 0 0 0.8em 0; color: var(--text-secondary); line-height: 1.6;">${esc(breach.resume)}</p>
               <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent((breach.Title || breach.Name) + ' — ' + breach.resume)}&url=${encodeURIComponent(location.origin + '/fuites/?id=' + idOf(breach))}" target="_blank" rel="noopener noreferrer" class="nav-btn primary" style="display: inline-block;">𝕏 Poster sur Twitter</a>
             </div>` : ''}
 
             ${breach.DataClasses && breach.DataClasses.length > 0 ? `
               <h2>Données compromises</h2>
               <div class="data-classes">
-                ${breach.DataClasses.map(item => `<span class="data-class">${item}</span>`).join('')}
+                ${breach.DataClasses.map(item => `<span class="data-class">${esc(item)}</span>`).join('')}
               </div>
             ` : ''}
             
@@ -456,11 +462,11 @@
             </div>` : ''}
             <div class="meta-item">
               <span class="meta-label">Domaine</span>
-              <span class="meta-value">${breach.Domain ? `<a href="http://${breach.Domain}" target="_blank" rel="noopener noreferrer">${breach.Domain}</a>` : 'Non spécifié'}</span>
+              <span class="meta-value">${breach.Domain ? `<a href="http://${esc(breach.Domain)}" target="_blank" rel="noopener noreferrer">${esc(breach.Domain)}</a>` : 'Non spécifié'}</span>
             </div>
             <div class="meta-item">
               <span class="meta-label">Source</span>
-              <span class="meta-value">${breach.source || 'inconnue'}</span>
+              <span class="meta-value">${esc(breach.source || 'inconnue')}</span>
             </div>
             ${breach.SeverityLevel ? `
             <div class="meta-item">

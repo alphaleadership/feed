@@ -11,6 +11,13 @@ const SITE_URL = SITE_CONFIG.url;
     return (v && v.trim()) || fallback;
   }
 
+  // Échappe le HTML injecté dans les templates/infobulles (valeurs vemant des données)
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
   var lastData = null;
 
   fetch(SITE_URL + '/data/breaches.json')
@@ -197,7 +204,7 @@ const SITE_URL = SITE_CONFIG.url;
               <div class="list-group-item" style="background: transparent; border-color: var(--border-color); color: var(--text-body); cursor: pointer;">
                 <div class="d-flex justify-content-between align-items-start">
                   <div>
-                    <h6 class="mb-1" style="color: var(--chart-violet);"><i class="fa fa-robot"></i>${breach.Name || breach.Title}</h6>
+                    <h6 class="mb-1" style="color: var(--chart-violet);"><i class="fa fa-robot"></i>${esc(breach.Name || breach.Title)}</h6>
                     <small class="text-muted">${date} • ${pwn} comptes</small>
                   </div>
                   <i class="fa fa-external-link stats-icon-violet" style="margin-left: 10px;"></i>
@@ -286,7 +293,7 @@ const SITE_URL = SITE_CONFIG.url;
     const arc = d3.arc().innerRadius(radius * 0.6).outerRadius(radius);
     svg.selectAll('path').data(pie(data)).enter().append('path').attr('d', arc).attr('fill', d => d.data[2])
       .attr('stroke', cssVar('--chart-slice-stroke', '#0f0d0a')).style('stroke-width', '2px').style('opacity', 0.9)
-      .on('mouseover', (event, d) => showTooltip(event, `<strong>${d.data[0]}</strong><br/>${d.data[1]} incidents (${((d.data[1] / d3.sum(data, x => x[1])) * 100).toFixed(1)}%)`))
+      .on('mouseover', (event, d) => showTooltip(event, `<strong>${esc(d.data[0])}</strong><br/>${d.data[1]} incidents (${((d.data[1] / d3.sum(data, x => x[1])) * 100).toFixed(1)}%)`))
       .on('mouseout', () => d3.select('#stats-tooltip').style('visibility', 'hidden'));
   }
 
@@ -302,7 +309,7 @@ const SITE_URL = SITE_CONFIG.url;
     svg.append('g').attr('transform', `translate(0,${height})`).call(d3.axisBottom(x)).attr('color', axisColor).selectAll('text').attr('transform', 'rotate(-45)').style('text-anchor', 'end').style('font-size', '10px');
     svg.append('g').call(d3.axisLeft(y)).attr('color', axisColor);
     svg.selectAll('.bar').data(data).enter().append('rect').attr('class', 'bar').attr('x', d => x(d[0])).attr('y', d => y(d[1])).attr('width', x.bandwidth()).attr('height', d => height - y(d[1])).attr('fill', defaultColor)
-      .on('mouseover', (event, d) => showTooltip(event, `<strong>${d[0]}</strong><br/>${d[1]} incidents`))
+      .on('mouseover', (event, d) => showTooltip(event, `<strong>${esc(d[0])}</strong><br/>${d[1]} incidents`))
       .on('mouseout', () => d3.select('#stats-tooltip').style('visibility', 'hidden'));
   }
 })();
