@@ -1,5 +1,5 @@
 /**
- * Genere le favicon du site : themes/freemind/source/favicon.png (64x64).
+ * Genere le favicon du site : source/favicon.png (64x64).
  * Çar te graphique ambre/noir : disque ambre + lettre « F » sombre.
  * Encodeur PNG pur (zlib de Node), aucune dependance.
  * Usage : node tools/make-favicon.js
@@ -87,7 +87,7 @@ const png = Buffer.concat([
   chunk('IEND', Buffer.alloc(0))
 ]);
 
-const out = path.join(process.cwd(), 'themes', 'freemind', 'source', 'favicon.png');
+const out = path.join(process.cwd(), 'source', 'favicon.png');
 fs.mkdirSync(path.dirname(out), { recursive: true });
 fs.writeFileSync(out, png);
 console.log('Favicon ecrit : ' + out + ' (' + W + 'x' + H + ', ' + png.length + ' octets)');
