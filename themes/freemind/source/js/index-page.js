@@ -55,31 +55,31 @@ const SITE_URL = SITE_CONFIG.url;
 				// Afficher statistiques globales
 				const globalStats = `
 					<div class="col-md-6 col-lg-3 mb-3">
-						<div style="background: rgba(56, 189, 248, 0.1); border-left: 4px solid #f59e0b; padding: 15px; border-radius: 8px;">
-							<div style="font-size: 0.85em; color: #a3927a; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Total fuites</div>
-							<div style="font-size: 2em; font-weight: bold; color: #f59e0b;">${formatNumber(breaches.length)}</div>
-							<div style="font-size: 0.75em; color: #8f7f63; margin-top: 5px;">répertoriées</div>
+						<div class="stat-tile stat-amber">
+							<div class="stat-lbl">Total fuites</div>
+							<div class="stat-num">${formatNumber(breaches.length)}</div>
+							<div class="stat-sub">répertoriées</div>
 						</div>
 					</div>
 					<div class="col-md-6 col-lg-3 mb-3">
-						<div style="background: rgba(249, 115, 22, 0.1); border-left: 4px solid #fb923c; padding: 15px; border-radius: 8px;">
-							<div style="font-size: 0.85em; color: #a3927a; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Comptes compromis</div>
-							<div style="font-size: 2em; font-weight: bold; color: #fb923c;">${formatPwnCount(totalPwnCount)}</div>
-							<div style="font-size: 0.75em; color: #8f7f63; margin-top: 5px;">au total</div>
+						<div class="stat-tile stat-orange">
+							<div class="stat-lbl">Comptes compromis</div>
+							<div class="stat-num">${formatPwnCount(totalPwnCount)}</div>
+							<div class="stat-sub">au total</div>
 						</div>
 					</div>
 					<div class="col-md-6 col-lg-3 mb-3">
-						<div style="background: rgba(74, 222, 128, 0.1); border-left: 4px solid #4ade80; padding: 15px; border-radius: 8px;">
-							<div style="font-size: 0.85em; color: #a3927a; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Année ${currentYear}</div>
-							<div style="font-size: 2em; font-weight: bold; color: #4ade80;">${formatNumber(currentYearCount)}</div>
-							<div style="font-size: 0.75em; color: #8f7f63; margin-top: 5px;">fuites en ${currentYear}</div>
+						<div class="stat-tile stat-green">
+							<div class="stat-lbl">Année ${currentYear}</div>
+							<div class="stat-num">${formatNumber(currentYearCount)}</div>
+							<div class="stat-sub">fuites en ${currentYear}</div>
 						</div>
 					</div>
 					<div class="col-md-6 col-lg-3 mb-3">
-						<div style="background: rgba(239, 68, 68, 0.1); border-left: 4px solid #f87171; padding: 15px; border-radius: 8px;">
-							<div style="font-size: 0.85em; color: #a3927a; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">Vérifiées</div>
-							<div style="font-size: 2em; font-weight: bold; color: #f87171;">${formatNumber(verifiedCount)}</div>
-							<div style="font-size: 0.75em; color: #8f7f63; margin-top: 5px;">(${(verifiedCount / breaches.length * 100).toFixed(1)}%)</div>
+						<div class="stat-tile stat-red">
+							<div class="stat-lbl">Vérifiées</div>
+							<div class="stat-num">${formatNumber(verifiedCount)}</div>
+							<div class="stat-sub">(${(verifiedCount / breaches.length * 100).toFixed(1)}%)</div>
 						</div>
 					</div>
 				`;
@@ -105,27 +105,25 @@ const SITE_URL = SITE_CONFIG.url;
 
 								return `
 									<div class="col-md-6 col-lg-4 mb-3">
-										<div class="card h-100" style="background: linear-gradient(145deg, #7f1d1d 0%, #5f0f0f 100%); border: 2px solid #f87171;">
-											<div class="card-body">
-												<div class="d-flex justify-content-between align-items-start mb-2">
-													<span class="badge bg-danger fs-6">#${idx + 1}</span>
-													<span class="badge bg-dark" style="font-size: 0.7em;">
-														<i class="fa fa-calendar me-1"></i>${formattedDate}
-													</span>
-												</div>
-												<h5 class="card-title mb-2" style="color: #fca5a5;">
-													<i class="fa fa-exclamation-triangle me-2"></i>${breach.Title || breach.Name}
-												</h5>
-												<p class="mb-2" style="color: #fecaca; font-size: 0.9rem;">
-													<i class="fa fa-users me-2"></i><strong>${pwnDisplay}</strong> comptes compromis
-												</p>
-												<p class="mb-3" style="color: #fecaca; font-size: 0.85rem;">
-													<i class="fa fa-database me-2"></i>${dataClassesDisplay}
-												</p>
-												<a href="/fuites?id=${breach.slug || breach.index}" class="btn btn-sm btn-danger w-100">
-													<i class="fa fa-eye me-1"></i>Détails
-												</a>
+										<div class="stat-card stat-card-critical">
+											<div class="d-flex justify-content-between align-items-start mb-2">
+												<span class="stat-chip" style="background: var(--stat-red); color: #ffffff;">#${idx + 1}</span>
+												<span class="stat-chip stat-card-muted" style="font-size: 0.7em;">
+													<i class="fa fa-calendar me-1"></i>${formattedDate}
+												</span>
 											</div>
+											<h5 class="stat-card-title" style="color: var(--stat-critical-text);">
+												<i class="fa fa-exclamation-triangle me-2"></i>${breach.Title || breach.Name}
+											</h5>
+											<p class="stat-card-muted" style="font-size: 0.9rem;">
+												<i class="fa fa-users me-2"></i><strong>${pwnDisplay}</strong> comptes compromis
+											</p>
+											<p class="stat-card-muted" style="font-size: 0.85rem;">
+												<i class="fa fa-database me-2"></i>${dataClassesDisplay}
+											</p>
+											<a href="/fuites?id=${breach.slug || breach.index}" class="btn btn-sm btn-danger" style="display: block; text-align: center;">
+												<i class="fa fa-eye me-1"></i>Détails
+											</a>
 										</div>
 									</div>
 								`;
@@ -160,18 +158,18 @@ const SITE_URL = SITE_CONFIG.url;
 							const percentage = (item.count / maxDataClassCount * 100);
 							return `
 								<div class="col-md-6 col-lg-4 mb-3">
-									<div style="background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 8px; padding: 15px;">
+									<div class="stat-card">
 										<div class="mb-2">
-											<span style="color: #a7f3d0; font-weight: bold;">${idx + 1}. ${item.name}</span>
-											<span style="float: right; background: rgba(16, 185, 129, 0.3); color: #a7f3d0; padding: 3px 8px; border-radius: 12px; font-size: 0.8em; font-weight: bold;">
+											<span class="stat-card-title" style="color: var(--stat-name-green);">${idx + 1}. ${item.name}</span>
+											<span class="stat-chip" style="float: right; background: var(--stat-track); color: var(--stat-name-green);">
 												${item.count}
 											</span>
 										</div>
-										<div style="color: #bfae8e; font-size: 0.9em; margin-bottom: 8px;">
+										<div class="stat-card-muted" style="margin-bottom: 8px;">
 											${formatPwnCount(item.pwnCount)} comptes
 										</div>
-										<div style="width: 100%; background: rgba(0,0,0,0.3); border-radius: 4px; height: 6px; overflow: hidden;">
-											<div style="width: ${percentage}%; background: linear-gradient(90deg, #4ade80, #34d399); height: 100%; border-radius: 4px;"></div>
+										<div class="stat-bar-track">
+											<div class="stat-bar-fill stat-green" style="width: ${percentage}%;"></div>
 										</div>
 									</div>
 								</div>
@@ -206,19 +204,19 @@ const SITE_URL = SITE_CONFIG.url;
 							const percentage = (company.pwnCount / maxCompanyPwnCount * 100);
 							return `
 								<div class="col-md-6 col-lg-4 mb-3">
-									<div style="background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 8px; padding: 15px; position: relative;">
+									<div class="stat-card" style="position: relative;">
 										${medal ? '<div style="position: absolute; top: 10px; right: 10px; font-size: 1.5em;">' + medal + '</div>' : ''}
-										<div style="color: #93c5fd; font-weight: bold; margin-bottom: 8px; word-break: break-word; padding-right: 30px;">
+										<div class="stat-card-title" style="color: var(--stat-name-blue); padding-right: 30px;">
 											${company.name}
 										</div>
-										<div style="font-size: 0.85em; color: #bfae8e; margin-bottom: 6px;">
+										<div class="stat-card-muted" style="font-size: 0.85em; margin-bottom: 6px;">
 											<i class="fa fa-shield"></i> ${company.count} ${pluralize(company.count, 'fuite', 'fuites')}
 										</div>
-										<div style="font-size: 0.85em; color: #bfae8e; margin-bottom: 10px;">
+										<div class="stat-card-muted" style="font-size: 0.85em; margin-bottom: 10px;">
 											<i class="fa fa-users"></i> ${formatPwnCount(company.pwnCount)}
 										</div>
-										<div style="width: 100%; background: rgba(0,0,0,0.3); border-radius: 4px; height: 4px; overflow: hidden;">
-											<div style="width: ${percentage}%; background: linear-gradient(90deg, #3b82f6, #60a5fa); height: 100%; border-radius: 4px;"></div>
+										<div class="stat-bar-track" style="height: 4px;">
+											<div class="stat-bar-fill" style="width: ${percentage}%; background: var(--stat-name-blue);"></div>
 										</div>
 									</div>
 								</div>
@@ -239,16 +237,16 @@ const SITE_URL = SITE_CONFIG.url;
 					<div class="row">
 						${companiesByCount.map((company, idx) => `
 							<div class="col-md-6 col-lg-4 mb-3">
-								<div style="background: linear-gradient(135deg, #2e3192 0%, #1a1a3e 100%); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 8px; padding: 15px;">
+								<div class="stat-card stat-card-violet">
 									<div class="mb-2">
-										<div style="color: #c4b5fd; font-weight: bold; margin-bottom: 4px;">
+										<div class="stat-card-title" style="color: var(--stat-name-violet); margin-bottom: 4px;">
 											${idx + 1}. ${company.name}
 										</div>
-										<span style="background: rgba(139, 92, 246, 0.3); color: #c4b5fd; padding: 4px 8px; border-radius: 12px; font-size: 0.75em; font-weight: bold; display: inline-block;">
+										<span class="stat-chip" style="background: var(--stat-track); color: var(--stat-name-violet); font-size: 0.75em;">
 											${company.count} fuites
 										</span>
 									</div>
-									<div style="color: #bfae8e; font-size: 0.85em;">
+									<div class="stat-card-muted" style="font-size: 0.85em;">
 										${formatPwnCount(company.pwnCount)} comptes compromis
 									</div>
 								</div>

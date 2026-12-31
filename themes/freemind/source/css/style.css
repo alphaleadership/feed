@@ -20,6 +20,19 @@
   --danger-text: #fecaca;
   --danger-border: #991b1b;
   --hero-halo: rgba(245, 158, 11, 0.16);
+  /* Couleurs des cartes de statistiques (js/index-page.js) */
+  --stat-amber: #f59e0b;
+  --stat-orange: #fb923c;
+  --stat-green: #4ade80;
+  --stat-red: #f87171;
+  --stat-red-card: linear-gradient(145deg, #7f1d1d 0%, #5f0f0f 100%);
+  --stat-violet-card: linear-gradient(135deg, #2e3192 0%, #1a1a3e 100%);
+  --stat-violet-border: rgba(139, 92, 246, 0.3);
+  --stat-track: rgba(0, 0, 0, 0.3);
+  --stat-name-green: #a7f3d0;
+  --stat-name-blue: #93c5fd;
+  --stat-name-violet: #c4b5fd;
+  --stat-critical-text: #fecaca;
 }
 
 /* =============================================================================
@@ -602,6 +615,18 @@ html[data-theme="light"] {
   --danger-text: #b91c1c;
   --danger-border: #fca5a5;
   --hero-halo: rgba(180, 83, 9, 0.10);
+  --stat-amber: #b45309;
+  --stat-orange: #c2410c;
+  --stat-green: #15803d;
+  --stat-red: #b91c1c;
+  --stat-red-card: linear-gradient(145deg, #fef2f2 0%, #fee2e2 100%);
+  --stat-violet-card: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  --stat-violet-border: #c7d2fe;
+  --stat-track: rgba(0, 0, 0, 0.08);
+  --stat-name-green: #166534;
+  --stat-name-blue: #1d4ed8;
+  --stat-name-violet: #6d28d9;
+  --stat-critical-text: #991b1b;
 }
 
 html[data-theme="light"] body {
@@ -870,3 +895,47 @@ html[data-theme="light"] .recap-card:hover {
   .hero-btn { transition: none; }
   .hero-btn:hover { transform: none; }
 }
+
+/* =============================================================================
+   Cartes de statistiques de la page d'accueil (rendues par js/index-page.js)
+   Couleurs via variables : thème sombre ET clair.
+   ========================================================================== */
+.stat-tile {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--tile-color, var(--accent));
+  padding: 15px;
+  border-radius: 8px;
+  height: 100%;
+}
+.stat-tile .stat-lbl {
+  font-size: 0.85em; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;
+}
+.stat-tile .stat-num { font-size: 2em; font-weight: bold; color: var(--tile-color, var(--accent)); }
+.stat-tile .stat-sub { font-size: 0.75em; color: var(--text-muted); margin-top: 5px; }
+.stat-amber { --tile-color: var(--stat-amber); }
+.stat-orange { --tile-color: var(--stat-orange); }
+.stat-green { --tile-color: var(--stat-green); }
+.stat-red { --tile-color: var(--stat-red); }
+
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 15px;
+  height: 100%;
+}
+.stat-card-critical { background: var(--stat-red-card); border: 2px solid var(--stat-red); }
+.stat-card-violet { background: var(--stat-violet-card); border: 1px solid var(--stat-violet-border); }
+.stat-card-title { font-weight: bold; margin-bottom: 8px; word-break: break-word; }
+.stat-card-muted { color: var(--text-secondary); font-size: 0.9em; }
+.stat-chip {
+  display: inline-block; padding: 3px 8px; border-radius: 12px;
+  font-size: 0.8em; font-weight: bold;
+}
+.stat-bar-track {
+  width: 100%; background: var(--stat-track);
+  border-radius: 4px; height: 6px; overflow: hidden;
+}
+.stat-bar-fill { height: 100%; border-radius: 4px; background: var(--tile-color, var(--accent)); }
