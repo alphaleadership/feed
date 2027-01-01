@@ -60,27 +60,33 @@ function parseVictimCount(text) {
         if (/dizaines/.test(q)) return 50;
     }
 
-    // Sinon : premier nombre significatif, en ignorant les volumes de données (suivis de Go/To)
-    // et les années seules (1900-2100)
-    const numMatches = [...t.matchAll(/(\d[\d\s.,]*\d|\d)(\s*(?:to|go|mb|ko|gb|tb)\b)?/g)];
+    // Sinon : premier nombre significatif, en ignorant les volumes de données (suivis de Go/To),
+    // les jours de mois ("27 décembre") et les années seules (1900-2100)
+    const monthsRe = 'janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre';
+    const numMatches = [...t.matchAll(new RegExp('(\\d[\\d\\s.,]*\\d|\\d)(\\s*(?:to|go|mb|ko|gb|tb)\\b|\\s*(?:' + monthsRe + ')\\b)?', 'gi'))];
     for (const mm of numMatches) {
-        if (mm[2]) continue; // suivi d'une unité de stockage -> volume de données
+        if (mm[2]) continue; // suivi d'une unité de stockage ou d'un mois -> pas un nb de victimes
         const n = parseNumber(mm[1]);
         if (n === null) continue;
-        if (n >= 1900 && n <= 2100 && numMatches.length === 1) continue; // année seule
+        if (n >= 1900 && n <= 2100) continue; // année (ex: 2026) -> jamais un nb de victimes
+        if (n < 100) continue; // trop petit pour être un nb de victimes en fallback (le direct match gère les unités)
         return Math.round(n * mult);
     }
 
     return null;
 }
 
+// Mois français à exclure (évite "27 décembre" pris pour un nombre de victimes)
+const MONTHS_RE = '(?:janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)';
+
 // Extrait le nombre de victimes d'un texte HTML/description : cherche d'abord
 // un motif "N victimes/personnes/...", sinon applique parseVictimCount sur le texte brut.
 function extractVictimCountFromText(text) {
     if (!text) return null;
     const clean = String(text).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
-    // Motif direct : "N victimes" / "N personnes" / "N comptes" etc.
-    const direct = clean.match(/(\d[\d\s .,]{1,})\s*(?:victimes?|personnes?|comptes?|utilisateurs?|enregistrements?|fiches?|lignes|membres|clients|agents|contacts|élèves|dossiers)/i);
+    // Motif direct : "N victimes" / "N personnes" / "N comptes" etc. (pas un mois après)
+    const directRe = new RegExp('(\\d[\\d\\s .,]{1,})\\s*(?:victimes?|personnes?|comptes?|utilisateurs?|enregistrements?|fiches?|lignes|membres|clients|agents|contacts|élèves|dossiers|assurés|patients|employés|salariés)(?!\\s*' + MONTHS_RE + ')', 'i');
+    const direct = clean.match(directRe);
     if (direct) {
         const n = parseNumber(direct[1]);
         if (n !== null && n > 0) return n;

@@ -42,7 +42,7 @@
     {
       "Name": "La Ville de Rochefort",
       "Title": "La Ville de Rochefort",
-      "Domain": "frenchbreaches.com",
+      "Domain": "ville-rochefort.fr",
       "BreachDate": "2026-12-31",
       "PwnCount": 0,
       "Description": "Rochefort : une fuite de données touche les usagers du stationnement payant La Ville de Rochefort, en Charente-Maritime, a annoncé le 30 décembre 2026 être concernée par une cyberattaque d'ampleur nationale visant les solutions de paiement des forfaits de post-stationnement (FPS)…",
@@ -71,16 +71,17 @@
       "content": "Rochefort : une fuite de données touche les usagers du stationnement payant La Ville de Rochefort, en Charente-Maritime, a annoncé le 30 décembre 2026 être concernée par une cyberattaque d'ampleur nationale visant les solutions de paiement des forfaits de post-stationnement (FPS)…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7",
       "oldindex": 1,
-      "title": "La Ville de Rochefort"
+      "title": "La Ville de Rochefort",
+      "path": "https://frenchbreaches.com/alertes/rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7"
     },
     {
       "Name": "Magic Pass",
       "Title": "Magic Pass",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 100,
       "Description": "Magic Pass victime d'une cyberattaque : les données des skieurs dans le viseur En pleines vacances de Noël, Magic Pass, l'abonnement donnant accès à plus de 100 stations de montagne en Suisse, en France et en Italie, a alerté ses clients après une intrusion informatique. Des info…",
       "DataClasses": [
         "Confirmed"
@@ -107,16 +108,17 @@
       "content": "Magic Pass victime d'une cyberattaque : les données des skieurs dans le viseur En pleines vacances de Noël, Magic Pass, l'abonnement donnant accès à plus de 100 stations de montagne en Suisse, en France et en Italie, a alerté ses clients après une intrusion informatique. Des info…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/magic-pass-cyberattaque-fuite-donnees-ski-mybd65jg31lxu0e6xbo",
       "oldindex": 2,
-      "title": "Magic Pass"
+      "title": "Magic Pass",
+      "path": "https://frenchbreaches.com/alertes/magic-pass-cyberattaque-fuite-donnees-ski-mybd65jg31lxu0e6xbo"
     },
     {
       "Name": "Régie Janin (via Neoteem)",
       "Title": "Régie Janin (via Neoteem)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 243,
       "Description": "Régie Janin : des données clients dérobées après le piratage de Neoteem La cyberattaque contre Neoteem continue de faire de nouvelles victimes dans le secteur immobilier français. À Lyon, la Régie Janin confirme le vol d'adresses e-mail de ses clients. Dans une notification adres…",
       "DataClasses": [
         "Confirmed"
@@ -143,14 +145,15 @@
       "content": "Régie Janin : des données clients dérobées après le piratage de Neoteem La cyberattaque contre Neoteem continue de faire de nouvelles victimes dans le secteur immobilier français. À Lyon, la Régie Janin confirme le vol d'adresses e-mail de ses clients. Dans une notification adres…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/regie-janin-cyberattaque-neoteem-fuite-donnees-mybfy2jjm2ygklf2sj",
       "oldindex": 3,
-      "title": "Régie Janin (via Neoteem)"
+      "title": "Régie Janin (via Neoteem)",
+      "path": "https://frenchbreaches.com/alertes/regie-janin-cyberattaque-neoteem-fuite-donnees-mybfy2jjm2ygklf2sj"
     },
     {
       "Name": "L’École nationale de l’aviation civile (ENAC)",
       "Title": "L’École nationale de l’aviation civile (ENAC)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "flatchr.io",
       "BreachDate": "2026-12-31",
       "PwnCount": 0,
       "Description": "Cyberattaque : l’ENAC alerte ses candidats après le piratage de son prestataire de recrutement L’École nationale de l’aviation civile (ENAC), établissement public français qui forme notamment les pilotes, ingénieurs aéronautiques et contrôleurs aériens, informe les personnes ayan…",
@@ -179,16 +182,17 @@
       "content": "Cyberattaque : l’ENAC alerte ses candidats après le piratage de son prestataire de recrutement L’École nationale de l’aviation civile (ENAC), établissement public français qui forme notamment les pilotes, ingénieurs aéronautiques et contrôleurs aériens, informe les personnes ayan…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2",
       "oldindex": 4,
-      "title": "L’École nationale de l’aviation civile (ENAC)"
+      "title": "L’École nationale de l’aviation civile (ENAC)",
+      "path": "https://frenchbreaches.com/alertes/enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2"
     },
     {
       "Name": "Galeries Lafayette",
       "Title": "Galeries Lafayette",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 5400000,
       "Description": "Les Galeries Lafayette alertent leurs clients : leurs achats et données personnelles concernés par un incident de sécurité Les Galeries Lafayette informent leurs clients d’un incident de sécurité survenu le 29 décembre 2026. Certaines données personnelles associées aux commandes…",
       "DataClasses": [
         "Confirmed"
@@ -215,16 +219,17 @@
       "content": "Les Galeries Lafayette alertent leurs clients : leurs achats et données personnelles concernés par un incident de sécurité Les Galeries Lafayette informent leurs clients d’un incident de sécurité survenu le 29 décembre 2026. Certaines données personnelles associées aux commandes…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
       "oldindex": 5,
-      "title": "Galeries Lafayette"
+      "title": "Galeries Lafayette",
+      "path": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd"
     },
     {
       "Name": "Ixina",
       "Title": "Ixina",
-      "Domain": "frenchbreaches.com",
+      "Domain": "ixina.fr",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Cyberattaque chez Ixina : les commandes et les paiements des clients potentiellement exposés L'enseigne de cuisines équipées Ixina France informe ses clients d'une cyberattaque ayant touché un serveur de son réseau. Des données personnelles, des montants de commandes et des infor…",
       "DataClasses": [
         "Confirmed"
@@ -251,16 +256,17 @@
       "content": "Cyberattaque chez Ixina : les commandes et les paiements des clients potentiellement exposés L'enseigne de cuisines équipées Ixina France informe ses clients d'une cyberattaque ayant touché un serveur de son réseau. Des données personnelles, des montants de commandes et des infor…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26",
       "oldindex": 6,
-      "title": "Ixina"
+      "title": "Ixina",
+      "path": "https://frenchbreaches.com/alertes/ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26"
     },
     {
       "Name": "France Titres (ANTS)",
       "Title": "France Titres (ANTS)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "bfmtv.com",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 18000,
       "Description": "Piratage de France Titres (ANTS) : 120 millions d'enregistrements revendiqués, des données de santé dans le viseur Quelques heures après la confirmation d'une intrusion informatique chez France Titres, un pirate revendique le vol de 120,4 millions de lignes de données issues du s…",
       "DataClasses": [
         "Credible",
@@ -290,16 +296,17 @@
       "content": "Piratage de France Titres (ANTS) : 120 millions d'enregistrements revendiqués, des données de santé dans le viseur Quelques heures après la confirmation d'une intrusion informatique chez France Titres, un pirate revendique le vol de 120,4 millions de lignes de données issues du s…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/france-titres-ants-piratage-permis-conduire-120-millions-mybjuaygp32c67he",
       "oldindex": 7,
-      "title": "France Titres (ANTS)"
+      "title": "France Titres (ANTS)",
+      "path": "https://frenchbreaches.com/alertes/france-titres-ants-piratage-permis-conduire-120-millions-mybjuaygp32c67he"
     },
     {
       "Name": "Jeunes sapeurs-pompiers de Suippes",
       "Title": "Jeunes sapeurs-pompiers de Suippes",
-      "Domain": "frenchbreaches.com",
+      "Domain": "jsp-suippes.fr",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 476,
       "Description": "Jeunes sapeurs-pompiers : une fuite de données revendiquée dans la Marne Une revendication publiée le 31 décembre 2026 vise le site des jeunes sapeurs-pompiers (JSP) de Suippes, dans la Marne. Son auteur affirme détenir une base de 476 enregistrements susceptibles de concerner de…",
       "DataClasses": [
         "Credible",
@@ -327,16 +334,17 @@
       "content": "Jeunes sapeurs-pompiers : une fuite de données revendiquée dans la Marne Une revendication publiée le 31 décembre 2026 vise le site des jeunes sapeurs-pompiers (JSP) de Suippes, dans la Marne. Son auteur affirme détenir une base de 476 enregistrements susceptibles de concerner de…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/jsp-suippes-piratage-revendication-donnees-mineurs-mybquqct9b3thn8cav",
       "oldindex": 8,
-      "title": "Jeunes sapeurs-pompiers de Suippes"
+      "title": "Jeunes sapeurs-pompiers de Suippes",
+      "path": "https://frenchbreaches.com/alertes/jsp-suippes-piratage-revendication-donnees-mineurs-mybquqct9b3thn8cav"
     },
     {
       "Name": "Fitness Park (via Resamania)",
       "Title": "Fitness Park (via Resamania)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "dpofitnesspark.zendesk.com",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 1200000,
       "Description": "Cyberattaque chez Resamania : Fitness Park alerte ses adhérents après un accès frauduleux à leurs données Fitness Park, l'une des principales chaînes françaises de salles de sport, informe des adhérents que leurs données personnelles ont été concernées par une intrusion chez son…",
       "DataClasses": [
         "Confirmed"
@@ -363,16 +371,17 @@
       "content": "Cyberattaque chez Resamania : Fitness Park alerte ses adhérents après un accès frauduleux à leurs données Fitness Park, l'une des principales chaînes françaises de salles de sport, informe des adhérents que leurs données personnelles ont été concernées par une intrusion chez son…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9",
       "oldindex": 9,
-      "title": "Fitness Park (via Resamania)"
+      "title": "Fitness Park (via Resamania)",
+      "path": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9"
     },
     {
       "Name": "Alptis Assurances",
       "Title": "Alptis Assurances",
-      "Domain": "frenchbreaches.com",
+      "Domain": "alptis.org",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 520000,
       "Description": "Cyberattaque chez Alptis : des informations sensibles sur les assurés et leurs ayants droit dérobées Numéros de Sécurité sociale, données de santé, décomptes de remboursement et coordonnées bancaires : le courtier en assurances Alptis informe ses partenaires d’une fuite de donnée…",
       "DataClasses": [
         "Confirmed",
@@ -401,16 +410,17 @@
       "content": "Cyberattaque chez Alptis : des informations sensibles sur les assurés et leurs ayants droit dérobées Numéros de Sécurité sociale, données de santé, décomptes de remboursement et coordonnées bancaires : le courtier en assurances Alptis informe ses partenaires d’une fuite de donnée…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l",
       "oldindex": 10,
-      "title": "Alptis Assurances"
+      "title": "Alptis Assurances",
+      "path": "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l"
     },
     {
       "Name": "Properstar",
       "Title": "Properstar",
-      "Domain": "frenchbreaches.com",
+      "Domain": "properstar.com",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 3500000,
       "Description": "Properstar piraté : deux intrusions et des données personnelles potentiellement compromises Le portail immobilier international Properstar a alerté ses utilisateurs le 30 décembre 2026 après la détection de deux accès non autorisés à ses systèmes informatiques. Coordonnées person…",
       "DataClasses": [
         "Confirmed"
@@ -437,16 +447,17 @@
       "content": "Properstar piraté : deux intrusions et des données personnelles potentiellement compromises Le portail immobilier international Properstar a alerté ses utilisateurs le 30 décembre 2026 après la détection de deux accès non autorisés à ses systèmes informatiques. Coordonnées person…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/properstar-cyberattaque-donnees-immobilieres-mybnewa9fpvv90jx",
       "oldindex": 11,
-      "title": "Properstar"
+      "title": "Properstar",
+      "path": "https://frenchbreaches.com/alertes/properstar-cyberattaque-donnees-immobilieres-mybnewa9fpvv90jx"
     },
     {
       "Name": "Argen-Co",
       "Title": "Argen-Co",
-      "Domain": "frenchbreaches.com",
+      "Domain": "cdn.argenco.be",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 33532833,
       "Description": "Belgique : des copies de cartes d'identité, des IBAN et même des actes de décès potentiellement accessibles chez Argen-Co Des documents contenant des informations personnelles et bancaires particulièrement sensibles étaient susceptibles d'être consultés et téléchargés en raison d…",
       "DataClasses": [
         "Confirmed",
@@ -474,16 +485,17 @@
       "content": "Belgique : des copies de cartes d'identité, des IBAN et même des actes de décès potentiellement accessibles chez Argen-Co Des documents contenant des informations personnelles et bancaires particulièrement sensibles étaient susceptibles d'être consultés et téléchargés en raison d…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/argen-co-des-cartes-d-identite-et-des-iban-exposes-en-ligne-myc5avzw1epp8dbt2o",
       "oldindex": 12,
-      "title": "Argen-Co"
+      "title": "Argen-Co",
+      "path": "https://frenchbreaches.com/alertes/argen-co-des-cartes-d-identite-et-des-iban-exposes-en-ligne-myc5avzw1epp8dbt2o"
     },
     {
       "Name": "Thrustmaster (Guillemot Corporation)",
       "Title": "Thrustmaster (Guillemot Corporation)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "thrustmaster.com",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 67462,
       "Description": "Des pirates réclament 2 millions de dollars à Thrustmaster et menacent de dévoiler les données de milliers de joueurs Connu de millions de passionnés de jeux vidéo pour ses volants de simulation automobile, ses manettes et ses joysticks, Thrustmaster fait l'objet d'une revendicat…",
       "DataClasses": [
         "Credible"
@@ -510,16 +522,17 @@
       "content": "Des pirates réclament 2 millions de dollars à Thrustmaster et menacent de dévoiler les données de milliers de joueurs Connu de millions de passionnés de jeux vidéo pour ses volants de simulation automobile, ses manettes et ses joysticks, Thrustmaster fait l'objet d'une revendicat…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a",
       "oldindex": 13,
-      "title": "Thrustmaster (Guillemot Corporation)"
+      "title": "Thrustmaster (Guillemot Corporation)",
+      "path": "https://frenchbreaches.com/alertes/thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a"
     },
     {
       "Name": "Ville de Bourges",
       "Title": "Ville de Bourges",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-31",
-      "PwnCount": 0,
+      "PwnCount": 81000000,
       "Description": "Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez La ville de Bourges, dans le Cher, serait à son tour victime d'une cyberattaque ce jeudi 31 décembre 2026. L'auteur présumé des récents piratages visant plusieurs institutions françaises s'en prend désormais…",
       "DataClasses": [
         "Credible"
@@ -546,16 +559,17 @@
       "content": "Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez La ville de Bourges, dans le Cher, serait à son tour victime d'une cyberattaque ce jeudi 31 décembre 2026. L'auteur présumé des récents piratages visant plusieurs institutions françaises s'en prend désormais…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch",
       "oldindex": 14,
-      "title": "Ville de Bourges"
+      "title": "Ville de Bourges",
+      "path": "https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch"
     },
     {
       "Name": "Fédération française de pétanque et de jeu provençal (FFPJP)",
       "Title": "Fédération française de pétanque et de jeu provençal (FFPJP)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "compet.ffpjp.org",
       "BreachDate": "2026-12-30",
-      "PwnCount": 0,
+      "PwnCount": 300000,
       "Description": "Cyberattaque contre la Fédération française de pétanque : les pirates ciblent les licenciés La Fédération française de pétanque et de jeu provençal (FFPJP) confirme avoir été victime d'une cyberattaque visant son application de gestion des licences. Des données personnelles de li…",
       "DataClasses": [
         "Confirmed"
@@ -582,16 +596,17 @@
       "content": "Cyberattaque contre la Fédération française de pétanque : les pirates ciblent les licenciés La Fédération française de pétanque et de jeu provençal (FFPJP) confirme avoir été victime d'une cyberattaque visant son application de gestion des licences. Des données personnelles de li…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h",
       "oldindex": 15,
-      "title": "Fédération française de pétanque et de jeu provençal (FFPJP)"
+      "title": "Fédération française de pétanque et de jeu provençal (FFPJP)",
+      "path": "https://frenchbreaches.com/alertes/federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h"
     },
     {
       "Name": "Sanofi",
       "Title": "Sanofi",
-      "Domain": "frenchbreaches.com",
+      "Domain": "sanofi.com",
       "BreachDate": "2026-12-30",
-      "PwnCount": 0,
+      "PwnCount": 440000,
       "Description": "Sanofi : des pirates menacent de divulguer des données du géant pharmaceutique français Le géant pharmaceutique français Sanofi est à son tour dans le viseur des cybercriminels. Le groupe de cyberextorsion RedJohn affirme avoir mis la main sur près de 440 000 enregistrements et c…",
       "DataClasses": [
         "Credible"
@@ -618,16 +633,17 @@
       "content": "Sanofi : des pirates menacent de divulguer des données du géant pharmaceutique français Le géant pharmaceutique français Sanofi est à son tour dans le viseur des cybercriminels. Le groupe de cyberextorsion RedJohn affirme avoir mis la main sur près de 440 000 enregistrements et c…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp",
       "oldindex": 16,
-      "title": "Sanofi"
+      "title": "Sanofi",
+      "path": "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp"
     },
     {
       "Name": "Neoness",
       "Title": "Neoness",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-30",
-      "PwnCount": 0,
+      "PwnCount": 100000,
       "Description": "Cyberattaque chez Neoness : les adhérents des salles de sport alertés Neoness, la chaîne française de salles de sport qui revendique plus de 100 000 adhérents, confirme avoir été victime d'une cyberattaque ayant affecté sa base de données clients. Des coordonnées bancaires, des n…",
       "DataClasses": [
         "Confirmed"
@@ -654,16 +670,17 @@
       "content": "Cyberattaque chez Neoness : les adhérents des salles de sport alertés Neoness, la chaîne française de salles de sport qui revendique plus de 100 000 adhérents, confirme avoir été victime d'une cyberattaque ayant affecté sa base de données clients. Des coordonnées bancaires, des n…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp",
       "oldindex": 17,
-      "title": "Neoness"
+      "title": "Neoness",
+      "path": "https://frenchbreaches.com/alertes/neoness-cyberattaque-fuite-donnees-bancaires-my9zz3rfl5vxw3gqytp"
     },
     {
       "Name": "Keepcool",
       "Title": "Keepcool",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-30",
-      "PwnCount": 0,
+      "PwnCount": 400000,
       "Description": "Cyberattaque chez Keepcool : les clients des salles de sport alertés Numéros de pièces d'identité, IBAN, mandats de prélèvement et informations d'abonnement : Keepcool, l'une des principales chaînes françaises de salles de sport, confirme avoir été victime d'une cyberattaque ayan…",
       "DataClasses": [
         "Confirmed",
@@ -691,14 +708,15 @@
       "content": "Cyberattaque chez Keepcool : les clients des salles de sport alertés Numéros de pièces d'identité, IBAN, mandats de prélèvement et informations d'abonnement : Keepcool, l'une des principales chaînes françaises de salles de sport, confirme avoir été victime d'une cyberattaque ayan…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv",
       "oldindex": 18,
-      "title": "Keepcool"
+      "title": "Keepcool",
+      "path": "https://frenchbreaches.com/alertes/keepcool-cyberattaque-fuite-donnees-bancaires-adherents-my9zgfz87saim9y4xuv"
     },
     {
       "Name": "Gouvernement de la Nouvelle-Calédonie",
       "Title": "Gouvernement de la Nouvelle-Calédonie",
-      "Domain": "frenchbreaches.com",
+      "Domain": "connect.gouv.nc",
       "BreachDate": "2026-12-30",
       "PwnCount": 0,
       "Description": "Le gouvernement de la Nouvelle-Calédonie confirme avoir été victime d'une cyberattaque ayant compromis des données personnelles. Des informations d'identité et des fichiers liés à la santé figurent parmi les éléments consultés par l'attaquant. Les habitants sont invités à modifie…",
@@ -729,16 +747,17 @@
       "content": "Le gouvernement de la Nouvelle-Calédonie confirme avoir été victime d'une cyberattaque ayant compromis des données personnelles. Des informations d'identité et des fichiers liés à la santé figurent parmi les éléments consultés par l'attaquant. Les habitants sont invités à modifie…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/nouvelle-caledonie-gouvernement-cyberattaque-donnees-sante-my9z0fe5h1kzmglko7w",
       "oldindex": 19,
-      "title": "Gouvernement de la Nouvelle-Calédonie"
+      "title": "Gouvernement de la Nouvelle-Calédonie",
+      "path": "https://frenchbreaches.com/alertes/nouvelle-caledonie-gouvernement-cyberattaque-donnees-sante-my9z0fe5h1kzmglko7w"
     },
     {
       "Name": "Assemblée Nationale",
       "Title": "Assemblée Nationale",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-30",
-      "PwnCount": 0,
+      "PwnCount": 58594,
       "Description": "Assemblée nationale : 35 millions d’enregistrements et des données personnelles d’élus revendiqués après le piratage INTERVIEW EXCLUSIVE FRENCHBREACHES — Motivations, failles de sécurité et menaces contre d'autres institutions françaises : le pirate présumé du cadastre et de l’As…",
       "DataClasses": [
         "Credible"
@@ -765,14 +784,15 @@
       "content": "Assemblée nationale : 35 millions d’enregistrements et des données personnelles d’élus revendiqués après le piratage INTERVIEW EXCLUSIVE FRENCHBREACHES — Motivations, failles de sécurité et menaces contre d'autres institutions françaises : le pirate présumé du cadastre et de l’As…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/assemblee-nationale-piratage-vol-donnees-deputes-my9wy9uzrhk7h72v",
       "oldindex": 20,
-      "title": "Assemblée Nationale"
+      "title": "Assemblée Nationale",
+      "path": "https://frenchbreaches.com/alertes/assemblee-nationale-piratage-vol-donnees-deputes-my9wy9uzrhk7h72v"
     },
     {
       "Name": "iAdvize",
       "Title": "iAdvize",
-      "Domain": "frenchbreaches.com",
+      "Domain": "iadvize.com",
       "BreachDate": "2026-12-30",
       "PwnCount": 0,
       "Description": "Cyberattaque chez iAdvize : le spécialiste français du chat en ligne victime d'un piratage, toutes ses entreprises clientes concernées Même les comptes supprimés figurent parmi les données dérobées. iAdvize, une entreprise française spécialisée dans les services de discussion en…",
@@ -801,14 +821,15 @@
       "content": "Cyberattaque chez iAdvize : le spécialiste français du chat en ligne victime d'un piratage, toutes ses entreprises clientes concernées Même les comptes supprimés figurent parmi les données dérobées. iAdvize, une entreprise française spécialisée dans les services de discussion en…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo",
       "oldindex": 21,
-      "title": "iAdvize"
+      "title": "iAdvize",
+      "path": "https://frenchbreaches.com/alertes/iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo"
     },
     {
       "Name": "Ekobutiks",
       "Title": "Ekobutiks",
-      "Domain": "frenchbreaches.com",
+      "Domain": "ekobutiks.com",
       "BreachDate": "2026-12-30",
       "PwnCount": 0,
       "Description": "Le site français de jouets écologiques Ekobutiks alerte ses clients après une fuite de données Nouvelle fuite de données dans le commerce en ligne français. Ekobutiks, une boutique spécialisée dans les jouets écologiques pour bébés et jeunes enfants, informe ses clients qu'un acc…",
@@ -837,10 +858,10 @@
       "content": "Le site français de jouets écologiques Ekobutiks alerte ses clients après une fuite de données Nouvelle fuite de données dans le commerce en ligne français. Ekobutiks, une boutique spécialisée dans les jouets écologiques pour bébés et jeunes enfants, informe ses clients qu'un acc…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/ekobutiks.png",
+      "lien": "https://frenchbreaches.com/alertes/ekobutiks-cyberattaque-piratage-fuite-donnees-clients-myaj0rwp8ovubh2797l",
       "oldindex": 22,
       "title": "Ekobutiks",
-      "path": "https://bonjourlafuite.eu.org/img/ekobutiks.png",
+      "path": "https://frenchbreaches.com/alertes/ekobutiks-cyberattaque-piratage-fuite-donnees-clients-myaj0rwp8ovubh2797l",
       "mergedFrom": [
         "inconnu"
       ]
@@ -850,7 +871,7 @@
       "Title": "Interflora",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-30",
-      "PwnCount": 0,
+      "PwnCount": 2681995,
       "Description": "Un pirate affirme détenir des données relatives à plus de 2,6 millions de commandes Interflora Le géant de la livraison de fleurs Interflora est de nouveau dans le viseur de cybercriminels. Ce mercredi 30 décembre 2026, une revendication ciblant le site français de l’enseigne fai…",
       "DataClasses": [
         "Credible",
@@ -878,14 +899,15 @@
       "content": "Un pirate affirme détenir des données relatives à plus de 2,6 millions de commandes Interflora Le géant de la livraison de fleurs Interflora est de nouveau dans le viseur de cybercriminels. Ce mercredi 30 décembre 2026, une revendication ciblant le site français de l’enseigne fai…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/interflora-piratage-revendication-fuite-donnees-commandes-clients-myadekwrg0yuf36sxme",
       "oldindex": 23,
-      "title": "Interflora"
+      "title": "Interflora",
+      "path": "https://frenchbreaches.com/alertes/interflora-piratage-revendication-fuite-donnees-commandes-clients-myadekwrg0yuf36sxme"
     },
     {
       "Name": "Pixmania",
       "Title": "Pixmania",
-      "Domain": "frenchbreaches.com",
+      "Domain": "pixmania.com",
       "BreachDate": "2026-12-30",
       "PwnCount": 0,
       "Description": "Piratage de Pixmania : le spécialiste du high-tech alerte ses clients sur une possible fuite de données Pixmania, plateforme française de vente en ligne spécialisée dans les produits high-tech neufs et reconditionnés, a été victime d'une cyberattaque visant ses systèmes informati…",
@@ -914,9 +936,10 @@
       "content": "Piratage de Pixmania : le spécialiste du high-tech alerte ses clients sur une possible fuite de données Pixmania, plateforme française de vente en ligne spécialisée dans les produits high-tech neufs et reconditionnés, a été victime d'une cyberattaque visant ses systèmes informati…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/pixmania-cyberattaque-fuite-donnees-clients-mya9q3p8q8egywbtgt",
       "oldindex": 24,
-      "title": "Pixmania"
+      "title": "Pixmania",
+      "path": "https://frenchbreaches.com/alertes/pixmania-cyberattaque-fuite-donnees-clients-mya9q3p8q8egywbtgt"
     },
     {
       "Name": "B2C Immobilier",
@@ -950,10 +973,10 @@
       "content": "Piratage informatique : B2C Immobilier alerte ses clients après une compromission de données Une nouvelle agence immobilière française informe ses clients d'un incident de cybersécurité survenu chez son éditeur de logiciels. B2C Immobilier, agence indépendante spécialisée dans la…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/b2c-immobilier.png",
+      "lien": "https://frenchbreaches.com/alertes/b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo",
       "oldindex": 25,
       "title": "B2C Immobilier",
-      "path": "https://bonjourlafuite.eu.org/img/b2c-immobilier.png",
+      "path": "https://frenchbreaches.com/alertes/b2c-immobilier-grenoble-cyberattaque-donnees-clients-mya9f5qjr03oj93trqo",
       "mergedFrom": [
         "inconnu"
       ]
@@ -961,7 +984,7 @@
     {
       "Name": "BRAS Immobilier",
       "Title": "BRAS Immobilier",
-      "Domain": "frenchbreaches.com",
+      "Domain": "bras-immobilier.fr",
       "BreachDate": "2026-12-30",
       "PwnCount": 0,
       "Description": "Piratage chez un prestataire immobilier : BRAS alerte ses clients sur un vol de données Les clients de BRAS Immobilier sont invités à redoubler de vigilance. Le groupe immobilier nantais confirme qu'un incident de cybersécurité chez son éditeur de logiciel de gestion a entraîné l…",
@@ -990,10 +1013,10 @@
       "content": "Piratage chez un prestataire immobilier : BRAS alerte ses clients sur un vol de données Les clients de BRAS Immobilier sont invités à redoubler de vigilance. Le groupe immobilier nantais confirme qu'un incident de cybersécurité chez son éditeur de logiciel de gestion a entraîné l…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/bras-immobilier.png",
+      "lien": "https://frenchbreaches.com/alertes/bras-immobilier-cyberattaque-fuite-donnees-clients-mya9b8zh6g7i837eljh",
       "oldindex": 26,
       "title": "BRAS Immobilier",
-      "path": "https://bonjourlafuite.eu.org/img/bras-immobilier.png",
+      "path": "https://frenchbreaches.com/alertes/bras-immobilier-cyberattaque-fuite-donnees-clients-mya9b8zh6g7i837eljh",
       "mergedFrom": [
         "inconnu"
       ]
@@ -1001,9 +1024,9 @@
     {
       "Name": "Bert Enchères",
       "Title": "Bert Enchères",
-      "Domain": "frenchbreaches.com",
+      "Domain": "bertencheres-live.com",
       "BreachDate": "2026-12-30",
-      "PwnCount": 0,
+      "PwnCount": 450000,
       "Description": "Cyberattaque chez Bert Enchères : les pirates dérobent les données des utilisateurs et usurpent Amazon La plateforme française de ventes aux enchères Bert Enchères confirme avoir subi une cyberattaque le 26 décembre 2026. Les pirates ont copié la base de comptes utilisateurs et p…",
       "DataClasses": [
         "Confirmed"
@@ -1030,16 +1053,17 @@
       "content": "Cyberattaque chez Bert Enchères : les pirates dérobent les données des utilisateurs et usurpent Amazon La plateforme française de ventes aux enchères Bert Enchères confirme avoir subi une cyberattaque le 26 décembre 2026. Les pirates ont copié la base de comptes utilisateurs et p…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/bert-encheres-piratage-vol-donnees-faux-mails-amazon-mya5sbvdb4wmpjddc0i",
       "oldindex": 27,
-      "title": "Bert Enchères"
+      "title": "Bert Enchères",
+      "path": "https://frenchbreaches.com/alertes/bert-encheres-piratage-vol-donnees-faux-mails-amazon-mya5sbvdb4wmpjddc0i"
     },
     {
       "Name": "Ville de Paris (Decider Paris)",
       "Title": "Ville de Paris (Decider Paris)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-30",
-      "PwnCount": 0,
+      "PwnCount": 6432,
       "Description": "La plateforme citoyenne Décider pour Paris visée par une revendication de vol de données La Ville de Paris se retrouve dans le viseur d’une nouvelle revendication de piratage. Ce mercredi 30 décembre 2026, un individu affirme détenir des informations liées à 6 432 personnes prove…",
       "DataClasses": [
         "Credible",
@@ -1103,16 +1127,17 @@
       "content": "Incident de sécurité chez iPaidThat : la Caisse d’Épargne alerte ses clients professionnels La Caisse d’Épargne informe ses clients professionnels d’un incident de sécurité survenu le 25 décembre 2026 chez iPaidThat, son prestataire de facturation électronique. Des coordonnées ba…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m",
       "oldindex": 29,
-      "title": "Caisse d'Épargne (via iPaidThat)"
+      "title": "Caisse d'Épargne (via iPaidThat)",
+      "path": "https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m"
     },
     {
       "Name": "Onefield",
       "Title": "Onefield",
-      "Domain": "frenchbreaches.com",
+      "Domain": "mcapital.fr",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 500,
       "Description": "Cyberattaque revendiquée contre Onefield : des documents confidentiels mentionnant Free, Enedis et Proxiserve dévoilés, des données de particuliers exposées Un accord de confidentialité avec Free, des documents financiers mentionnant plusieurs directions régionales d'Enedis, un o…",
       "DataClasses": [
         "Credible"
@@ -1141,9 +1166,10 @@
       "content": "Cyberattaque revendiquée contre Onefield : des documents confidentiels mentionnant Free, Enedis et Proxiserve dévoilés, des données de particuliers exposées Un accord de confidentialité avec Free, des documents financiers mentionnant plusieurs directions régionales d'Enedis, un o…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/onefield-piratage-free-enedis-proxiserve-fuite-donnees-particuliers-my8irgfg8v4rq1d1b3r",
       "oldindex": 30,
-      "title": "Onefield"
+      "title": "Onefield",
+      "path": "https://frenchbreaches.com/alertes/onefield-piratage-free-enedis-proxiserve-fuite-donnees-particuliers-my8irgfg8v4rq1d1b3r"
     },
     {
       "Name": "Hôtel Les Charmettes (via Experience CRM)",
@@ -1177,16 +1203,17 @@
       "content": "Les Charmettes alerte ses clients après une fuite de données, attention aux fausses confirmations de réservation sur WhatsApp Vous avez réservé un séjour aux Charmettes ? Méfiez-vous des prochains messages que vous pourriez recevoir. L'établissement confirme une fuite de données…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/les-charmettes-fuite-donnees-clients-experience-crm-reservations-my8h8h72iro1nwm77v9",
       "oldindex": 31,
-      "title": "Hôtel Les Charmettes (via Experience CRM)"
+      "title": "Hôtel Les Charmettes (via Experience CRM)",
+      "path": "https://frenchbreaches.com/alertes/les-charmettes-fuite-donnees-clients-experience-crm-reservations-my8h8h72iro1nwm77v9"
     },
     {
       "Name": "LANDI",
       "Title": "LANDI",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 270,
       "Description": "Cyberattaque chez LANDI : l'enseigne suisse de bricolage et de jardinage alerte ses clients Une nouvelle enseigne de grande distribution confrontée à une fuite de données. LANDI, qui compte environ 270 points de vente en Suisse, informe ses clients d'un piratage ayant compromis d…",
       "DataClasses": [
         "Confirmed"
@@ -1213,16 +1240,17 @@
       "content": "Cyberattaque chez LANDI : l'enseigne suisse de bricolage et de jardinage alerte ses clients Une nouvelle enseigne de grande distribution confrontée à une fuite de données. LANDI, qui compte environ 270 points de vente en Suisse, informe ses clients d'un piratage ayant compromis d…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/landi-suisse-cyberattaque-piratage-fuite-donnees-clients-my8gytm37q4acibb9oh",
       "oldindex": 32,
-      "title": "LANDI"
+      "title": "LANDI",
+      "path": "https://frenchbreaches.com/alertes/landi-suisse-cyberattaque-piratage-fuite-donnees-clients-my8gytm37q4acibb9oh"
     },
     {
       "Name": "Datasport",
       "Title": "Datasport",
-      "Domain": "frenchbreaches.com",
+      "Domain": "datasport.com",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 100000000000,
       "Description": "Cyberattaque dans le sport : les données de plus d'un million de sportifs dérobées, des IBAN concernés Vous avez déjà participé à une course à pied, un marathon ou une compétition sportive ? Vos données personnelles pourraient être entre les mains de pirates informatiques. Datasp…",
       "DataClasses": [
         "Confirmed",
@@ -1250,16 +1278,17 @@
       "content": "Cyberattaque dans le sport : les données de plus d'un million de sportifs dérobées, des IBAN concernés Vous avez déjà participé à une course à pied, un marathon ou une compétition sportive ? Vos données personnelles pourraient être entre les mains de pirates informatiques. Datasp…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/datasport-piratage-million-sportifs-fuite-donnees-iban-my8guryh4xpbubfuwht",
       "oldindex": 33,
-      "title": "Datasport"
+      "title": "Datasport",
+      "path": "https://frenchbreaches.com/alertes/datasport-piratage-million-sportifs-fuite-donnees-iban-my8guryh4xpbubfuwht"
     },
     {
       "Name": "Grande Loge De France (GLDF)",
       "Title": "Grande Loge De France (GLDF)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "gldf.org",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 5000,
       "Description": "Franc-maçonnerie : la Grande Loge de France confirme son piratage, des milliers de documents internes mis en vente pour 450 dollars La Grande Loge de France, qui rassemble 31 000 francs-maçons dans 950 loges, confirme avoir été victime d'un piratage de données et annonce avoir dé…",
       "DataClasses": [
         "Confirmed"
@@ -1286,16 +1315,17 @@
       "content": "Franc-maçonnerie : la Grande Loge de France confirme son piratage, des milliers de documents internes mis en vente pour 450 dollars La Grande Loge de France, qui rassemble 31 000 francs-maçons dans 950 loges, confirme avoir été victime d'un piratage de données et annonce avoir dé…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/grande-loge-france-piratage-37905-documents-vente-franc-maconnerie-my8fnyw955blanvthcc",
       "oldindex": 34,
-      "title": "Grande Loge De France (GLDF)"
+      "title": "Grande Loge De France (GLDF)",
+      "path": "https://frenchbreaches.com/alertes/grande-loge-france-piratage-37905-documents-vente-franc-maconnerie-my8fnyw955blanvthcc"
     },
     {
       "Name": "Plombier.in",
       "Title": "Plombier.in",
-      "Domain": "frenchbreaches.com",
+      "Domain": "bordeaux-plombier.com",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 719,
       "Description": "Des sites de plomberie français potentiellement piratés : les demandes de devis de particuliers auraient été dérobées Même les demandes de dépannage à domicile pourraient désormais se retrouver entre les mains de cybercriminels. Une plateforme utilisée par des artisans français f…",
       "DataClasses": [
         "Credible"
@@ -1322,16 +1352,17 @@
       "content": "Des sites de plomberie français potentiellement piratés : les demandes de devis de particuliers auraient été dérobées Même les demandes de dépannage à domicile pourraient désormais se retrouver entre les mains de cybercriminels. Une plateforme utilisée par des artisans français f…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/plombier-in-piratage-fuite-donnees-devis-artisans-my8xszmk0eeclwag2txj",
       "oldindex": 35,
-      "title": "Plombier.in"
+      "title": "Plombier.in",
+      "path": "https://frenchbreaches.com/alertes/plombier-in-piratage-fuite-donnees-devis-artisans-my8xszmk0eeclwag2txj"
     },
     {
       "Name": "Virtual Regatta",
       "Title": "Virtual Regatta",
-      "Domain": "frenchbreaches.com",
+      "Domain": "virtualregatta.com",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 820000,
       "Description": "Virtual Regatta piraté : les données personnelles et les messages privés de joueurs du célèbre jeu de voile dérobés Adresses électroniques, mots de passe, dates de naissance, historiques d'achats et même messages privés… Virtual Regatta, le célèbre jeu de simulation de courses à…",
       "DataClasses": [
         "Confirmed",
@@ -1359,10 +1390,10 @@
       "content": "Virtual Regatta piraté : les données personnelles et les messages privés de joueurs du célèbre jeu de voile dérobés Adresses électroniques, mots de passe, dates de naissance, historiques d'achats et même messages privés… Virtual Regatta, le célèbre jeu de simulation de courses à…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/virtual-regatta.png",
+      "lien": "https://frenchbreaches.com/alertes/virtual-regatta-piratage-vendee-globe-fuite-donnees-joueurs-my8x11uz4gstyxhc3ct",
       "oldindex": 36,
       "title": "Virtual Regatta",
-      "path": "https://bonjourlafuite.eu.org/img/virtual-regatta.png",
+      "path": "https://frenchbreaches.com/alertes/virtual-regatta-piratage-vendee-globe-fuite-donnees-joueurs-my8x11uz4gstyxhc3ct",
       "mergedFrom": [
         "inconnu"
       ]
@@ -1370,7 +1401,7 @@
     {
       "Name": "Canal + (via Isoskèle)",
       "Title": "Canal + (via Isoskèle)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "isoskele.fr",
       "BreachDate": "2026-12-29",
       "PwnCount": 0,
       "Description": "Piratage d’Isoskèle : les données personnelles des abonnés de CANAL+ potentiellement compromises Nouvelle conséquence de la cyberattaque visant Isoskèle, une filiale du groupe La Poste. CANAL+ informe ses abonnés d’un possible accès non autorisé à leurs données personnelles déten…",
@@ -1399,10 +1430,10 @@
       "content": "Piratage d’Isoskèle : les données personnelles des abonnés de CANAL+ potentiellement compromises Nouvelle conséquence de la cyberattaque visant Isoskèle, une filiale du groupe La Poste. CANAL+ informe ses abonnés d’un possible accès non autorisé à leurs données personnelles déten…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/canal+.png",
+      "lien": "https://frenchbreaches.com/alertes/canal-plus-fuite-donnees-abonnes-isoskele-la-poste-my8v7xtqu06oalks",
       "oldindex": 37,
       "title": "Canal + (via Isoskèle)",
-      "path": "https://bonjourlafuite.eu.org/img/canal+.png",
+      "path": "https://frenchbreaches.com/alertes/canal-plus-fuite-donnees-abonnes-isoskele-la-poste-my8v7xtqu06oalks",
       "mergedFrom": [
         "inconnu"
       ]
@@ -1410,9 +1441,9 @@
     {
       "Name": "FIP Syndic",
       "Title": "FIP Syndic",
-      "Domain": "frenchbreaches.com",
+      "Domain": "fip.immo",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 420,
       "Description": "Fuite de données dans l’immobilier : FIP Syndic alerte ses copropriétaires La Foncière et Immobilière de Paris (FIP), un acteur indépendant de la gestion immobilière en Île-de-France, informe ses clients d’un incident de cybersécurité chez l’éditeur de logiciels de son extranet.…",
       "DataClasses": [
         "Confirmed"
@@ -1439,14 +1470,15 @@
       "content": "Fuite de données dans l’immobilier : FIP Syndic alerte ses copropriétaires La Foncière et Immobilière de Paris (FIP), un acteur indépendant de la gestion immobilière en Île-de-France, informe ses clients d’un incident de cybersécurité chez l’éditeur de logiciels de son extranet.…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz",
       "oldindex": 38,
-      "title": "FIP Syndic"
+      "title": "FIP Syndic",
+      "path": "https://frenchbreaches.com/alertes/fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz"
     },
     {
       "Name": "Contrôle technique CT34 (Autoplanning)",
       "Title": "Contrôle technique CT34 (Autoplanning)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "auto-planning.fr",
       "BreachDate": "2026-12-29",
       "PwnCount": 0,
       "Description": "Contrôle technique : les plaques d'immatriculation et les coordonnées d'automobilistes exposées après un piratage Les cybercriminels pourraient connaître votre numéro de téléphone, votre plaque d'immatriculation et jusqu'à l'heure exacte de votre rendez-vous de contrôle technique…",
@@ -1475,16 +1507,17 @@
       "content": "Contrôle technique : les plaques d'immatriculation et les coordonnées d'automobilistes exposées après un piratage Les cybercriminels pourraient connaître votre numéro de téléphone, votre plaque d'immatriculation et jusqu'à l'heure exacte de votre rendez-vous de contrôle technique…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/autoplanning-piratage-controle-technique-plaques-immatriculation-my8ra688ltkzb1of4pp",
       "oldindex": 39,
-      "title": "Contrôle technique CT34 (Autoplanning)"
+      "title": "Contrôle technique CT34 (Autoplanning)",
+      "path": "https://frenchbreaches.com/alertes/autoplanning-piratage-controle-technique-plaques-immatriculation-my8ra688ltkzb1of4pp"
     },
     {
       "Name": "KDDI France",
       "Title": "KDDI France",
-      "Domain": "frenchbreaches.com",
+      "Domain": "fr.kddi.com",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Cyberattaque chez KDDI France : les données de connexion de tous les comptes du domaine principal copiées Des droits d'administrateur obtenus par un intrus, des données d'authentification copiées et une base contenant les échanges avec les entreprises clientes compromise. KDDI Fr…",
       "DataClasses": [
         "Confirmed"
@@ -1511,10 +1544,10 @@
       "content": "Cyberattaque chez KDDI France : les données de connexion de tous les comptes du domaine principal copiées Des droits d'administrateur obtenus par un intrus, des données d'authentification copiées et une base contenant les échanges avec les entreprises clientes compromise. KDDI Fr…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/kddi-france.png",
+      "lien": "https://frenchbreaches.com/alertes/kddi-france-cyberattaque-piratage-donnees-connexion-clients-my8r7l4t7inw1zr44rn",
       "oldindex": 40,
       "title": "KDDI France",
-      "path": "https://bonjourlafuite.eu.org/img/kddi-france.png",
+      "path": "https://frenchbreaches.com/alertes/kddi-france-cyberattaque-piratage-donnees-connexion-clients-my8r7l4t7inw1zr44rn",
       "mergedFrom": [
         "inconnu"
       ]
@@ -1524,7 +1557,7 @@
       "Title": "Hôtel LodgeIn (via Experience CRM)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 143,
       "Description": "Paris : l’Hôtel Lodge In alerte ses clients après une fuite de données personnelles Un nouvel établissement hôtelier parisien confirme une fuite de données personnelles chez un prestataire informatique. L'Hôtel Lodge In Paris 13 appelle ses clients à la vigilance face aux tentati…",
       "DataClasses": [
         "Confirmed"
@@ -1551,16 +1584,17 @@
       "content": "Paris : l’Hôtel Lodge In alerte ses clients après une fuite de données personnelles Un nouvel établissement hôtelier parisien confirme une fuite de données personnelles chez un prestataire informatique. L'Hôtel Lodge In Paris 13 appelle ses clients à la vigilance face aux tentati…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil",
       "oldindex": 41,
-      "title": "Hôtel LodgeIn (via Experience CRM)"
+      "title": "Hôtel LodgeIn (via Experience CRM)",
+      "path": "https://frenchbreaches.com/alertes/hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil"
     },
     {
       "Name": "Oney Trust",
       "Title": "Oney Trust",
-      "Domain": "frenchbreaches.com",
+      "Domain": "mailchi.mp",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 5000,
       "Description": "Cyberattaque : un spécialiste français de la lutte contre la fraude confirme le vol de milliers de transactions Ironie de la situation : une entreprise spécialisée dans la protection des commerçants et des banques contre les fraudes en ligne a elle-même été victime d'un piratage.…",
       "DataClasses": [
         "Confirmed"
@@ -1589,9 +1623,10 @@
       "content": "Cyberattaque : un spécialiste français de la lutte contre la fraude confirme le vol de milliers de transactions Ironie de la situation : une entreprise spécialisée dans la protection des commerçants et des banques contre les fraudes en ligne a elle-même été victime d'un piratage.…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/oneytrust-piratage-fuite-donnees-transactions-clients-my8py9ethgxqtklwicr",
       "oldindex": 42,
-      "title": "Oney Trust"
+      "title": "Oney Trust",
+      "path": "https://frenchbreaches.com/alertes/oneytrust-piratage-fuite-donnees-transactions-clients-my8py9ethgxqtklwicr"
     },
     {
       "Name": "Hôtel Diva Opéra (via Experience CRM)",
@@ -1625,10 +1660,10 @@
       "content": "Paris : l’Hôtel Diva Opéra confirme une fuite de données et met en garde ses clients Vous avez réservé un séjour à l'Hôtel Diva Opéra à Paris ? Méfiez-vous des messages vous demandant de confirmer votre réservation ou d'effectuer un paiement. L'établissement informe ses clients d…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/hotel-diva-opera.png",
+      "lien": "https://frenchbreaches.com/alertes/hotel-diva-opera-paris-fuite-donnees-experience-crm-my8pwhagw4x4y3ayf1s",
       "oldindex": 43,
       "title": "Hôtel Diva Opéra (via Experience CRM)",
-      "path": "https://bonjourlafuite.eu.org/img/hotel-diva-opera.png",
+      "path": "https://frenchbreaches.com/alertes/hotel-diva-opera-paris-fuite-donnees-experience-crm-my8pwhagw4x4y3ayf1s",
       "mergedFrom": [
         "inconnu"
       ]
@@ -1636,7 +1671,7 @@
     {
       "Name": "Abo-Online",
       "Title": "Abo-Online",
-      "Domain": "frenchbreaches.com",
+      "Domain": "abo-online.fr",
       "BreachDate": "2026-12-29",
       "PwnCount": 0,
       "Description": "Cyberattaque chez Abo-Online : les clients de magazines jeunesse appelés à la vigilance Le site français de vente de magazines jeunesse et d'abonnements Abo-Online confirme avoir été victime d'une cyberattaque à la mi-octobre 2026. Identités, coordonnées, historiques de commandes…",
@@ -1665,10 +1700,10 @@
       "content": "Cyberattaque chez Abo-Online : les clients de magazines jeunesse appelés à la vigilance Le site français de vente de magazines jeunesse et d'abonnements Abo-Online confirme avoir été victime d'une cyberattaque à la mi-octobre 2026. Identités, coordonnées, historiques de commandes…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/abo-online.png",
+      "lien": "https://frenchbreaches.com/alertes/abo-online-cyberattaque-fuite-donnees-abonnements-magazines-my8pl8wb989w5qoetl",
       "oldindex": 44,
       "title": "Abo-Online",
-      "path": "https://bonjourlafuite.eu.org/img/abo-online.png",
+      "path": "https://frenchbreaches.com/alertes/abo-online-cyberattaque-fuite-donnees-abonnements-magazines-my8pl8wb989w5qoetl",
       "mergedFrom": [
         "inconnu"
       ]
@@ -1705,16 +1740,17 @@
       "content": "Fuite de données à La Réunion : le TAMA Hôtel informe ses clients Le TAMA Hôtel, un établissement trois étoiles situé à Saint-Gilles-les-Bains, sur l'île de La Réunion, informe ses clients d'une fuite de données personnelles à la suite d'un incident informatique chez l'un de ses…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/tama-hotel-reunion-fuite-donnees-clients-experience-crm-my8p2bjeef3r9slv2z8",
       "oldindex": 45,
-      "title": "TAMA Hôtel (via Experience CRM)"
+      "title": "TAMA Hôtel (via Experience CRM)",
+      "path": "https://frenchbreaches.com/alertes/tama-hotel-reunion-fuite-donnees-clients-experience-crm-my8p2bjeef3r9slv2z8"
     },
     {
       "Name": "Sodiparc (Citalis)",
       "Title": "Sodiparc (Citalis)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "imazpress.com",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 70,
       "Description": "Cyberattaque à La Réunion : le gestionnaire des bus Citalis et des parkings Citypark victime d'un rançongiciel La Sodiparc, société chargée notamment de l'exploitation du réseau de transports en commun Citalis et du stationnement payant à Saint-Denis de La Réunion, confirme avoir…",
       "DataClasses": [
         "Confirmed"
@@ -1741,9 +1777,10 @@
       "content": "Cyberattaque à La Réunion : le gestionnaire des bus Citalis et des parkings Citypark victime d'un rançongiciel La Sodiparc, société chargée notamment de l'exploitation du réseau de transports en commun Citalis et du stationnement payant à Saint-Denis de La Réunion, confirme avoir…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/sodiparc-citalis-cyberattaque-ransomware-reunion-my8jsapakvv0cqyfut",
       "oldindex": 46,
-      "title": "Sodiparc (Citalis)"
+      "title": "Sodiparc (Citalis)",
+      "path": "https://frenchbreaches.com/alertes/sodiparc-citalis-cyberattaque-ransomware-reunion-my8jsapakvv0cqyfut"
     },
     {
       "Name": "fundingbox",
@@ -1908,9 +1945,9 @@
     {
       "Name": "Polylang",
       "Title": "Polylang",
-      "Domain": "frenchbreaches.com",
+      "Domain": "polylang.pro",
       "BreachDate": "2026-12-29",
-      "PwnCount": 0,
+      "PwnCount": 900000,
       "Description": "WordPress : après le piratage de Polylang, les administrateurs de sites doivent remplacer leurs clés de licence Polylang, l'une des extensions les plus populaires de WordPress pour la création de sites multilingues, confirme avoir été victime d'une cyberattaque. Des données perso…",
       "DataClasses": [
         "Confirmed"
@@ -1937,9 +1974,10 @@
       "content": "WordPress : après le piratage de Polylang, les administrateurs de sites doivent remplacer leurs clés de licence Polylang, l'une des extensions les plus populaires de WordPress pour la création de sites multilingues, confirme avoir été victime d'une cyberattaque. Des données perso…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/piratage-polylang-wordpress-cles-licence-donnees-clients-my9awraosxmtfopr0ul",
       "oldindex": 51,
-      "title": "Polylang"
+      "title": "Polylang",
+      "path": "https://frenchbreaches.com/alertes/piratage-polylang-wordpress-cles-licence-donnees-clients-my9awraosxmtfopr0ul"
     },
     {
       "Name": "caisse d’épargne",
@@ -2026,7 +2064,7 @@
       "Title": "Les Orres (via e-Liberty)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 200,
       "Description": "Forfaits de ski : la station des Orres alerte ses clients après une cyberattaque Vous avez acheté un forfait de ski aux Orres ? Vos données personnelles pourraient être entre les mains de cybercriminels. La station des Hautes-Alpes informe ses clients d'un incident de sécurité su…",
       "DataClasses": [
         "Confirmed"
@@ -2053,16 +2091,17 @@
       "content": "Forfaits de ski : la station des Orres alerte ses clients après une cyberattaque Vous avez acheté un forfait de ski aux Orres ? Vos données personnelles pourraient être entre les mains de cybercriminels. La station des Hautes-Alpes informe ses clients d'un incident de sécurité su…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/les-orres-cyberattaque-fuite-donnees-forfaits-ski-e-liberty-my7l64p1hw7cxrfk7bd",
       "oldindex": 54,
-      "title": "Les Orres (via e-Liberty)"
+      "title": "Les Orres (via e-Liberty)",
+      "path": "https://frenchbreaches.com/alertes/les-orres-cyberattaque-fuite-donnees-forfaits-ski-e-liberty-my7l64p1hw7cxrfk7bd"
     },
     {
       "Name": "XEFI Grand Lyon",
       "Title": "XEFI Grand Lyon",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 100000,
       "Description": "Cyberattaque présumée chez XEFI : un géant français de l'informatique dans le viseur des pirates Spécialisé dans la cybersécurité, l'hébergement de données et la maintenance informatique des entreprises, le groupe français XEFI fait l'objet d'une revendication de piratage visant…",
       "DataClasses": [
         "Credible"
@@ -2089,16 +2128,17 @@
       "content": "Cyberattaque présumée chez XEFI : un géant français de l'informatique dans le viseur des pirates Spécialisé dans la cybersécurité, l'hébergement de données et la maintenance informatique des entreprises, le groupe français XEFI fait l'objet d'une revendication de piratage visant…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/xefi-cyberattaque-piratage-prestataire-informatique-my7il4anff37wcoas5",
       "oldindex": 55,
-      "title": "XEFI Grand Lyon"
+      "title": "XEFI Grand Lyon",
+      "path": "https://frenchbreaches.com/alertes/xefi-cyberattaque-piratage-prestataire-informatique-my7il4anff37wcoas5"
     },
     {
       "Name": "La ville de Lausanne",
       "Title": "La ville de Lausanne",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Suisse : la ville de Lausanne confirme son piratage après les menaces de cybercriminels La ville de Lausanne est victime d'une cyberattaque. Alors que des pirates menacent de publier des données attribuées à l'administration municipale, plusieurs services sont indisponibles et un…",
       "DataClasses": [
         "Confirmed"
@@ -2125,16 +2165,17 @@
       "content": "Suisse : la ville de Lausanne confirme son piratage après les menaces de cybercriminels La ville de Lausanne est victime d'une cyberattaque. Alors que des pirates menacent de publier des données attribuées à l'administration municipale, plusieurs services sont indisponibles et un…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/lausanne-cyberattaque-piratage-services-municipaux-my7iec0x2pi3bsknn7r",
       "oldindex": 56,
-      "title": "La ville de Lausanne"
+      "title": "La ville de Lausanne",
+      "path": "https://frenchbreaches.com/alertes/lausanne-cyberattaque-piratage-services-municipaux-my7iec0x2pi3bsknn7r"
     },
     {
       "Name": "Lojii (Neoteem)",
       "Title": "Lojii (Neoteem)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 500,
       "Description": "Cyberattaque dans l'immobilier : des adresses e-mail dérobées et de fausses demandes de paiement de loyers signalées Locataires, propriétaires et copropriétaires sont appelés à la vigilance. Neoteem, éditeur français du logiciel de gestion immobilière Lojii, a été victime d'une c…",
       "DataClasses": [
         "Confirmed"
@@ -2161,16 +2202,17 @@
       "content": "Cyberattaque dans l'immobilier : des adresses e-mail dérobées et de fausses demandes de paiement de loyers signalées Locataires, propriétaires et copropriétaires sont appelés à la vigilance. Neoteem, éditeur français du logiciel de gestion immobilière Lojii, a été victime d'une c…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq",
       "oldindex": 57,
-      "title": "Lojii (Neoteem)"
+      "title": "Lojii (Neoteem)",
+      "path": "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq"
     },
     {
       "Name": "Alstom (via Basware)",
       "Title": "Alstom (via Basware)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 2026000000000,
       "Description": "Facturation électronique : le géant ferroviaire Alstom alerte ses fournisseurs après une cyberattaque IBAN, coordonnées professionnelles, bons de commande, montants des factures et informations de paiement : le géant français du ferroviaire Alstom alerte ses fournisseurs après un…",
       "DataClasses": [
         "IBAN",
@@ -2198,16 +2240,17 @@
       "content": "Facturation électronique : le géant ferroviaire Alstom alerte ses fournisseurs après une cyberattaque IBAN, coordonnées professionnelles, bons de commande, montants des factures et informations de paiement : le géant français du ferroviaire Alstom alerte ses fournisseurs après un…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/alstom-cyberattaque-basware-fuite-donnees-bancaires-fournisseurs-my7gjlvnb4u54usb56",
       "oldindex": 58,
-      "title": "Alstom (via Basware)"
+      "title": "Alstom (via Basware)",
+      "path": "https://frenchbreaches.com/alertes/alstom-cyberattaque-basware-fuite-donnees-bancaires-fournisseurs-my7gjlvnb4u54usb56"
     },
     {
       "Name": "GEODIS",
       "Title": "GEODIS - Groupe SNCF (via Basware)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 100,
       "Description": "Cyberattaque : des données de GEODIS dérobées chez son prestataire Basware Le piratage du géant de la facturation électronique Basware continue de faire des victimes en France. GEODIS, filiale à 100 % du groupe SNCF et acteur majeur du transport et de la logistique, confirme à so…",
       "DataClasses": [
         "Confirmed_provider"
@@ -2234,16 +2277,17 @@
       "content": "Cyberattaque : des données de GEODIS dérobées chez son prestataire Basware Le piratage du géant de la facturation électronique Basware continue de faire des victimes en France. GEODIS, filiale à 100 % du groupe SNCF et acteur majeur du transport et de la logistique, confirme à so…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj",
       "oldindex": 59,
-      "title": "GEODIS - Groupe SNCF (via Basware)"
+      "title": "GEODIS - Groupe SNCF (via Basware)",
+      "path": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj"
     },
     {
       "Name": "Le Temps",
       "Title": "Le Temps",
-      "Domain": "frenchbreaches.com",
+      "Domain": "letemps.ch",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Le quotidien suisse Le Temps victime d'une cyberattaque : les données de ses lecteurs dérobées Le célèbre quotidien suisse Le Temps confirme avoir été victime d'une cyberattaque ayant entraîné le vol de données personnelles d'utilisateurs de ses services numériques. Les autorités…",
       "DataClasses": [
         "Confirmed"
@@ -2270,16 +2314,17 @@
       "content": "Le quotidien suisse Le Temps victime d'une cyberattaque : les données de ses lecteurs dérobées Le célèbre quotidien suisse Le Temps confirme avoir été victime d'une cyberattaque ayant entraîné le vol de données personnelles d'utilisateurs de ses services numériques. Les autorités…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/le-temps-cyberattaque-fuite-donnees-abonnes-my7baq9can7bhthwrf",
       "oldindex": 60,
-      "title": "Le Temps"
+      "title": "Le Temps",
+      "path": "https://frenchbreaches.com/alertes/le-temps-cyberattaque-fuite-donnees-abonnes-my7baq9can7bhthwrf"
     },
     {
       "Name": "Hôtel Pashmina",
       "Title": "Hôtel Pashmina – Le Refuge (via Experience CRM)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Val Thorens : les réservations des clients d'un hôtel cinq étoiles potentiellement compromises L'Hôtel Pashmina – Le Refuge, établissement cinq étoiles situé dans la station de ski de Val Thorens, informe ses clients d'une fuite de données personnelles après un incident informati…",
       "DataClasses": [
         "Confirmed"
@@ -2306,9 +2351,10 @@
       "content": "Val Thorens : les réservations des clients d'un hôtel cinq étoiles potentiellement compromises L'Hôtel Pashmina – Le Refuge, établissement cinq étoiles situé dans la station de ski de Val Thorens, informe ses clients d'une fuite de données personnelles après un incident informati…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/hotel-pashmina-val-thorens-cyberattaque-fuite-donnees-my79z5itsft7smuh4eo",
       "oldindex": 61,
-      "title": "Hôtel Pashmina – Le Refuge (via Experience CRM)"
+      "title": "Hôtel Pashmina – Le Refuge (via Experience CRM)",
+      "path": "https://frenchbreaches.com/alertes/hotel-pashmina-val-thorens-cyberattaque-fuite-donnees-my79z5itsft7smuh4eo"
     },
     {
       "Name": "Grand Hôtel Abbatiale Bénodet (via Experience CRM)",
@@ -2342,16 +2388,17 @@
       "content": "Bénodet : une fuite de données concerne les clients du Grand Hôtel Abbatiale Le Grand Hôtel Abbatiale, établissement historique situé sur le port de plaisance de Bénodet dans le Finistère, informe ses clients d'une fuite de données personnelles survenue chez un prestataire inform…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/grand-hotel-abbatiale-benodet-cyberattaque-fuite-donnees-my79y4coevs9se9hz1k",
       "oldindex": 62,
-      "title": "Grand Hôtel Abbatiale Bénodet (via Experience CRM)"
+      "title": "Grand Hôtel Abbatiale Bénodet (via Experience CRM)",
+      "path": "https://frenchbreaches.com/alertes/grand-hotel-abbatiale-benodet-cyberattaque-fuite-donnees-my79y4coevs9se9hz1k"
     },
     {
       "Name": "Hôtel Littéraire Gustave Flaubert (via Experience CRM)",
       "Title": "Hôtel Littéraire Gustave Flaubert (via Experience CRM)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Rouen : les données de réservation des clients de l'Hôtel Littéraire Gustave Flaubert compromises L'Hôtel Littéraire Gustave Flaubert, situé dans le centre historique de Rouen, alerte ses clients après une fuite de données personnelles survenue chez l'un de ses prestataires infor…",
       "DataClasses": [
         "Confirmed"
@@ -2378,10 +2425,10 @@
       "content": "Rouen : les données de réservation des clients de l'Hôtel Littéraire Gustave Flaubert compromises L'Hôtel Littéraire Gustave Flaubert, situé dans le centre historique de Rouen, alerte ses clients après une fuite de données personnelles survenue chez l'un de ses prestataires infor…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/hotel-litteraire-gustave-flaubert.png",
+      "lien": "https://frenchbreaches.com/alertes/hotel-litteraire-gustave-flaubert-rouen-fuite-donnees-my79wyqo7ih43yzkgyk",
       "oldindex": 63,
       "title": "Hôtel Littéraire Gustave Flaubert (via Experience CRM)",
-      "path": "https://bonjourlafuite.eu.org/img/hotel-litteraire-gustave-flaubert.png",
+      "path": "https://frenchbreaches.com/alertes/hotel-litteraire-gustave-flaubert-rouen-fuite-donnees-my79wyqo7ih43yzkgyk",
       "mergedFrom": [
         "inconnu"
       ]
@@ -2391,7 +2438,7 @@
       "Title": "L'Union Sportive de Sartrouville (via MonClub)",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Sartrouville : les données personnelles des adhérents d'un club de gymnastique dérobées Noms, prénoms, dates de naissance et coordonnées personnelles : l'Union Sportive de Sartrouville, dans les Yvelines, confirme une fuite de données concernant ses adhérents après le piratage de…",
       "DataClasses": [
         "Confirmed"
@@ -2418,9 +2465,10 @@
       "content": "Sartrouville : les données personnelles des adhérents d'un club de gymnastique dérobées Noms, prénoms, dates de naissance et coordonnées personnelles : l'Union Sportive de Sartrouville, dans les Yvelines, confirme une fuite de données concernant ses adhérents après le piratage de…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6",
       "oldindex": 64,
-      "title": "L'Union Sportive de Sartrouville (via MonClub)"
+      "title": "L'Union Sportive de Sartrouville (via MonClub)",
+      "path": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6"
     },
     {
       "Name": "grand hôtel abbatiale bénobet",
@@ -2505,9 +2553,9 @@
     {
       "Name": "Vision Intérim",
       "Title": "Vision Intérim",
-      "Domain": "frenchbreaches.com",
+      "Domain": "visioninterim.fr",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 29579,
       "Description": "Cartes d'identité, IBAN, salaires : les données des intérimaires de Vision Intérim potentiellement compromises Des numéros de sécurité sociale, des coordonnées bancaires, des fiches de renseignement et même des documents médicaux ou des extraits de casiers judiciaires pourraient…",
       "DataClasses": [
         "Credible",
@@ -2536,16 +2584,17 @@
       "content": "Cartes d'identité, IBAN, salaires : les données des intérimaires de Vision Intérim potentiellement compromises Des numéros de sécurité sociale, des coordonnées bancaires, des fiches de renseignement et même des documents médicaux ou des extraits de casiers judiciaires pourraient…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/vision-interim-piratage-fuite-donnees-interimaires-my7uzqsy2dmvehom6wl",
       "oldindex": 67,
-      "title": "Vision Intérim"
+      "title": "Vision Intérim",
+      "path": "https://frenchbreaches.com/alertes/vision-interim-piratage-fuite-donnees-interimaires-my7uzqsy2dmvehom6wl"
     },
     {
       "Name": "Magnolia",
       "Title": "Magnolia",
-      "Domain": "frenchbreaches.com",
+      "Domain": "magnolia.fr",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 400000,
       "Description": "Assurance de prêt immobilier : Magnolia.fr confirme une cyberattaque, des données bancaires potentiellement compromises Identités, IBAN, montants des crédits immobiliers et questionnaires de souscription : le courtier français en assurance Magnolia.fr informe ses clients d'une cy…",
       "DataClasses": [
         "Confirmed",
@@ -2575,17 +2624,18 @@
       "content": "Assurance de prêt immobilier : Magnolia.fr confirme une cyberattaque, des données bancaires potentiellement compromises Identités, IBAN, montants des crédits immobiliers et questionnaires de souscription : le courtier français en assurance Magnolia.fr informe ses clients d'une cy…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme",
       "oldindex": 68,
-      "title": "Magnolia"
+      "title": "Magnolia",
+      "path": "https://frenchbreaches.com/alertes/magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme"
     },
     {
       "Name": "Cadastre (DGFiP)",
       "Title": "Cadastre (DGFiP)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "impots.gouv.fr",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
-      "Description": "Nouvelle cyberattaque contre les impôts : les pirates s'en prennent au cadastre français La Direction générale des Finances publiques (DGFiP) est de nouveau victime d'une cyberattaque. Le ministère des Finances confirme une intrusion informatique ayant entraîné un vol de données…",
+      "PwnCount": 524902,
+      "Description": "Nouvelle cyberattaque contre les impôts : les pirates s'en prennent au cadastre français et aux données des propriétaires Mise à jour du 29 décembre 2026 Ce mardi à 2 h 15, un pirate a revendiqué le vol de 81 millions d'enregistrements relatifs aux propriétaires immobiliers et de…",
       "DataClasses": [
         "Confirmed"
       ],
@@ -2613,9 +2663,10 @@
       "content": "Nouvelle cyberattaque contre les impôts : les pirates s'en prennent au cadastre français La Direction générale des Finances publiques (DGFiP) est de nouveau victime d'une cyberattaque. Le ministère des Finances confirme une intrusion informatique ayant entraîné un vol de données…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8",
       "oldindex": 69,
-      "title": "Cadastre (DGFiP)"
+      "title": "Cadastre (DGFiP)",
+      "path": "https://frenchbreaches.com/alertes/dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8"
     },
     {
       "Name": "hôtel 37 lodge",
@@ -2742,9 +2793,9 @@
     {
       "Name": "Simulassur (Groupe Magnolia)",
       "Title": "Simulassur (Groupe Magnolia)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "simulassur.fr",
       "BreachDate": "2026-12-28",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Assurance de prêt immobilier : après Magnolia, des clients de Simulassur alertés d'un piratage IBAN, identités, montants des crédits immobiliers et questionnaires de souscription : une notification de sécurité signalée à FrenchBreaches révèle que Simulassur, plateforme du groupe…",
       "DataClasses": [
         "Confirmed",
@@ -2774,9 +2825,10 @@
       "content": "Assurance de prêt immobilier : après Magnolia, des clients de Simulassur alertés d'un piratage IBAN, identités, montants des crédits immobiliers et questionnaires de souscription : une notification de sécurité signalée à FrenchBreaches révèle que Simulassur, plateforme du groupe…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/simulassur-cyberattaque-fuite-donnees-iban-pret-immobilier-my7w3eduvdu6mozyahj",
       "oldindex": 73,
-      "title": "Simulassur (Groupe Magnolia)"
+      "title": "Simulassur (Groupe Magnolia)",
+      "path": "https://frenchbreaches.com/alertes/simulassur-cyberattaque-fuite-donnees-iban-pret-immobilier-my7w3eduvdu6mozyahj"
     },
     {
       "Name": "SOWELL (via D-EDGE)",
@@ -2817,9 +2869,9 @@
     {
       "Name": "Deboisec (via Arobases)",
       "Title": "Deboisec (via Arobases)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "deboisec.fr",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 949214,
       "Description": "Cyberattaque chez Arobases : les factures et données personnelles des clients de Deboisec à leur tour menacées Le spécialiste français de la vente de bois massif Deboisec fait l'objet d'une revendication de fuite de données ce dimanche 27 décembre 2026. Des informations personnel…",
       "DataClasses": [
         "Confirmed_provider"
@@ -2845,17 +2897,18 @@
       "content": "Cyberattaque chez Arobases : les factures et données personnelles des clients de Deboisec à leur tour menacées Le spécialiste français de la vente de bois massif Deboisec fait l'objet d'une revendication de fuite de données ce dimanche 27 décembre 2026. Des informations personnel…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m",
       "oldindex": 75,
       "title": "Deboisec (via Arobases)",
-      "resume": "Cyberattaque chez Arobases : les factures et données personnelles des clients de Deboisec à leur tour menacées Le spécialiste français de la vente de bois massif Deboisec fait l'objet d'une…"
+      "resume": "Cyberattaque chez Arobases : les factures et données personnelles des clients de Deboisec à leur tour menacées Le spécialiste français de la vente de bois massif Deboisec fait l'objet d'une…",
+      "path": "https://frenchbreaches.com/alertes/deboisec-cyberattaque-fuite-donnees-clients-arobases-my6658bsc7p6wivw2m"
     },
     {
       "Name": "Déco PLV (via Arobases)",
       "Title": "Déco PLV (via Arobases)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "decoplv.com",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 756000,
       "Description": "Cyberattaque chez Arobases : les données clients et les factures de Déco PLV à leur tour menacées Les conséquences du piratage d'Arobases se poursuivent. Ce dimanche 27 décembre 2026, un cybercriminel revendique la divulgation d'une base de données attribuée à Déco PLV, un spécia…",
       "DataClasses": [
         "Confirmed_provider"
@@ -2881,17 +2934,18 @@
       "content": "Cyberattaque chez Arobases : les données clients et les factures de Déco PLV à leur tour menacées Les conséquences du piratage d'Arobases se poursuivent. Ce dimanche 27 décembre 2026, un cybercriminel revendique la divulgation d'une base de données attribuée à Déco PLV, un spécia…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/decoplv-cyberattaque-fuite-donnees-clients-arobases-my662x4fav2rr9s52vm",
       "oldindex": 76,
       "title": "Déco PLV (via Arobases)",
-      "resume": "Cyberattaque chez Arobases : les données clients et les factures de Déco PLV à leur tour menacées Les conséquences du piratage d'Arobases se poursuivent. Ce dimanche 27 décembre 2026, un…"
+      "resume": "Cyberattaque chez Arobases : les données clients et les factures de Déco PLV à leur tour menacées Les conséquences du piratage d'Arobases se poursuivent. Ce dimanche 27 décembre 2026, un…",
+      "path": "https://frenchbreaches.com/alertes/decoplv-cyberattaque-fuite-donnees-clients-arobases-my662x4fav2rr9s52vm"
     },
     {
       "Name": "Urgence Visite Médicale",
       "Title": "Urgence Visite Médicale",
-      "Domain": "frenchbreaches.com",
+      "Domain": "urgence-visite-medicale.fr",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 1839,
       "Description": "Permis de conduire : 1 840 fichiers divulgués, des documents faisant référence à 85 départements retrouvés par FrenchBreaches Des identités, des dates de naissance, des adresses personnelles et des convocations devant les commissions médicales des permis de conduire ont été retro…",
       "DataClasses": [
         "Credible",
@@ -2918,17 +2972,18 @@
       "content": "Permis de conduire : 1 840 fichiers divulgués, des documents faisant référence à 85 départements retrouvés par FrenchBreaches Des identités, des dates de naissance, des adresses personnelles et des convocations devant les commissions médicales des permis de conduire ont été retro…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/permis-conduire-piratage-urgence-visite-medicale-fuite-donnees-my65aoh1q2rk61lopfj",
       "oldindex": 77,
       "title": "Urgence Visite Médicale",
-      "resume": "Permis de conduire : 1 840 fichiers divulgués, des documents faisant référence à 85 départements retrouvés par FrenchBreaches Des identités, des dates de naissance, des adresses personnelles et des…"
+      "resume": "Permis de conduire : 1 840 fichiers divulgués, des documents faisant référence à 85 départements retrouvés par FrenchBreaches Des identités, des dates de naissance, des adresses personnelles et des…",
+      "path": "https://frenchbreaches.com/alertes/permis-conduire-piratage-urgence-visite-medicale-fuite-donnees-my65aoh1q2rk61lopfj"
     },
     {
       "Name": "CMTRA",
       "Title": "CMTRA",
-      "Domain": "frenchbreaches.com",
+      "Domain": "cmtra.org",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 1827,
       "Description": "Piratage présumé d'une association culturelle française : près de 1 800 mots de passe potentiellement exposés Des noms, des adresses personnelles et des mots de passe potentiellement accessibles en clair. Le Centre des Musiques Traditionnelles Rhône-Alpes (CMTRA), une association…",
       "DataClasses": [
         "Credible",
@@ -2955,17 +3010,18 @@
       "content": "Piratage présumé d'une association culturelle française : près de 1 800 mots de passe potentiellement exposés Des noms, des adresses personnelles et des mots de passe potentiellement accessibles en clair. Le Centre des Musiques Traditionnelles Rhône-Alpes (CMTRA), une association…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/cmtra-piratage-fuite-donnees-1779-mots-de-passe-my656jqxyrht8auzjwk",
       "oldindex": 78,
       "title": "CMTRA",
-      "resume": "Piratage présumé d'une association culturelle française : près de 1 800 mots de passe potentiellement exposés Des noms, des adresses personnelles et des mots de passe potentiellement accessibles en…"
+      "resume": "Piratage présumé d'une association culturelle française : près de 1 800 mots de passe potentiellement exposés Des noms, des adresses personnelles et des mots de passe potentiellement accessibles en…",
+      "path": "https://frenchbreaches.com/alertes/cmtra-piratage-fuite-donnees-1779-mots-de-passe-my656jqxyrht8auzjwk"
     },
     {
       "Name": "Twimmo",
       "Title": "Twimmo",
-      "Domain": "frenchbreaches.com",
+      "Domain": "twimmo.com",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 2500,
       "Description": "Immobilier : un pirate revendique le vol de 1,2 million d'enregistrements, des cartes d'identité et des justificatifs de domicile Propriétaires, vendeurs, acquéreurs, locataires… Les données personnelles de nombreux particuliers ayant fait appel à une agence immobilière française…",
       "DataClasses": [
         "Credible"
@@ -2991,17 +3047,18 @@
       "content": "Immobilier : un pirate revendique le vol de 1,2 million d'enregistrements, des cartes d'identité et des justificatifs de domicile Propriétaires, vendeurs, acquéreurs, locataires… Les données personnelles de nombreux particuliers ayant fait appel à une agence immobilière française…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/twimmo-piratage-immobilier-1-2-million-donnees-cartes-identite-my64yaxtije02phgwq",
       "oldindex": 79,
       "title": "Twimmo",
-      "resume": "Immobilier : un pirate revendique le vol de 1,2 million d'enregistrements, des cartes d'identité et des justificatifs de domicile Propriétaires, vendeurs, acquéreurs, locataires… Les données…"
+      "resume": "Immobilier : un pirate revendique le vol de 1,2 million d'enregistrements, des cartes d'identité et des justificatifs de domicile Propriétaires, vendeurs, acquéreurs, locataires… Les données…",
+      "path": "https://frenchbreaches.com/alertes/twimmo-piratage-immobilier-1-2-million-donnees-cartes-identite-my64yaxtije02phgwq"
     },
     {
       "Name": "Savoir Faire & Découverte",
       "Title": "Savoir Faire & Découverte",
-      "Domain": "frenchbreaches.com",
+      "Domain": "lesavoirfaire.fr",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 50000,
       "Description": "Un organisme français de formation du Groupe SOS visé par un piratage : 50 000 enregistrements proposés à la vente Des noms, des adresses personnelles, des numéros de téléphone et même de possibles mots de passe en clair. Un cybercriminel revendique ce dimanche 27 décembre 2026 l…",
       "DataClasses": [
         "Credible",
@@ -3028,17 +3085,18 @@
       "content": "Un organisme français de formation du Groupe SOS visé par un piratage : 50 000 enregistrements proposés à la vente Des noms, des adresses personnelles, des numéros de téléphone et même de possibles mots de passe en clair. Un cybercriminel revendique ce dimanche 27 décembre 2026 l…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/savoir-faire-decouverte-piratage-50000-donnees-mots-de-passe-my644cq2r33ovivx5q",
       "oldindex": 80,
       "title": "Savoir Faire & Découverte",
-      "resume": "Un organisme français de formation du Groupe SOS visé par un piratage : 50 000 enregistrements proposés à la vente Des noms, des adresses personnelles, des numéros de téléphone et même de possibles…"
+      "resume": "Un organisme français de formation du Groupe SOS visé par un piratage : 50 000 enregistrements proposés à la vente Des noms, des adresses personnelles, des numéros de téléphone et même de possibles…",
+      "path": "https://frenchbreaches.com/alertes/savoir-faire-decouverte-piratage-50000-donnees-mots-de-passe-my644cq2r33ovivx5q"
     },
     {
       "Name": "Equans Belux (via Basware)",
       "Title": "Equans Belux (via Basware)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "equans.be",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 2026000000000,
       "Description": "Facturation électronique : une filiale du groupe Bouygues alerte après le piratage de Basware Factures, coordonnées professionnelles et informations bancaires : Equans, filiale du groupe français Bouygues, alerte ses clients et fournisseurs après la cyberattaque visant Basware, l…",
       "DataClasses": [
         "Confirmed"
@@ -3066,17 +3124,18 @@
       "content": "Facturation électronique : une filiale du groupe Bouygues alerte après le piratage de Basware Factures, coordonnées professionnelles et informations bancaires : Equans, filiale du groupe français Bouygues, alerte ses clients et fournisseurs après la cyberattaque visant Basware, l…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/equans-bouygues-cyberattaque-basware-fuite-donnees-bancaires-my69c7croa2dsz8w7ce",
       "oldindex": 81,
       "title": "Equans Belux (via Basware)",
-      "resume": "Facturation électronique : une filiale du groupe Bouygues alerte après le piratage de Basware Factures, coordonnées professionnelles et informations bancaires : Equans, filiale du groupe français…"
+      "resume": "Facturation électronique : une filiale du groupe Bouygues alerte après le piratage de Basware Factures, coordonnées professionnelles et informations bancaires : Equans, filiale du groupe français…",
+      "path": "https://frenchbreaches.com/alertes/equans-bouygues-cyberattaque-basware-fuite-donnees-bancaires-my69c7croa2dsz8w7ce"
     },
     {
       "Name": "Ville de Yerres (Mairie)",
       "Title": "Ville de Yerres (Mairie)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "yerres.fr",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 273000,
       "Description": "Cyberattaque présumée à Yerres : des données d’enfants, des IBAN et plus de 273 000 enregistrements distincts Identités, adresses personnelles, informations scolaires, coordonnées bancaires et démarches administratives : la ville de Yerres, dans l’Essonne, fait l’objet d’une reve…",
       "DataClasses": [
         "Credible",
@@ -3105,17 +3164,18 @@
       "content": "Cyberattaque présumée à Yerres : des données d’enfants, des IBAN et plus de 273 000 enregistrements distincts Identités, adresses personnelles, informations scolaires, coordonnées bancaires et démarches administratives : la ville de Yerres, dans l’Essonne, fait l’objet d’une reve…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/yerres-piratage-mairie-fuite-donnees-enfants-iban-my690pazau13bw1iy6u",
       "oldindex": 82,
       "title": "Ville de Yerres (Mairie)",
-      "resume": "Cyberattaque présumée à Yerres : des données d’enfants, des IBAN et plus de 273 000 enregistrements distincts Identités, adresses personnelles, informations scolaires, coordonnées bancaires et…"
+      "resume": "Cyberattaque présumée à Yerres : des données d’enfants, des IBAN et plus de 273 000 enregistrements distincts Identités, adresses personnelles, informations scolaires, coordonnées bancaires et…",
+      "path": "https://frenchbreaches.com/alertes/yerres-piratage-mairie-fuite-donnees-enfants-iban-my690pazau13bw1iy6u"
     },
     {
       "Name": "Fédération Wallonie-Bruxelles",
       "Title": "Fédération Wallonie-Bruxelles",
-      "Domain": "frenchbreaches.com",
+      "Domain": "federation-wallonie-bruxelles.be",
       "BreachDate": "2026-12-27",
-      "PwnCount": 0,
+      "PwnCount": 2026,
       "Description": "Cyberattaque en Belgique : la Fédération Wallonie-Bruxelles frappée par un incident majeur de cybersécurité Plusieurs services informatiques de la Fédération Wallonie-Bruxelles sont perturbés ou indisponibles à la suite d'un incident majeur de cybersécurité détecté ce dimanche 27…",
       "DataClasses": [
         "Confirmed"
@@ -3141,10 +3201,11 @@
       "content": "Cyberattaque en Belgique : la Fédération Wallonie-Bruxelles frappée par un incident majeur de cybersécurité Plusieurs services informatiques de la Fédération Wallonie-Bruxelles sont perturbés ou indisponibles à la suite d'un incident majeur de cybersécurité détecté ce dimanche 27…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g",
       "oldindex": 83,
       "title": "Fédération Wallonie-Bruxelles",
-      "resume": "Cyberattaque en Belgique : la Fédération Wallonie-Bruxelles frappée par un incident majeur de cybersécurité Plusieurs services informatiques de la Fédération Wallonie-Bruxelles sont perturbés ou…"
+      "resume": "Cyberattaque en Belgique : la Fédération Wallonie-Bruxelles frappée par un incident majeur de cybersécurité Plusieurs services informatiques de la Fédération Wallonie-Bruxelles sont perturbés ou…",
+      "path": "https://frenchbreaches.com/alertes/federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g"
     },
     {
       "Name": "LeakedCx",
@@ -3763,7 +3824,7 @@
     {
       "Name": "Manière De Voir piraté (via Yotpo)",
       "Title": "Manière De Voir piraté (via Yotpo)",
-      "Domain": "frenchbreaches.com",
+      "Domain": "eu.manieredevoir.com",
       "BreachDate": "2026-12-26",
       "PwnCount": 0,
       "Description": "La marque de mode Manière De Voir confirme un vol de données clients La liste des enseignes victimes du piratage de Yotpo continue de s'allonger. La marque britannique de prêt-à-porter Manière De Voir confirme que des données personnelles et des informations relatives aux command…",
@@ -3790,11 +3851,12 @@
       "content": "La marque de mode Manière De Voir confirme un vol de données clients La liste des enseignes victimes du piratage de Yotpo continue de s'allonger. La marque britannique de prêt-à-porter Manière De Voir confirme que des données personnelles et des informations relatives aux command…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/maniere-de-voir-piratage-fuite-donnees-clients-yotpo-my4uzz9rd8jeemsogvo",
       "index": 100,
       "title": "Manière De Voir piraté (via Yotpo)",
       "oldindex": 100,
-      "resume": "La marque de mode Manière De Voir confirme un vol de données clients La liste des enseignes victimes du piratage de Yotpo continue de s'allonger. La marque britannique de prêt-à-porter Manière De…"
+      "resume": "La marque de mode Manière De Voir confirme un vol de données clients La liste des enseignes victimes du piratage de Yotpo continue de s'allonger. La marque britannique de prêt-à-porter Manière De…",
+      "path": "https://frenchbreaches.com/alertes/maniere-de-voir-piratage-fuite-donnees-clients-yotpo-my4uzz9rd8jeemsogvo"
     },
     {
       "Name": "Novencia (via Maileva)",
@@ -3871,7 +3933,7 @@
     {
       "Name": "Mr.Bricolage",
       "Title": "Mr.Bricolage",
-      "Domain": "frenchbreaches.com",
+      "Domain": "mr-bricolage.fr",
       "BreachDate": "2026-12-26",
       "PwnCount": 0,
       "Description": "Cyberattaque chez un prestataire de Mr.Bricolage : quelles données de vos achats ont été exposées ? Votre adresse, votre date de naissance et même le détail de vos achats figurent parmi les informations concernées. Dans un courriel que FrenchBreaches a pu consulter, Mr.Bricolage…",
@@ -3893,8 +3955,8 @@
       "IsCritical": false,
       "SeverityLevel": "FAIBLE",
       "index": 103,
-      "lien": "https://bonjourlafuite.eu.org/img/20261226-MrBricolage.jpg",
-      "path": "https://bonjourlafuite.eu.org/img/20261226-MrBricolage.jpg",
+      "lien": "https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6",
+      "path": "https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6",
       "mergedFrom": [
         "inconnu"
       ],
@@ -6989,9 +7051,9 @@
     {
       "Name": "PSG",
       "Title": "PSG",
-      "Domain": "frenchbreaches.com",
+      "Domain": "play.google.com",
       "BreachDate": "2026-12-21",
-      "PwnCount": 0,
+      "PwnCount": 100,
       "Description": "Cyberattaque : le Paris Saint-Germain devient le cinquième club de Ligue 1 à alerter ses supporters Le Paris Saint-Germain informe ce lundi 21 décembre 2026 ses abonnés d'un piratage informatique ayant potentiellement exposé leurs données personnelles. Noms, adresses de domicile,…",
       "DataClasses": [
         "Confirmed"
@@ -7016,11 +7078,12 @@
       "content": "Cyberattaque : le Paris Saint-Germain devient le cinquième club de Ligue 1 à alerter ses supporters Le Paris Saint-Germain informe ce lundi 21 décembre 2026 ses abonnés d'un piratage informatique ayant potentiellement exposé leurs données personnelles. Noms, adresses de domicile,…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/psg-piratage-cyberattaque-fuite-donnees-supporters-billetterie-mxxdjapjoz8bosbs57",
       "index": 185,
       "title": "PSG",
       "oldindex": 185,
-      "resume": "Cyberattaque : le Paris Saint-Germain devient le cinquième club de Ligue 1 à alerter ses supporters Le Paris Saint-Germain informe ce lundi 21 décembre 2026 ses abonnés d'un piratage informatique…"
+      "resume": "Cyberattaque : le Paris Saint-Germain devient le cinquième club de Ligue 1 à alerter ses supporters Le Paris Saint-Germain informe ce lundi 21 décembre 2026 ses abonnés d'un piratage informatique…",
+      "path": "https://frenchbreaches.com/alertes/psg-piratage-cyberattaque-fuite-donnees-supporters-billetterie-mxxdjapjoz8bosbs57"
     },
     {
       "Name": "Argenta",
@@ -7362,9 +7425,9 @@
     {
       "Name": "Sanatorium Kilchberg",
       "Title": "Sanatorium Kilchberg",
-      "Domain": "frenchbreaches.com",
+      "Domain": "sanatorium-kilchberg.ch",
       "BreachDate": "2026-12-21",
-      "PwnCount": 0,
+      "PwnCount": 2256,
       "Description": "Des documents cliniques sensibles potentiellement dérobés dans une clinique psychiatrique suisse Le Sanatorium Kilchberg, établissement suisse spécialisé en psychiatrie et en psychothérapie, est visé par une revendication de cyberattaque ce lundi 21 décembre 2026. Un groupe de cy…",
       "DataClasses": [
         "Credible"
@@ -7391,11 +7454,12 @@
       "content": "Des documents cliniques sensibles potentiellement dérobés dans une clinique psychiatrique suisse Le Sanatorium Kilchberg, établissement suisse spécialisé en psychiatrie et en psychothérapie, est visé par une revendication de cyberattaque ce lundi 21 décembre 2026. Un groupe de cy…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/sanatorium-kilchberg-14-542-fichiers-medicaux-revendiques-mxxoms6yt6euhrydkzs",
       "index": 195,
       "title": "Sanatorium Kilchberg",
       "oldindex": 195,
-      "resume": "Des documents cliniques sensibles potentiellement dérobés dans une clinique psychiatrique suisse Le Sanatorium Kilchberg, établissement suisse spécialisé en psychiatrie et en psychothérapie, est visé…"
+      "resume": "Des documents cliniques sensibles potentiellement dérobés dans une clinique psychiatrique suisse Le Sanatorium Kilchberg, établissement suisse spécialisé en psychiatrie et en psychothérapie, est visé…",
+      "path": "https://frenchbreaches.com/alertes/sanatorium-kilchberg-14-542-fichiers-medicaux-revendiques-mxxoms6yt6euhrydkzs"
     },
     {
       "Name": "VML",
@@ -7474,9 +7538,9 @@
     {
       "Name": "Mouvement Européen France",
       "Title": "Mouvement Européen France",
-      "Domain": "frenchbreaches.com",
+      "Domain": "mouvement-europeen.eu",
       "BreachDate": "2026-12-21",
-      "PwnCount": 0,
+      "PwnCount": 8174,
       "Description": "Piratage du Mouvement Européen – France : les données privées de milliers d'adhérents potentiellement dérobées Le Mouvement Européen – France, l'une des principales associations pro-européennes du pays, est visé par une revendication de piratage ce lundi 21 décembre 2026. FrenchB…",
       "DataClasses": [
         "Credible"
@@ -7501,11 +7565,12 @@
       "content": "Piratage du Mouvement Européen – France : les données privées de milliers d'adhérents potentiellement dérobées Le Mouvement Européen – France, l'une des principales associations pro-européennes du pays, est visé par une revendication de piratage ce lundi 21 décembre 2026. FrenchB…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/mouvement-europeen-france-piratage-fuite-donnees-adherents-mxxnp1z5qys8lw734p",
       "index": 198,
       "title": "Mouvement Européen France",
       "oldindex": 198,
-      "resume": "Piratage du Mouvement Européen – France : les données privées de milliers d'adhérents potentiellement dérobées Le Mouvement Européen – France, l'une des principales associations pro-européennes du…"
+      "resume": "Piratage du Mouvement Européen – France : les données privées de milliers d'adhérents potentiellement dérobées Le Mouvement Européen – France, l'une des principales associations pro-européennes du…",
+      "path": "https://frenchbreaches.com/alertes/mouvement-europeen-france-piratage-fuite-donnees-adherents-mxxnp1z5qys8lw734p"
     },
     {
       "Name": "Alternative économique (via OPPER)",
@@ -20772,7 +20837,7 @@
       "Title": "Infflux",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-11-27",
-      "PwnCount": 0,
+      "PwnCount": 10100000,
       "Description": "Cyberattaque chez Infflux, un fournisseur informatique de Carrefour, L’Oréal et Chronopost visé par des pirates Infflux, l'un des principaux éditeurs français de logiciels de gestion logistique, est visé par une revendication de cyberattaque du groupe de ransomware The Gentlemen.…",
       "DataClasses": [
         "Credible"
@@ -20797,11 +20862,12 @@
       "content": "Cyberattaque chez Infflux, un fournisseur informatique de Carrefour, L’Oréal et Chronopost visé par des pirates Infflux, l'un des principaux éditeurs français de logiciels de gestion logistique, est visé par une revendication de cyberattaque du groupe de ransomware The Gentlemen.…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/infflux-cyberattaque-fuite-donnees-fournisseur-carrefour-loreal-mwz33kx9e08t6py620m",
       "index": 546,
       "title": "Infflux",
       "oldindex": 546,
-      "resume": "Cyberattaque chez Infflux, un fournisseur informatique de Carrefour, L’Oréal et Chronopost visé par des pirates Infflux, l'un des principaux éditeurs français de logiciels de gestion logistique, est…"
+      "resume": "Cyberattaque chez Infflux, un fournisseur informatique de Carrefour, L’Oréal et Chronopost visé par des pirates Infflux, l'un des principaux éditeurs français de logiciels de gestion logistique, est…",
+      "path": "https://frenchbreaches.com/alertes/infflux-cyberattaque-fuite-donnees-fournisseur-carrefour-loreal-mwz33kx9e08t6py620m"
     },
     {
       "Name": "Officiel des spectacles (Offi)",
@@ -30553,7 +30619,7 @@
       "Title": "Grande Loge Féminine de France",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-10-17",
-      "PwnCount": 0,
+      "PwnCount": 1000,
       "Description": "Fuite de données dans la franc-maçonnerie : près de 1 000 personnes liées à la Grande Loge Féminine de France exposées La franc-maçonnerie française est visée par une nouvelle revendication de fuite de données personnelles. Ce samedi 17 octobre 2026, un pirate informatique utilis…",
       "DataClasses": [
         "Credible"
@@ -30578,11 +30644,12 @@
       "content": "Fuite de données dans la franc-maçonnerie : près de 1 000 personnes liées à la Grande Loge Féminine de France exposées La franc-maçonnerie française est visée par une nouvelle revendication de fuite de données personnelles. Ce samedi 17 octobre 2026, un pirate informatique utilis…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/grande-loge-f-minine-de-france-mvcsgxuprbgh4t08t49",
       "index": 805,
       "title": "Grande Loge Féminine de France",
       "oldindex": 805,
-      "resume": "Fuite de données dans la franc-maçonnerie : près de 1 000 personnes liées à la Grande Loge Féminine de France exposées La franc-maçonnerie française est visée par une nouvelle revendication de fuite…"
+      "resume": "Fuite de données dans la franc-maçonnerie : près de 1 000 personnes liées à la Grande Loge Féminine de France exposées La franc-maçonnerie française est visée par une nouvelle revendication de fuite…",
+      "path": "https://frenchbreaches.com/alertes/grande-loge-f-minine-de-france-mvcsgxuprbgh4t08t49"
     },
     {
       "Name": "PRREL Ambition (Région Hauts-de-France)",
@@ -31876,9 +31943,10 @@
       "content": "Piratage de Quick : une clé d'accès compromise a permis le vol de données des clients Près de trois mois après avoir informé ses clients d'une cyberattaque, l'enseigne de restauration rapide Quick apporte de nouvelles précisions sur le piratage de son programme de fidélité Qlub Q…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/quick-mv15tpmx67f101x6mas",
       "oldindex": 840,
-      "title": "Quick"
+      "title": "Quick",
+      "path": "https://frenchbreaches.com/alertes/quick-mv15tpmx67f101x6mas"
     },
     {
       "Name": "réussir agra",
@@ -37410,7 +37478,7 @@
     {
       "Name": "Ultra Premium Direct",
       "Title": "Ultra Premium Direct",
-      "Domain": "frenchbreaches.com",
+      "Domain": "aide.ultrapremiumdirect.com",
       "BreachDate": "2026-08-28",
       "PwnCount": 0,
       "Description": "# Fuite de données Ultra Premium Direct : des informations clients exposées après la cyberattaque d’un prestataire\n\n**Ultra Premium Direct**, spécialiste français de l’alimentation pour chiens et chats, informe ses clients d’une **fuite de données personnelles** consécutive à une cyberattaque ayant touché l’un de ses prestataires techniques.\n\nSelon la communication de l’entreprise, le prestataire, intégré à sa **plateforme de service client**, a subi une attaque exploitant...",
@@ -37444,12 +37512,12 @@
       "content": "# Fuite de données Ultra Premium Direct : des informations clients exposées après la cyberattaque d’un prestataire\n\n**Ultra Premium Direct**, spécialiste français de l’alimentation pour chiens et chats, informe ses clients d’une **fuite de données personnelles** consécutive à une cyberattaque ayant touché l’un de ses prestataires techniques.\n\nSelon la communication de l’entreprise, le prestataire, intégré à sa **plateforme de service client**, a subi une attaque exploitant...",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "https://bonjourlafuite.eu.org/img/ultra-premium-direct.png",
+      "lien": "https://frenchbreaches.com/alertes/ultra-premium-direct-nouveau-piratage-fuite-donnees-cartes-bancaires-myactp6yvii25nnl3ua",
       "index": 982,
       "title": "Ultra Premium Direct",
       "oldindex": 982,
       "resume": "# Fuite de données Ultra Premium Direct : des informations clients exposées après la cyberattaque d’un prestataire **Ultra Premium Direct**, spécialiste français de l’alimentation pour chiens et…",
-      "path": "https://bonjourlafuite.eu.org/img/ultra-premium-direct.png",
+      "path": "https://frenchbreaches.com/alertes/ultra-premium-direct-nouveau-piratage-fuite-donnees-cartes-bancaires-myactp6yvii25nnl3ua",
       "mergedFrom": [
         "inconnu"
       ]
