@@ -19,11 +19,16 @@ const SITE_URL = SITE_CONFIG.url;
   }
 
   var lastData = null;
+  var lastMilestones = [];
 
-  fetch(SITE_URL + '/data/breaches.json')
-    .then(response => response.json())
-    .then(data => {
+  // Charge les données de fuites ET les jalons historiques de l'IA en parallèle
+  Promise.all([
+    fetch(SITE_URL + '/data/breaches.json').then(r => r.json()),
+    fetch(SITE_URL + '/data/ai-milestones.json').then(r => r.json()).catch(() => ({ milestones: [] }))
+  ])
+    .then(([data, milestonesData]) => {
       lastData = data;
+      lastMilestones = (milestonesData && milestonesData.milestones) || [];
       renderAll(data);
     })
     .catch(error => {
@@ -87,7 +92,7 @@ const SITE_URL = SITE_CONFIG.url;
     const evoData = [];
     let cum = 0;
     filteredForEvolution.forEach(b => { cum++; evoData.push({ date: new Date(b.BreachDate), value: cum }); });
-    renderEvolutionChart(evoData);
+    renderEvolutionChart(evoData, lastMilestones);
 
     // --- 2. Donuts (couleurs par nom de sévérité, plus positionnelles) ---
     const SEV_COLOR_VAR = {
@@ -260,7 +265,7 @@ const SITE_URL = SITE_CONFIG.url;
     tooltip.style('top', ty + 'px').style('left', tx + 'px');
   };
 
-  function renderEvolutionChart(data) {
+  function renderEvolutionChart(data, milestones) {
     const container = d3.select('#evolution-chart');
     const margin = { top: 20, right: 30, bottom: 40, left: 60 };
     const width = (container.node().offsetWidth || 800) - margin.left - margin.right;
@@ -272,6 +277,30 @@ const SITE_URL = SITE_CONFIG.url;
     svg.append('g').attr('transform', `translate(0,${height})`).call(d3.axisBottom(x)).attr('color', axisColor);
     svg.append('g').call(d3.axisLeft(y)).attr('color', axisColor);
     svg.append('path').datum(data).attr('fill', 'none').attr('stroke', cssVar('--chart-line', '#f59e0b')).attr('stroke-width', 2).attr('d', d3.line().x(d => x(d.date)).y(d => y(d.value)).curve(d3.curveStepAfter));
+
+    // --- Jalons historiques de l'IA : lignes verticales + labels ---
+    const msColor = cssVar('--chart-violet', '#8b5cf6');
+    const ms = (milestones || [])
+      .map(m => ({ date: new Date(m.date), label: m.label, detail: m.detail || '' }))
+      .filter(m => !isNaN(m.date) && m.date >= x.domain()[0] && m.date <= x.domain()[1]);
+    const msGroup = svg.append('g').attr('class', 'ai-milestones');
+    ms.forEach((m, i) => {
+      const mx = x(m.date);
+      const g = msGroup.append('g').attr('class', 'ai-milestone');
+      g.append('line')
+        .attr('x1', mx).attr('x2', mx).attr('y1', 0).attr('y2', height)
+        .attr('stroke', msColor).attr('stroke-width', 1.5)
+        .attr('stroke-dasharray', '4,3').style('opacity', 0.7);
+      // Label vertical si peu de jalons, horizontal décalé sinon
+      const label = g.append('text')
+        .attr('x', mx + 3).attr('y', 12 + (i % 3) * 13)
+        .attr('fill', msColor).style('font-size', '10px').style('font-weight', '600')
+        .text(m.label);
+      g.style('cursor', 'help')
+        .on('mouseover', (event) => showTooltip(event, `<strong>🤖 ${esc(m.label)}</strong><br/>${m.date.toLocaleDateString('fr-FR')}<br/><em>${esc(m.detail)}</em>`))
+        .on('mouseout', () => d3.select('#stats-tooltip').style('visibility', 'hidden'));
+    });
+
     svg.append('rect').attr('width', width).attr('height', height).style('fill', 'none').style('pointer-events', 'all')
       .on('mouseover', () => d3.select('#stats-tooltip').style('visibility', 'visible'))
       .on('mouseout', () => d3.select('#stats-tooltip').style('visibility', 'hidden'))
