@@ -1,27 +1,13 @@
 {
   "milestones": [
-    { "date": "1950-06-01", "label": "Test de Turing", "detail": "Alan Turing publie « Computing Machinery and Intelligence »" },
     { "date": "1956-08-01", "label": "Conférence de Dartmouth", "detail": "Naissance officielle du terme « Intelligence Artificielle »" },
-    { "date": "1966-01-01", "label": "ELIZA", "detail": "Premier chatbot, MIT" },
-    { "date": "1997-05-11", "label": "Deep Blue bat Kasparov", "detail": "IBM, premier ordinateur à battre un champion du monde d'échecs" },
-    { "date": "2011-02-18", "label": "Watson gagne Jeopardy!", "detail": "IBM bat les champions humains" },
-    { "date": "2012-09-30", "label": "AlexNet", "detail": "Deep learning : victoire écrasante à ImageNet, révolution du CNN" },
-    { "date": "2016-03-15", "label": "AlphaGo bat Lee Sedol", "detail": "DeepMind, 4-1 au jeu de go" },
-    { "date": "2017-06-12", "label": "Transformer", "detail": "« Attention Is All You Need » (Google) — architecture de tous les LLM modernes" },
-    { "date": "2018-06-11", "label": "GPT-1", "detail": "OpenAI lance le premier modèle génératif pré-entraîné" },
-    { "date": "2018-10-01", "label": "BERT", "detail": "Google révolutionne le traitement du langage naturel" },
-    { "date": "2020-05-28", "label": "GPT-3", "detail": "175 milliards de paramètres, capacités émergentes" },
-    { "date": "2022-03-15", "label": "DALL-E 2 / Stable Diffusion", "detail": "Génération d'images par IA ouverte au public" },
-    { "date": "2022-11-30", "label": "ChatGPT", "detail": "OpenAI démocratise les LLM — 100M d'utilisateurs en 2 mois" },
+    { "date": "1997-05-11", "label": "Deep Blue bat Kasparov", "detail": "IBM bat le champion du monde d'échecs" },
+    { "date": "2012-09-30", "label": "AlexNet", "detail": "Le deep learning révolutionne la vision par ordinateur" },
+    { "date": "2017-06-12", "label": "Transformer", "detail": "« Attention Is All You Need » — architecture de tous les LLM" },
+    { "date": "2020-05-28", "label": "GPT-3", "detail": "175 Md de paramètres, capacités émergentes" },
+    { "date": "2022-11-30", "label": "ChatGPT", "detail": "Les LLM démocratisés — 100M d'utilisateurs en 2 mois" },
     { "date": "2023-03-14", "label": "GPT-4", "detail": "Multimodal, raisonnement amélioré" },
-    { "date": "2023-07-18", "label": "Llama 2 (Meta)", "detail": "LLM open weights de Meta" },
-    { "date": "2023-12-06", "label": "Gemini (Google)", "detail": "Successeur de Bard, multimodal" },
-    { "date": "2024-02-15", "label": "Sora (OpenAI)", "detail": "Génération de vidéos par IA" },
-    { "date": "2024-03-04", "label": "Claude 3 Opus", "detail": "Anthropic bat GPT-4 sur plusieurs benchmarks" },
-    { "date": "2024-05-13", "label": "GPT-4o", "detail": "OpenAI : modèle omni (texte, image, voix) en temps réel" },
-    { "date": "2024-09-01", "label": "OpenAI o1", "detail": "Premier modèle avec raisonnement « chaîne de pensée » explicite" },
-    { "date": "2025-01-01", "label": "DeepSeek R1", "detail": "Raisonnement open source qui rivalise avec o1" },
-    { "date": "2025-08-01", "label": "GPT-5", "detail": "OpenAI unifie ses modèles, agents autonomes" },
-    { "date": "2025-11-01", "label": "Agents IA autonomes", "detail": "Déploiement massif d'agents capables d'agir seuls sur des tâches longues" }
+    { "date": "2024-05-13", "label": "GPT-4o", "detail": "Modèle omni temps réel (texte, image, voix)" },
+    { "date": "2025-08-01", "label": "GPT-5 & agents autonomes", "detail": "Agents capables d'agir seuls sur des tâches longues" }
   ]
 }
