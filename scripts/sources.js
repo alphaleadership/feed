@@ -5,6 +5,8 @@
  * - normalizeSource(value) : normalise toute valeur de champ `source` vers un id canonique.
  */
 
+const { extractVictimCountFromText } = require('./parse-count');
+
 // Garde-fou : un titre d'article (URL, long, ou > 10 mots) n'est pas un nom de fuite.
 // On essaie d'extraire un nom court (avant ':' ou ' - '), sinon l'entrée est ignorée (Name vide).
 function shortName(title) {
@@ -22,19 +24,22 @@ function shortName(title) {
     return t.length <= 60 ? t : '';
 }
 
-const rssMapper = (sourceId) => (remote) => ({
-    Name: shortName(remote.title),
-    Title: remote.title,
-    Domain: (() => { try { const h = new URL(remote.link).hostname; return h.startsWith('www.') ? h.slice(4) : h; } catch { return ''; } })(),
-    BreachDate: remote.pubDate ? new Date(remote.pubDate).toISOString().split('T')[0] : '1970-01-01',
-    PwnCount: 0,
-    Description: remote.contentSnippet || remote.content || "",
-    DataClasses: remote.categories || [],
-    IsSensitive: false,
-    IsVerified: true, IsFabricated: false, IsSpam: false, IsRetired: false, IsNative: true,
-    LogoPath: "",
-    source: sourceId
-});
+const rssMapper = (sourceId) => (remote) => {
+    const description = remote.contentSnippet || remote.content || "";
+    return {
+        Name: shortName(remote.title),
+        Title: remote.title,
+        Domain: (() => { try { const h = new URL(remote.link).hostname; return h.startsWith('www.') ? h.slice(4) : h; } catch { return ''; } })(),
+        BreachDate: remote.pubDate ? new Date(remote.pubDate).toISOString().split('T')[0] : '1970-01-01',
+        PwnCount: extractVictimCountFromText(description) || 0,
+        Description: description,
+        DataClasses: remote.categories || [],
+        IsSensitive: false,
+        IsVerified: true, IsFabricated: false, IsSpam: false, IsRetired: false, IsNative: true,
+        LogoPath: "",
+        source: sourceId
+    };
+};
 
 const SOURCES = [
     {

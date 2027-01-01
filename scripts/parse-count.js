@@ -1,0 +1,81 @@
+'use strict';
+
+// Parsing de nombres de victimes au format FR, partagé entre tous les scrapers.
+// Gère : "10 000 à 46 000 transactions", "2.7 millions de...", "433 490 contacts",
+// "6 % des utilisateurs" (ignoré), "1.7 To de données" (ignoré), années seules (ignorées).
+
+// Parse un nombre au format FR : espaces/insécables = séparateurs de milliers,
+// virgule ou point = décimale. "433.490" (3 chiffres après le point) = 433490.
+function parseNumber(s) {
+    if (!s) return null;
+    let str = String(s).replace(/[\s ]/g, '').replace(',', '.');
+    const m = str.match(/^(\d+)\.(\d{3})$/);
+    if (m && m[1].length >= 1) str = m[1] + m[2];
+    const n = parseFloat(str);
+    if (isNaN(n)) return null;
+    return Math.round(n);
+}
+
+// Parse un texte libre et retourne un nombre de victimes ou null.
+function parseVictimCount(text) {
+    if (!text) return null;
+    let t = String(text).replace(/ /g, ' ').trim().toLowerCase();
+
+    // Ignorer les pourcentages seuls
+    if (/^\d+(\.\d+)?\s*%/.test(t)) return null;
+    // Ignorer "nombre inconnu" sans vrai nombre
+    if (/inconnu/.test(t) && !/\d{4,}/.test(t)) return null;
+
+    const hasMillion = /millions?|milliards?/.test(t);
+    const mult = /milliards?/.test(t) ? 1e9 : (hasMillion ? 1e6 : 1);
+
+    // Plage "X à Y" (éviter les années type 2005-2018) -> prendre le max (Y)
+    const rangeMatch = t.match(/(\d[\d\s.,]*)\s*(?:à|-)\s*(\d[\d\s.,]*)/);
+    if (rangeMatch) {
+        const x = parseNumber(rangeMatch[1]);
+        const y = parseNumber(rangeMatch[2]);
+        const isYearRange = x >= 1900 && x <= 2100 && y >= 1900 && y <= 2100;
+        if (!isYearRange) {
+            const best = (y !== null && (x === null || y >= x)) ? y : x;
+            if (best !== null) return Math.round(best * mult);
+        }
+    }
+
+    // "X millions" / "X milliard(s)" : nombre directement suivi de l'unité
+    const millionMatch = t.match(/(\d+(?:[.,]\d+)?)\s*(millions?|milliards?)/);
+    if (millionMatch) {
+        const n = parseFloat(millionMatch[1].replace(',', '.'));
+        const m = /milliard/.test(millionMatch[2]) ? 1e9 : 1e6;
+        return Math.round(n * m);
+    }
+
+    // Sinon : premier nombre significatif, en ignorant les volumes de données (suivis de Go/To)
+    // et les années seules (1900-2100)
+    const numMatches = [...t.matchAll(/(\d[\d\s.,]*\d|\d)(\s*(?:to|go|mb|ko|gb|tb)\b)?/g)];
+    for (const mm of numMatches) {
+        if (mm[2]) continue; // suivi d'une unité de stockage -> volume de données
+        const n = parseNumber(mm[1]);
+        if (n === null) continue;
+        if (n >= 1900 && n <= 2100 && numMatches.length === 1) continue; // année seule
+        return Math.round(n * mult);
+    }
+
+    return null;
+}
+
+// Extrait le nombre de victimes d'un texte HTML/description : cherche d'abord
+// un motif "N victimes/personnes/...", sinon applique parseVictimCount sur le texte brut.
+function extractVictimCountFromText(text) {
+    if (!text) return null;
+    const clean = String(text).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    // Motif direct : "N victimes" / "N personnes" / "N comptes" etc.
+    const direct = clean.match(/(\d[\d\s .,]{1,})\s*(?:victimes?|personnes?|comptes?|utilisateurs?|enregistrements?|fiches?|lignes|membres|clients|agents|contacts|élèves|dossiers)/i);
+    if (direct) {
+        const n = parseNumber(direct[1]);
+        if (n !== null && n > 0) return n;
+    }
+    // Sinon parser général
+    return parseVictimCount(clean);
+}
+
+module.exports = { parseNumber, parseVictimCount, extractVictimCountFromText };
