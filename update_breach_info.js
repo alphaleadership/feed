@@ -69,6 +69,15 @@ const run = async () => {
 
         console.log('Saving updated data...');
         await db.save();
+
+        // Synchroniser la copie servie sur /data/breaches.json (utilisée par fuites-page.js)
+        const fs = require('fs');
+        const path = require('path');
+        const publicDataFile = path.join(process.cwd(), 'source', 'data', 'breaches.json');
+        if (fs.existsSync(path.dirname(publicDataFile))) {
+            fs.writeFileSync(publicDataFile, JSON.stringify(db.data, null, 2));
+            console.log('Copie servie synchronisée: source/data/breaches.json');
+        }
         console.log('Update complete!');
     } catch (error) {
         console.error('An error occurred:', error.message);
