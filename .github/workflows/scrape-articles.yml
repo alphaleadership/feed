@@ -1,0 +1,46 @@
+# Scraping quotidien des articles frenchbreaches.com individuels pour remplir
+# les PwnCount manquants. Séparé du build principal (toutes les 15 min) car
+# lent et rate-limité par Cloudflare : on limite à 100 articles/jour.
+
+name: Scrape articles (quotidien)
+
+permissions:
+  contents: write
+  packages: read
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * *' # tous les jours à 03:00 UTC
+
+concurrency:
+  group: scrape-articles
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+    - uses: actions/checkout@v4
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    - name: Utiliser Node.js 25.x
+      uses: actions/setup-node@v4
+      with:
+        node-version: 25.x
+        cache: 'npm'
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    - run: rm package-lock.json && npm i thomas-iniguez-visioli/hexo-generator-feed
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    - run: node tools/scrape-frenchbreaches-articles.js --apply --limit 100 --delay 2000
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    - uses: stefanzweifel/git-auto-commit-action@v7.1.0
+      with:
+        commit_message: "Mise à jour des nombres de victimes (scrape articles)"
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
