@@ -24,19 +24,40 @@ function shortName(title) {
     return t.length <= 60 ? t : '';
 }
 
+// Extrait le domaine de la victime depuis le contenu HTML (content:encoded) :
+// premier lien externe qui n'est pas la source RSS elle-même.
+function extractVictimDomain(remote, sourceId, fallbackName) {
+    const html = remote['content:encoded'] || remote.content || '';
+    const links = [...html.matchAll(/href="https?:\/\/([^"/]+)/g)].map(m => m[1].toLowerCase());
+    const sourceDomain = sourceId.replace(/^https?:\/\//, '').split('/')[0];
+    for (const l of links) {
+        const bare = l.startsWith('www.') ? l.slice(4) : l;
+        if (!bare.includes(sourceDomain) && !bare.includes('wikipedia') && !bare.includes('twitter') && !bare.includes('facebook')) {
+            return bare;
+        }
+    }
+    // Fallback : domaine extrait du nom
+    const m = String(fallbackName || '').match(/([a-z0-9-]+\.(?:be|fr|com|net|org|eu|io|dev|ai|co|lu|ch|de|nl|uk))/i);
+    return m ? m[1].toLowerCase() : '';
+}
+
 const rssMapper = (sourceId) => (remote) => {
-    const description = remote.contentSnippet || remote.content || "";
+    const description = remote['content:encoded'] || remote.contentSnippet || remote.content || "";
+    const plainDesc = String(remote.contentSnippet || remote.content || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    const name = shortName(remote.title);
     return {
-        Name: shortName(remote.title),
+        Name: name,
         Title: remote.title,
-        Domain: (() => { try { const h = new URL(remote.link).hostname; return h.startsWith('www.') ? h.slice(4) : h; } catch { return ''; } })(),
+        Domain: extractVictimDomain(remote, sourceId, name),
         BreachDate: remote.pubDate ? new Date(remote.pubDate).toISOString().split('T')[0] : '1970-01-01',
         PwnCount: extractVictimCountFromText(description) || 0,
-        Description: description,
+        Description: plainDesc,
         DataClasses: remote.categories || [],
         IsSensitive: false,
         IsVerified: true, IsFabricated: false, IsSpam: false, IsRetired: false, IsNative: true,
         LogoPath: "",
+        lien: remote.link || "",
+        path: remote.link || "",
         source: sourceId
     };
 };

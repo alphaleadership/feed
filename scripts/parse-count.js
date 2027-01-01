@@ -49,6 +49,17 @@ function parseVictimCount(text) {
         return Math.round(n * m);
     }
 
+    // Quantificateurs flous : "dizaines de milliers" -> 50000, "milliers" -> 5000, etc.
+    const fuzzyMatch = t.match(/(dizaines? de milliers|centaines de milliers|millions? de|milliers|centaines|dizaines)/);
+    if (fuzzyMatch) {
+        const q = fuzzyMatch[1];
+        if (/dizaines? de milliers/.test(q)) return 50000;
+        if (/centaines de milliers/.test(q)) return 500000;
+        if (/milliers/.test(q)) return 5000;
+        if (/centaines/.test(q)) return 500;
+        if (/dizaines/.test(q)) return 50;
+    }
+
     // Sinon : premier nombre significatif, en ignorant les volumes de données (suivis de Go/To)
     // et les années seules (1900-2100)
     const numMatches = [...t.matchAll(/(\d[\d\s.,]*\d|\d)(\s*(?:to|go|mb|ko|gb|tb)\b)?/g)];
