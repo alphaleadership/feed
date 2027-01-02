@@ -1,0 +1,573 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+  <head>
+<meta name="rustine-verify" content="187d98b9efbac8414b58f19952c95395"> 
+<script defer src="https://cloud.umami.is/script.js" data-website-id="3114a86e-6e66-4953-b19f-40491a63d444"></script>
+  <meta charset="utf-8">
+  
+  <title>Graphe Des Fuites | veille</title>
+  <meta name="author" content="arbinger">
+  
+  <meta name="description" content="Veille cybersécurité : fuites de données, fiches détaillées et récapitulatifs annuels.">
+  
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+  
+  
+  <meta property="og:site_name" content="veille"/>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Graphe Des Fuites | veille">
+  <meta property="og:description" content="Veille cybersécurité : fuites de données, fiches détaillées et récapitulatifs annuels.">
+  <meta property="og:image" content="https://feed-blush.vercel.app/images/og-default.png">
+  <meta property="og:url" content="https://feed-blush.vercel.app/graph/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Graphe Des Fuites | veille">
+  <meta property="twitter:title" content="Graphe Des Fuites | veille">
+  <meta name="twitter:description" content="Veille cybersécurité : fuites de données, fiches détaillées et récapitulatifs annuels.">
+  <meta property="twitter:description" content="Veille cybersécurité : fuites de données, fiches détaillées et récapitulatifs annuels.">
+  <meta name="twitter:image" content="https://feed-blush.vercel.app/images/og-default.png">
+  <meta property="twitter:image" content="https://feed-blush.vercel.app/images/og-default.png">
+  <link rel="canonical" href="https://feed-blush.vercel.app/graph/">
+
+  
+    <link rel="alternative" href="/atom.xml" title="veille" type="application/atom+xml">
+  
+  <link rel="alternate" type="application/atom+xml" title="veille" href="https://feed-blush.vercel.app/atom.xml" />
+  
+    <link href="/favicon.png" rel="icon">
+  
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/themes/cerulean.css" media="screen" type="text/css">
+  <link rel="stylesheet" href="/css/font-awesome.css" media="screen" type="text/css">
+  <link rel="stylesheet" href="/css/style.css" media="screen" type="text/css">
+  <link rel="stylesheet" href="/css/responsive.css" media="screen" type="text/css">
+  <link rel="stylesheet" href="/css/highlight.css" media="screen" type="text/css">
+  <link rel="stylesheet" href="/css/highlight-default.min.css" media="screen" type="text/css">
+  <link rel="stylesheet" href="/css/google-fonts.css" media="screen" type="text/css">
+  <link rel="stylesheet" href="/css/comment.css" media="screen" type="text/css">
+  <script src="/js/theme-toggle.js"></script>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/js/tailwind-config.js"></script>
+  <!--[if lt IE 9]>
+    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.9/es5-shim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-sham.min.js"></script>
+  <![endif]-->
+    <script src="/js/search.js"></script>
+  <script src="/js/jquery-4.0.0.min.js"></script>
+  <script src="/js/compat-jquery.js"></script>
+  
+  
+  <!-- analytics -->
+  
+
+
+
+<script type="application/json" id="site-config">{"url":"https://feed-blush.vercel.app","root":"/","searchPath":"search.xml"}</script>
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+  <body class="bg-dark text-light">
+    <div style="height: 4px; background: #f59e0b; box-shadow: 0 0 10px #f59e0b; position: fixed; top: 0; left: 0; right: 0; z-index: 9999;"></div>
+    <nav id="main-nav" class="navbar navbar-dark bg-dark shadow-lg navbar-expand-lg navbar-fixed-top" role="navigation">
+  <div class="container">
+  
+    <a class="navbar-brand text-uppercase fw-bold d-flex align-items-center" href="/">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true" focusable="false" style="margin-right: 10px; flex-shrink: 0;">
+        <circle cx="32" cy="32" r="30" fill="#f59e0b"/>
+        <path d="M20 14 H44 V22 H30 V30 H42 V38 H30 V50 H20 Z" fill="#0f0d0a"/>
+      </svg>
+      <span>veille</span>
+    </a>
+    <div class=" navbar-collapse nav-menu">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        
+          <li class="nav-item">
+            <a href="/archives" title="All the articles." class="nav-link text-light text-uppercase fw-bold">
+              <i class="fa fa-archive fs-5 me-2"></i>Archives
+            </a>
+          </li>
+        
+          <li class="nav-item">
+            <a href="/category" title="Types de données fuitées" class="nav-link text-light text-uppercase fw-bold">
+              <i class="fa fa-database fs-5 me-2"></i>catégorie
+            </a>
+          </li>
+        
+          <li class="nav-item">
+            <a href="/glossaire" title="Niveaux de risque par type de données" class="nav-link text-light text-uppercase fw-bold">
+              <i class="fa fa-shield fs-5 me-2"></i>Glossaire
+            </a>
+          </li>
+        
+          <li class="nav-item">
+            <a href="/threat-actor" title="Groupes de hackers et pirates" class="nav-link text-light text-uppercase fw-bold">
+              <i class="fa fa-user-secret fs-5 me-2"></i>Pirates
+            </a>
+          </li>
+        
+          <li class="nav-item">
+            <a href="/stat" title="Analyse détaillée des fuites" class="nav-link text-light text-uppercase fw-bold">
+              <i class="fa fa-bar-chart fs-5 me-2"></i>Statistiques
+            </a>
+          </li>
+        
+      </ul>
+      <button id="theme-toggle" type="button" class="btn btn-sm" title="Passer au thème clair" aria-label="Basculer le thème clair/sombre" style="margin-left: auto; background: var(--bg-elevated, #241d14); color: var(--text-primary, #faf5ec); border: 1px solid var(--border-strong, #57452a); border-radius: 6px; padding: 4px 10px; font-size: 1rem; line-height: 1.4; cursor: pointer;">🌙</button>
+    </div>
+  </div> <!-- container -->
+</nav>
+<div class="clearfix"></div>
+
+    	<div class="quick-links-bar">
+		<div class="card-body">
+			<div class="quick-links-row">
+				<a href="/archives/" class="btn btn-lg quick-link-btn">
+					<i class="fa fa-archive me-2"></i>Archives complètes
+				</a>
+				<a href="/" class="btn btn-lg quick-link-btn quick-link-green">
+					<i class="fa fa-home me-2"></i>Accueil
+				</a>
+				<a href="/fuites/" class="btn btn-lg quick-link-btn quick-link-amber">
+					<i class="fa fa-list me-2"></i>Liste des fuites
+				</a>
+			</div>
+		</div>
+	</div>
+<div id="ecoindex-badge" data-theme="dark"></div>
+<script src="/js/ecoindex-badge.js" defer></script>
+    <div class="container">
+      
+<style>
+  .graph-page { max-width: 900px; margin: 0 auto; padding: 2em 1em; color: var(--text-primary); font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  .graph-title { font-size: 2em; font-weight: 700; margin: 0 0 0.3em; }
+  .graph-sub { color: var(--text-secondary); margin: 0 0 1.5em; line-height: 1.6; }
+  .graph-sub a { color: var(--accent); }
+  .graph-h2 { font-size: 1.25em; font-weight: 600; margin: 1.8em 0 0.8em; padding-bottom: 0.4em; border-bottom: 1px solid var(--border-color); }
+  .graph-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 10px; padding: 1.2em; }
+  .graph-year-row { display: flex; align-items: center; gap: 0.8em; padding: 0.3em 0; text-decoration: none; color: var(--text-primary); }
+  .graph-year-row:hover .graph-year-label { color: var(--accent); }
+  .graph-year-label { min-width: 3.5em; font-weight: 600; color: var(--text-secondary); }
+  .graph-bar-track { flex: 1; background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 6px; height: 16px; overflow: hidden; }
+  .graph-bar-fill { display: block; height: 100%; background: var(--accent); border-radius: 6px; }
+  .graph-year-val { min-width: 4em; text-align: right; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+  .graph-timeline { position: relative; margin-left: 0.5em; padding-left: 1.5em; border-left: 2px solid var(--border-color); }
+  .graph-tl-item { position: relative; padding-bottom: 1.2em; }
+  .graph-tl-dot { position: absolute; left: -1.5em; top: 0.35em; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; border: 2px solid var(--bg-main); }
+  .graph-tl-date { font-size: 0.8em; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .graph-tl-title { color: var(--text-primary); font-weight: 600; text-decoration: none; }
+  .graph-tl-title:hover { color: var(--accent); text-decoration: underline; }
+  .graph-tl-meta { font-size: 0.85em; color: var(--text-secondary); }
+</style>
+
+<div class="graph-page">
+  <h1 class="graph-title">Graphe des fuites</h1>
+  <p class="graph-sub">Visualisation de l'ensemble de la base : <strong>2 845</strong> incidents recensés, <strong>178 811 073 945</strong> comptes exposés.</p>
+
+  <h2 class="graph-h2">Volume par année</h2>
+  <div class="graph-card">
+    
+      <a class="graph-year-row" href="/recap/2027/" title="Voir le récap 2027">
+        <span class="graph-year-label">2027</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 2%;"></span></span>
+        <span class="graph-year-val">18</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2026/" title="Voir le récap 2026">
+        <span class="graph-year-label">2026</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 100%;"></span></span>
+        <span class="graph-year-val">1 643</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2025/" title="Voir le récap 2025">
+        <span class="graph-year-label">2025</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 13%;"></span></span>
+        <span class="graph-year-val">217</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2024/" title="Voir le récap 2024">
+        <span class="graph-year-label">2024</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 8%;"></span></span>
+        <span class="graph-year-val">124</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2023/" title="Voir le récap 2023">
+        <span class="graph-year-label">2023</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 3%;"></span></span>
+        <span class="graph-year-val">52</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2022/" title="Voir le récap 2022">
+        <span class="graph-year-label">2022</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 4%;"></span></span>
+        <span class="graph-year-val">63</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2021/" title="Voir le récap 2021">
+        <span class="graph-year-label">2021</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 5%;"></span></span>
+        <span class="graph-year-val">85</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2020/" title="Voir le récap 2020">
+        <span class="graph-year-label">2020</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 6%;"></span></span>
+        <span class="graph-year-val">105</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2019/" title="Voir le récap 2019">
+        <span class="graph-year-label">2019</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 5%;"></span></span>
+        <span class="graph-year-val">84</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2018/" title="Voir le récap 2018">
+        <span class="graph-year-label">2018</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 5%;"></span></span>
+        <span class="graph-year-val">78</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2017/" title="Voir le récap 2017">
+        <span class="graph-year-label">2017</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 3%;"></span></span>
+        <span class="graph-year-val">56</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2016/" title="Voir le récap 2016">
+        <span class="graph-year-label">2016</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 7%;"></span></span>
+        <span class="graph-year-val">107</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2015/" title="Voir le récap 2015">
+        <span class="graph-year-label">2015</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 5%;"></span></span>
+        <span class="graph-year-val">77</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2014/" title="Voir le récap 2014">
+        <span class="graph-year-label">2014</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 3%;"></span></span>
+        <span class="graph-year-val">51</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2013/" title="Voir le récap 2013">
+        <span class="graph-year-label">2013</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 2%;"></span></span>
+        <span class="graph-year-val">36</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2012/" title="Voir le récap 2012">
+        <span class="graph-year-label">2012</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 2%;"></span></span>
+        <span class="graph-year-val">20</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2011/" title="Voir le récap 2011">
+        <span class="graph-year-label">2011</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 2%;"></span></span>
+        <span class="graph-year-val">19</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2010/" title="Voir le récap 2010">
+        <span class="graph-year-label">2010</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 2%;"></span></span>
+        <span class="graph-year-val">4</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2009/" title="Voir le récap 2009">
+        <span class="graph-year-label">2009</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 2%;"></span></span>
+        <span class="graph-year-val">2</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2008/" title="Voir le récap 2008">
+        <span class="graph-year-label">2008</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 2%;"></span></span>
+        <span class="graph-year-val">3</span>
+      </a>
+    
+      <a class="graph-year-row" href="/recap/2007/" title="Voir le récap 2007">
+        <span class="graph-year-label">2007</span>
+        <span class="graph-bar-track"><span class="graph-bar-fill" style="width: 2%;"></span></span>
+        <span class="graph-year-val">1</span>
+      </a>
+    
+  </div>
+
+  <h2 class="graph-h2">Chronologie des 25 plus grosses fuites</h2>
+  <div class="graph-timeline">
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2026-12-29</div>
+        <a class="graph-tl-title" href="/fuites?id=datasport-2026-12-29">Datasport</a>
+        <div class="graph-tl-meta">100 000 000 000 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2026-12-28</div>
+        <a class="graph-tl-title" href="/fuites?id=alstom-via-basware-2026-12-28">Alstom (via Basware)</a>
+        <div class="graph-tl-meta">19 200 000 000 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2026-12-27</div>
+        <a class="graph-tl-title" href="/fuites?id=equans-belux-via-basware-2026-12-27">Equans Belux (via Basware)</a>
+        <div class="graph-tl-meta">18 700 000 000 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2026-12-01</div>
+        <a class="graph-tl-title" href="/fuites?id=maerki-baumann-2026-12-01">Maerki Baumann</a>
+        <div class="graph-tl-meta">13 000 000 000 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2026-2-19</div>
+        <a class="graph-tl-title" href="/fuites?id=ffck-et-sports-de-pagaie-2026-02-19">ffck et sports de pagaie fuite du 2026-2-19</a>
+        <div class="graph-tl-meta">3 000 000 000 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2025-04-11</div>
+        <a class="graph-tl-title" href="/fuites?id=synthientcredentialstuffingthreatdata-2025-04-11">Synthient Credential Stuffing Threat Data</a>
+        <div class="graph-tl-meta">1 957 476 021 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2026-07-22</div>
+        <a class="graph-tl-title" href="/fuites?id=immobiliere-tariot-2026-07-22">Immobilière Tariot</a>
+        <div class="graph-tl-meta">1 470 000 000 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2017-03-01</div>
+        <a class="graph-tl-title" href="/fuites?id=1-4billionrecords-2017-03-01">1.4BillionRecords</a>
+        <div class="graph-tl-meta">1 114 303 554 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2027-01-01</div>
+        <a class="graph-tl-title" href="/fuites?id=jcdecaux-via-basware-2027-01-01">JCDecaux (via Basware)</a>
+        <div class="graph-tl-meta">850 000 000 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2019-01-07</div>
+        <a class="graph-tl-title" href="/fuites?id=collection1-2019-01-07">Collection #1</a>
+        <div class="graph-tl-meta">772 904 991 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2019-02-25</div>
+        <a class="graph-tl-title" href="/fuites?id=verificationsio-2019-02-25">Verifications.io</a>
+        <div class="graph-tl-meta">763 117 241 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2017-08-28</div>
+        <a class="graph-tl-title" href="/fuites?id=onlinerspambot-2017-08-28">Onliner Spambot</a>
+        <div class="graph-tl-meta">711 477 622 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2019-10-16</div>
+        <a class="graph-tl-title" href="/fuites?id=pdl-2019-10-16">Data Enrichment Exposure From PDL Customer</a>
+        <div class="graph-tl-meta">622 161 052 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2016-10-13</div>
+        <a class="graph-tl-title" href="/fuites?id=exploitin-2016-10-13">Exploit.In</a>
+        <div class="graph-tl-meta">593 427 119 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2024-4-28</div>
+        <a class="graph-tl-title" href="/fuites?id=ticketmaster-2024-04-28">ticketmaster fuite du 2024-4-28</a>
+        <div class="graph-tl-meta">560 000 000 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2019-08-01</div>
+        <a class="graph-tl-title" href="/fuites?id=facebook-2019-08-01">Facebook</a>
+        <div class="graph-tl-meta">509 458 528 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2016-12-16</div>
+        <a class="graph-tl-title" href="/fuites?id=antipublic-2016-12-16">Anti Public Combo List</a>
+        <div class="graph-tl-meta">457 962 538 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2017-01-01</div>
+        <a class="graph-tl-title" href="/fuites?id=rivercitymedia-2017-01-01">River City Media Spam List</a>
+        <div class="graph-tl-meta">393 430 309 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2024-05-28</div>
+        <a class="graph-tl-title" href="/fuites?id=telegramcombolists-2024-05-28">Combolists Posted to Telegram</a>
+        <div class="graph-tl-meta">361 468 099 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2008-07-01</div>
+        <a class="graph-tl-title" href="/fuites?id=myspace-2008-07-01">MySpace</a>
+        <div class="graph-tl-meta">359 420 698 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2025-02-15</div>
+        <a class="graph-tl-title" href="/fuites?id=alienstealerlogs-2025-02-15">ALIEN TXTBASE Stealer Logs</a>
+        <div class="graph-tl-meta">284 132 969 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-critique);" title="CRITIQUE"></span>
+        <div class="graph-tl-date">2025-02-15</div>
+        <a class="graph-tl-title" href="/fuites?id=alien-txtbase-stealer-logs-2025-02-15">ALIEN TXTBASE Stealer Logs</a>
+        <div class="graph-tl-meta">284 132 969 comptes · <span style="color: var(--chart-critique);">CRITIQUE</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2024-08-01</div>
+        <a class="graph-tl-title" href="/fuites?id=alleged-socradar-2024-08-01">Alleged-SOCRadar</a>
+        <div class="graph-tl-meta">282 977 267 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2024-08-03</div>
+        <a class="graph-tl-title" href="/fuites?id=notsocradar-2024-08-03">Not SOCRadar</a>
+        <div class="graph-tl-meta">282 478 425 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+      <div class="graph-tl-item">
+        <span class="graph-tl-dot" style="background: var(--chart-modere);" title="MODÉRÉ"></span>
+        <div class="graph-tl-date">2026-10-22</div>
+        <a class="graph-tl-title" href="/fuites?id=doordash2026-2026-10-22">DoorDash (2026)</a>
+        <div class="graph-tl-meta">273 905 108 comptes · <span style="color: var(--chart-modere);">MODÉRÉ</span></div>
+      </div>
+    
+    
+  </div>
+
+  <p class="graph-sub">Explorer aussi : <a href="/stat/">statistiques détaillées</a> · <a href="/recap/">récaps annuels</a> · <a href="/fuites/">liste complète des fuites</a></p>
+</div>
+
+    </div>
+    <div class="container-narrow">
+      <footer> <footer class="site-footer" style="border-top: 1px solid var(--border-color, #3d3120); margin-top: 3em; padding: 2em 0 1em; color: var(--text-secondary, #bfae8e); font-size: 0.9em;">
+  <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2em;">
+    <div>
+      <h4 style="color: var(--text-primary, #faf5ec); font-size: 1em; margin-bottom: 0.8em;">
+        <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true" style="vertical-align: -4px; margin-right: 6px;">
+          <circle cx="32" cy="32" r="30" fill="#f59e0b"/>
+          <path d="M20 14 H44 V22 H30 V30 H42 V38 H30 V50 H20 Z" fill="#0f0d0a"/>
+        </svg>
+        veille
+      </h4>
+      <p style="margin: 0 0 0.6em; line-height: 1.6;">Veille cybersécurité francophone : recensement et documentation des fuites de données.</p>
+      <p style="margin: 0;"><a href="/atom.xml" style="color: var(--accent, #f59e0b); text-decoration: none;"><i class="fa fa-rss me-1"></i>Flux RSS</a></p>
+    </div>
+    <div>
+      <h4 style="color: var(--text-primary, #faf5ec); font-size: 1em; margin-bottom: 0.8em;">Navigation</h4>
+      <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+        <li><a href="/fuites/" style="color: inherit; text-decoration: none;">Toutes les fuites</a></li>
+        <li><a href="/recap/" style="color: inherit; text-decoration: none;">Récapitulatifs annuels</a></li>
+        <li><a href="/stat/" style="color: inherit; text-decoration: none;">Statistiques</a></li>
+        <li><a href="/archives/" style="color: inherit; text-decoration: none;">Archives</a></li>
+        <li><a href="/glossaire/" style="color: inherit; text-decoration: none;">Glossaire</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 style="color: var(--text-primary, #faf5ec); font-size: 1em; margin-bottom: 0.8em;">Sources de données</h4>
+      <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+        <li><a href="https://haveibeenpwned.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Have I Been Pwned</a></li>
+        <li><a href="https://frenchbreaches.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">FrenchBreaches</a></li>
+        <li><a href="https://xposedornot.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">XposedOrNot</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 style="color: var(--text-primary, #faf5ec); font-size: 1em; margin-bottom: 0.8em;">Légal &amp; sécurité</h4>
+      <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+        <li><a href="/mentions-legales/" style="color: inherit; text-decoration: none;">Mentions légales</a></li>
+        <li><a href="/politique-de-confidentialite/" style="color: inherit; text-decoration: none;">Politique de confidentialité</a></li>
+        <li><a href="/.well-known/security.txt" style="color: inherit; text-decoration: none;">security.txt</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container" style="margin-top: 2em; padding-top: 1em; border-top: 1px solid var(--border-color, #3d3120);">
+    <p class="footer-legal-links" style="margin-bottom: 0.5rem;">
+      <a href="/mentions-legales/" style="color: var(--text-muted, #8f7f63); text-decoration: none; margin-right: 15px;">Mentions légales</a>
+      <a href="/politique-de-confidentialite/" style="color: var(--text-muted, #8f7f63); text-decoration: none;">Politique de confidentialité</a>
+    </p>
+    <p style="margin: 0; color: var(--text-muted, #8f7f63); font-size: 0.85em;">
+      &copy; 2024-2029 arbinger
+      
+    </p>
+  </div>
+</footer>
+ </footer>
+    </div> <!-- container-narrow -->
+    
+
+
+    
+<a id="gotop" href="#">   
+  <span>▲</span> 
+</a>
+
+<script src="/js/jquery.imagesloaded.min.js"></script>
+<script src="/js/gallery.js"></script>
+<script src="/js/bootstrap.min.js"></script>
+<script src="/js/main.js"></script>
+<script src="/js/search.js"></script> 
+<script src="/js/animations.js" defer></script>
+
+
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.css" media="screen" type="text/css">
+<script src="/fancybox/jquery.fancybox.pack.js"></script>
+<script src="/js/fancybox-init.js"></script>
+
+
+
+   <script src="/js/search-init.js"></script>
+
+
+<!-- syntax highlighting -->
+
+
+    <script src="/js/vercel-stubs.js"></script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+  </body>
+</html>
