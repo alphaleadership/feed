@@ -15552,7 +15552,7 @@
       "Title": "Lighthouse",
       "Domain": "frenchbreaches.com",
       "BreachDate": "2026-12-11",
-      "PwnCount": 0,
+      "PwnCount": 1000,
       "Description": "Des données de réservation dérobées après le piratage d’un fournisseur de logiciels hôteliers Vous avez prochainement prévu de séjourner dans un hôtel ? Méfiez-vous des messages vous demandant de confirmer votre réservation ou de procéder à un paiement. Lighthouse, fournisseur be…",
       "DataClasses": [
         "Confirmed"
@@ -15577,11 +15577,12 @@
       "content": "Des données de réservation dérobées après le piratage d’un fournisseur de logiciels hôteliers Vous avez prochainement prévu de séjourner dans un hôtel ? Méfiez-vous des messages vous demandant de confirmer votre réservation ou de procéder à un paiement. Lighthouse, fournisseur be…",
       "isNSFW": false,
       "nsfwConfidence": 0,
-      "lien": "",
+      "lien": "https://frenchbreaches.com/alertes/lighthouse-stardekk-cyberattaque-fuite-donnees-hotels-mxitsmn541rb1tuj71l",
       "index": 407,
       "title": "Lighthouse",
       "oldindex": 407,
-      "resume": "Des données de réservation dérobées après le piratage d’un fournisseur de logiciels hôteliers Vous avez prochainement prévu de séjourner dans un hôtel ? Méfiez-vous des messages vous demandant de…"
+      "resume": "Des données de réservation dérobées après le piratage d’un fournisseur de logiciels hôteliers Vous avez prochainement prévu de séjourner dans un hôtel ? Méfiez-vous des messages vous demandant de…",
+      "path": "https://frenchbreaches.com/alertes/lighthouse-stardekk-cyberattaque-fuite-donnees-hotels-mxitsmn541rb1tuj71l"
     },
     {
       "Name": "Stuart",
